@@ -4,7 +4,7 @@ Welcome to the Team 15 Wiki!
 
 This Wiki houses all deliverables and documentation related to the Mobile Application Development class and its central project. The content is organized by sprints: each sprint has a page dedicated to its final deliverable and pages for each micro-sprint (MS) that compose it. There are also links to the repositories and the Kanban board.
 
-# :link: Relevant Links
+# Relevant Links
 
 | Resourse | Link |
 | -------- | ---- |
@@ -13,7 +13,7 @@ This Wiki houses all deliverables and documentation related to the Mobile Applic
 | Kotlin Repository  | [Kotlin Repository](https://github.com/Sofiav014/ISIS3510-Team32-Kotlin) |
 | Backend Repository | [Backend Repository](https://github.com/Sofiav014/ISIS3510-Team32-Backend) |
 
-# :busts_in_silhouette: The Team
+# The Team
 
 | Name | Github Profile | Login | Platform |
 | ---- | -------------- | ----- | ---------- |
