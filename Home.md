@@ -1,0 +1,25 @@
+# Team 32 Wiki
+
+Welcome to the Team 15 Wiki!
+
+This Wiki houses all deliverables and documentation related to the Mobile Application Development class and its central project. The content is organized by sprints: each sprint has a page dedicated to its final deliverable and pages for each micro-sprint (MS) that compose it. There are also links to the repositories and the Kanban board.
+
+# :link: Relevant Links
+
+| Resourse | Link |
+| -------- | ---- |
+| Kanban Board | [Kanban Board](https://github.com/users/Sofiav014/projects/1)
+| Flutter Repository | [Flutter Repository](https://github.com/Sofiav014/ISIS3510-Team32-Flutter) |
+| Kotlin Repository  | [Kotlin Repository](https://github.com/Sofiav014/ISIS3510-Team32-Kotlin) |
+| Backend Repository | [Backend Repository](https://github.com/Sofiav014/ISIS3510-Team32-Backend) |
+
+# :busts_in_silhouette: The Team
+
+| Name | Github Profile | Login | Platform |
+| ---- | -------------- | ----- | ---------- |
+| Wyo Hann Chu | [@ChusitooXDuwu](https://github.com/ChusitooXDuwu) | w.chu | Kotlin (Android) |
+| Ana Sofia Padilla | [@aspd-2501](https://github.com/aspd-2501) | a.padillad | Kotlin (Android) |
+| Leidy Johana Lozano | [@LeidyLozano](https://github.com/LeidyLozano) | l.lozanof | Kotlin (Android) |
+| Nicolas Saavedra | [@Nicolas-Saavedra](https://github.com/Nicolas-Saavedra) | n.saavedrag | Dart |
+| Sergio Oliveros | [@ElSergioOliveros](https://github.com/ElSergioOliveros) | s.oliverosb | Dart |
+| Sofia Velasquez | [@Sofiav014](https://github.com/Sofiav014) | s.velasquezm2 | Dart |
