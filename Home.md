@@ -28,7 +28,7 @@ This Wiki houses all deliverables and documentation related to the Mobile Applic
 
 | Link to Sprint or Micro-Sprint | Due Date |
 | ------------------------------ | -------- |
-| MS1 | (Optional) Before the deliverable of App report 1 |
+| [MS1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS1) | (Optional) Before the deliverable of App report 1 |
 | MS2 | |
 | MS3 | |
 | MS4 | |
