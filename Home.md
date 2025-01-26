@@ -23,3 +23,13 @@ This Wiki houses all deliverables and documentation related to the Mobile Applic
 | Nicolas Saavedra | [@Nicolas-Saavedra](https://github.com/Nicolas-Saavedra) | n.saavedrag | Dart |
 | Sergio Oliveros | [@ElSergioOliveros](https://github.com/ElSergioOliveros) | s.oliverosb | Dart |
 | Sofia Velasquez | [@Sofiav014](https://github.com/Sofiav014) | s.velasquezm2 | Dart |
+
+# Sprint 1
+
+| Link to Sprint or Micro-Sprint | Due Date |
+| ------------------------------ | -------- |
+| MS1 | (Optional) Before the deliverable of App report 1 |
+| MS2 | |
+| MS3 | |
+| MS4 | |
+
