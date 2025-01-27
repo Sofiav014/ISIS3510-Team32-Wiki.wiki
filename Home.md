@@ -1,6 +1,6 @@
 # Team 32 Wiki
 
-Welcome to the Team 15 Wiki!
+Welcome to the Team 32 Wiki!
 
 This Wiki houses all deliverables and documentation related to the Mobile Application Development class and its central project. The content is organized by sprints: each sprint has a page dedicated to its final deliverable and pages for each micro-sprint (MS) that compose it. There are also links to the repositories and the Kanban board.
 
