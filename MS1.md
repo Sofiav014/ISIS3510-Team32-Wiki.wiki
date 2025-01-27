@@ -17,5 +17,5 @@ The selected apps were:
 | App | Platform |
 | --- | -------- |
 | [freeCodeCamp](https://github.com/freeCodeCamp/mobile) | Flutter |
-| | Kotlin |
+| [Habitica](https://github.com/HabitRPG/habitica-android)| Kotlin |
 
