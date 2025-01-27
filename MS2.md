@@ -12,3 +12,15 @@ Four problems were selected from the [padlet](https://uniandes.padlet.org/vn_gom
 * 
 * 
 * 
+
+# 2. Interview Structure
+
+# 3. Interview Summary
+
+# 4. Interview Situations
+
+# 5. Journey Maps
+
+# 6. Brainstorming Process
+
+# 7. Solution Prototype
