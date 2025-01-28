@@ -8,10 +8,10 @@ Analyze constraints and motivational elements that impact design decisions and y
 
 Four problems were selected from the [padlet](https://uniandes.padlet.org/vn_gomez/problems-202510-zo8w6g7xrmmjofmc). The selected problems are:
 
-* 
-* 
-* 
-* 
+1. Student Brigade
+2. Food Waste
+3. Clothes in bogotá
+4. Adressing sensor and computing bottlenecks in Robotics
 
 # 2. Interview Structure
 
