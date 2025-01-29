@@ -55,7 +55,6 @@ If the interviewee has not experienced any emergency, we proceed with the follow
 | -------- | ------- | ---- |
 | _Do you know what methods are currently available for communicating with the emergency response team?_  | | _Open_ |
 | _If you found yourself in an emergency situation, what would you do?_ | | _Open_ |
-| _Can you describe your experience with reporting emergencies on campus?_ | | _Open_ |
 
 ### Questions for all interviewees: 
 
