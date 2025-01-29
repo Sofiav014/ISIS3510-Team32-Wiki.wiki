@@ -27,7 +27,7 @@ Each interviewer has the flexibility to incorporate these questions naturally in
 
 | Welcome and Introduction | Purpose | 
 | ------------------------ | ------- |
-| _Hello, I am ... and the purpose of this interview is to gather your insights on a common issue on [campus / daily life]. Would you be comfortable with me recording this interview?_ |  This question serves to inform the interviewee about the purpose of the interview and the specific topic being discussed. Additionally, it seeks to obtain their consent for recording the conversation, ensuring ethical transparency and allowing for accurate documentation of responses. It also helps establish trust and respect between the interviewer and the interviewee. |
+| _Hello, I am ... and the purpose of this interview is to gather your insights on a issue on [campus / daily life]. Would you be comfortable with me recording this interview?_ |  This question serves to inform the interviewee about the purpose of the interview and the specific topic being discussed. Additionally, it seeks to obtain their consent for recording the conversation, ensuring ethical transparency and allowing for accurate documentation of responses. It also helps establish trust and respect between the interviewer and the interviewee. |
 
 | Background Information | Purpose |
 | ------------------------ | ------- |
