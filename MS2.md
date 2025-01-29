@@ -115,23 +115,23 @@ Finishing questions:
 
 ## Questions for Adressing sensor and computing bottlenecks in Robotics
 
-| Question                                                                                                                                                                            | Purpose                                                                                                   | Type            |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------- |
-| Have you ever used a microcontroller?                                                                                                                                               | To validate the user may use our app                                                                      | _Closed (Yes/No)_ |
-| Do you usually work with microcontrollers?                                                                                                                                          | To validate the user may use our app                                                                      | _Closed (Yes/No)_ |
-| Is it easy to connect your microcontrollers to your computer and send data and processes easly?                                                                                     | To check for the level of difficulty of using microcontroller in the traditional way                      | _Closed (Yes/No)_ |
-| What is the role microcontrollers usually play in the projects you realize?                                                                                                         | Learn about what the interviewee uses the microcontrollers for                                            | _Open_ |
-| What are the biggest limitations you currently face when developing projects with microcontrollers?                                                                                 | Get to know for possible features or necesities that the user may need to be solved                       | _Open_ |
-| How often do you find yourself needing to integrate sensors or peripherals that are not readily available on your chosen microcontroller?"                                          | Validate users interests in multiple sensors usage                                                        | _Open_ |
-| What are the typical sensors that you use                                                                                                                                           | Get to know which sensors from the mobile devices may be worth to use in the app                          | _Probing_|
-| How important is it to you to have access to a wide variety of sensors and peripherals when developing projects involving microcontrollers?                                         | Check for real needs in giving the user easier access to the sensors they need                            | _Checking_ |
-| Do you ever find yourself limited in the complexity of the algorithms or machine learning models you can run on your current microcontroller platform?                              | Find if they have limitations on learning models                                                          | _Closed (Yes/No)_ |
-| What are your biggest frustrations with the development microcontrolers applications, specifically regarding hardware and software integration?"                                    | Finding the user frustations while doing a microcontrolers project                                        | _Probing_ |
-| How would you feel about using a smartphone as the core processing unit for a project, if you had full access to its hardware and software capabilities?                            | Knowing the feelings and sensations of using a phone as a tools for microcontrollers projects development | _Open_ |
-| What are some potential advantages you see in leveraging smartphone technology in exchange of microcontrollers, beyond just processing power?                                       | See what the user may be looking for if a phone is used instead of a traditional microcontroller          | _Open_ |
-| What concerns or reservations do you have about using a smartphone as a microcontroller?                                                                                            | Difficulties or concerns the user may see in our solution                                                 | _Open_ |
-| If you were to use a smartphone as a microcontroller, what specific hardware and software features would be most crucial for you?                                                   | Crucial needs the user may need when using our solution                                                   | _Probing_ |
-| How do you view the potential of incorporating control systems engineering tools, such as those found in MATLAB/Simulink, directly into a smartphone-based development environment? | how the user see potential use in our solution                                                            | _Probing_ |
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _Have you ever used a microcontroller?_ | To validate the user may use our app | _Closed (Yes/No)_ |
+| _Do you usually work with microcontrollers?_ | To validate the user may use our app | _Closed (Yes/No)_ |
+| _Is it easy to connect your microcontrollers to your computer and send data and processes easly?_ | To check for the level of difficulty of using microcontroller in the traditional way | _Closed (Yes/No)_ |
+| _What is the role microcontrollers usually play in the projects you realize?_ | Learn about what the interviewee uses the microcontrollers for | _Open_ |
+| _What are the biggest limitations you currently face when developing projects with microcontrollers?_ | Get to know for possible features or necesities that the user may need to be solved | _Open_ |
+| _How often do you find yourself needing to integrate sensors or peripherals that are not readily available on your chosen microcontroller? | Validate users interests in multiple sensors usage | _Open_ |
+| _What are the typical sensors that you use?_| Get to know which sensors from the mobile devices may be worth to use in the app | _Open_ |
+| _How important is it to you to have access to a wide variety of sensors and peripherals when developing projects involving microcontrollers?_ | Check for real needs in giving the user easier access to the sensors they need | _Open_ |
+| _Do you ever find yourself limited in the complexity of the algorithms or machine learning models you can run on your current microcontroller platform?_ | Find if they have limitations on learning models | _Closed (Yes/No)_ |
+| _What are your biggest frustrations with the development microcontrolers applications, specifically regarding hardware and software integration?_ | Finding the user frustations while doing a microcontrolers project | _Open_ |
+| _How would you feel about using a smartphone as the core processing unit for a project, if you had full access to its hardware and software capabilities?_ | Knowing the feelings and sensations of using a phone as a tools for microcontrollers projects development | _Open_ |
+| _What are some potential advantages you see in leveraging smartphone technology in exchange of microcontrollers, beyond just processing power?_ | See what the user may be looking for if a phone is used instead of a traditional microcontroller | _Open_ |
+| _What concerns or reservations do you have about using a smartphone as a microcontroller?_ | Difficulties or concerns the user may see in our solution                                                 | _Open_ |
+| _If you were to use a smartphone as a microcontroller, what specific hardware and software features would be most crucial for you?_ | Crucial needs the user may need when using our solution | _Open_ |
+| _How do you view the potential of incorporating control systems engineering tools, such as those found in MATLAB/Simulink, directly into a smartphone-based development environment?_ | How the user see potential use in our solution | _Open_ |
 
 
 
@@ -141,12 +141,13 @@ Finishing questions:
 
 | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
 | ----------- | ----------- | ------- | -------------- | ----------------- |
-| Wyo Hann Chu |
-| Ana Sofia Padilla |
-| Leidy Johana Lozano |
-| Nicolas Saavedra |
-| Sergio Oliveros |
-| Sofia Velasquez |
+| Wyo Hann Chu | | Adressing sensor and computing bottlenecks in Robotics |
+| Wyo Hann Chu | | SportHub |
+| Ana Sofia Padilla | | Student Brigade |
+| Leidy Johana Lozano | | Student Brigade |
+| Nicolas Saavedra | | Clothes in Bogotá |
+| Sergio Oliveros |  | Adressing sensor and computing bottlenecks in Robotics |
+| Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá |
 
 # 4. Interview Situations
 
