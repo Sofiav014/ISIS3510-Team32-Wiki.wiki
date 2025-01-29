@@ -139,15 +139,15 @@ Finishing questions:
 
 # 3. Interview Summary
 
-| Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
-| ----------- | ----------- | ------- | -------------- | ----------------- |
-| Wyo Hann Chu | | Adressing sensor and computing bottlenecks in Robotics |
-| Wyo Hann Chu | | SportHub |
-| Ana Sofia Padilla | | Student Brigade |
-| Leidy Johana Lozano | | Student Brigade |
-| Nicolas Saavedra | | Clothes in Bogotá |
-| Sergio Oliveros |  | Adressing sensor and computing bottlenecks in Robotics |
-| Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá |
+|# | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
+| - | ----------- | ----------- | ------- | -------------- | ----------------- |
+| 1 | Wyo Hann Chu | | Adressing sensor and computing bottlenecks in Robotics |
+| 2 | Wyo Hann Chu | | SportHub |
+| 3 | Ana Sofia Padilla | | Student Brigade |
+| 4 | Leidy Johana Lozano | | Student Brigade |
+| 5 | Nicolas Saavedra | | Clothes in Bogotá |
+| 6 | Sergio Oliveros |  | Adressing sensor and computing bottlenecks in Robotics |
+| 7 | Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá |
 
 # 4. Interview Situations
 
