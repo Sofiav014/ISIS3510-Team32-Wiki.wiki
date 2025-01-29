@@ -31,7 +31,7 @@ Each interviewer has the flexibility to incorporate these questions naturally in
 
 | Background Information | Purpose |
 | ------------------------ | ------- |
-| _Would you mind telling me a bit about your background, such as your name, major, year/semester, and general experience with university life?_ | This question aims to gather basic background information about the interviewee, including their name, academic major, current year or semester, and overall experience with university life. Understanding their background provides context for their responses, allowing the interviewer to interpret their perspectives more effectively. |
+| _Would you mind telling me a bit about you, such as your name, occupation and age?_ | This question aims to gather basic background information about the interviewee, including their name, academic major, current year or semester, and overall experience with university life. Understanding their background provides context for their responses, allowing the interviewer to interpret their perspectives more effectively. |
 
 ## Questions for Student Brigade
 
