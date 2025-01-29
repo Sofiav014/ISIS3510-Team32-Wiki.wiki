@@ -84,7 +84,33 @@ If the interviewee has not experienced any emergency, we proceed with the follow
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _What do you do with clothes you no longer wear but are still in good condition?_ | Identify whether people already donate, repurpose, or throw away clothes. | _Open_ |
+| _How often do you clean out your closet?_ | Understand how frequently people assess their wardrobe and make decisions about unused clothes. | _Closed (multiple-choice: once a month, once a year, etc.)_ |
+| _What influences your decision to get rid of clothes?_ | Identify the motivations behind discarding clothes (e.g., trends, fit, wear, emotional attachment). | _Open_ |
+| When you decide to get rid of clothes, how do you usually go about it? | Understand existing behaviors—whether they sell, donate, repurpose, or throw away. | _Open_ |
+| _Have you ever considered donating clothes? Why or why not?_ | Identify if they have thought about donating and their reasoning for not doing so. | _Open_ | 
+
+If the interviewee has not considered donating, we proceed with the following questions: 
+
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _What are some reasons that have stopped you from donating clothes? (e.g., time, lack of information, convenience, trust in organizations)_ | Discover the specific obstacles preventing them from donating. | _Open_ |
+| _Do you know where or how to donate clothes in your area?_ | Assess if the lack of awareness or accessibility is a barrier. | _Closed (Yes / No)_ | 
+| _Have you ever looked for information on how to donate clothes? Why or why not?_ | Understand whether a lack of information is a major barrier. | _Open_ |
+| _ Do you think donating clothes is more or less convenient than other options like reselling or throwing them away? Why?_ | Compare perceived difficulty across options. | _Open_ |
+
+If the interviewee answers positively about donating:
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _How did you first learn about clothing donation?_ | Identify common sources of awareness. | _Open_ |
+| _What do you look for in a donation center or organization?_ | Identify what makes a charity or donation site trustworthy and attractive. | _Open_ |
+| _Have you ever faced challenges when donating clothes? If so, what were they?_ | Understand potential pain points in the donation process. | _Open_ |
+| _Do you usually donate to the same place, or do you switch between different organizations?_ | Assess user loyalty and willingness to try different donation channels. | _Open_ |
+
+Finishing questions:
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _How valuable would it be to have a single place where you could easily see donation options near you?_ | Determine perceived usefulness of an accessible donation platform. | _Closed (Scale-based: Not valuable – Very valuable)_ | 
+| _If there was a way to quickly check which organizations need specific clothing items, would you be more inclined to donate?_ | Assess interest in a needs-based donation matching system. | _Closed (Yes / No)_ |
 
 
 ## Questions for Adressing sensor and computing bottlenecks in Robotics
