@@ -6,11 +6,11 @@ Analyze constraints and motivational elements that impact design decisions and y
 
 # 1. Problem Selection
 
-Four problems were selected from the [padlet](https://uniandes.padlet.org/vn_gomez/problems-202510-zo8w6g7xrmmjofmc). The selected problems are:
+Two problems were selected from the [padlet](https://uniandes.padlet.org/vn_gomez/problems-202510-zo8w6g7xrmmjofmc). The selected problems are:
 
 1. Student Brigade
-2. Food Waste
-3. Clothes in bogotá
+2. Clothes in bogotá
+3. SportHub
 4. Adressing sensor and computing bottlenecks in Robotics
 
 # 2. Interview Structure
@@ -57,7 +57,7 @@ If the interviewee has not experienced any emergency, we proceed with the follow
 | _If you found yourself in an emergency situation, what would you do?_ | | _Open_ |
 | _Can you describe your experience with reporting emergencies on campus?_ | | _Open_ |
 
-Questions for all interviewees: 
+### Questions for all interviewees: 
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
@@ -75,7 +75,7 @@ Questions for all interviewees:
 | _How quickly are you typically able to respond to emergencies once you are notified?_ | | _Open_ |
 | _Would you be interested in having a faster and accessible way for people on campus to communicate with the University’s Brigade? Why?_ | | _Open_ |
 
-## Questions for Food Waste
+## Questions for SportHub
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
