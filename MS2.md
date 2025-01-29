@@ -39,7 +39,7 @@ Each interviewer has the flexibility to incorporate these questions naturally in
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _“Have you experienced a recent emergency situation on campus?”_  | | _Closed_ |
+| _“Have you experienced a recent emergency situation on campus?”_  | | _Closed (Yes/No)_ |
 
 If the interviewee answers positively, we proceed with the following questions:
 
@@ -61,7 +61,7 @@ Questions for all interviewees:
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _Do you know what the student Brigade is?_  | | _Closed_ |
+| _Do you know what the student Brigade is?_  | | _Closed (Yes/No)_ |
 | _Would you be interested in having a faster and accessible way to communicate with the University’s Brigade? Why?_ | | _Open_ |
 
 
