@@ -25,7 +25,7 @@ The interviewer should begin by introducing themselves and explaining the purpos
 
 Each interviewer has the flexibility to incorporate these questions naturally into the introductory conversation. Below is an example of a possible structure:
 
-| Welcome and Introduction | Purpose |
+| Welcome and Introduction | Purpose | 
 | ------------------------ | ------- |
 | _Hello, I am ... and the purpose of this interview is to gather your insights on a common issue on [campus / daily life]. Would you be comfortable with me recording this interview?_ |  This question serves to inform the interviewee about the purpose of the interview and the specific topic being discussed. Additionally, it seeks to obtain their consent for recording the conversation, ensuring ethical transparency and allowing for accurate documentation of responses. It also helps establish trust and respect between the interviewer and the interviewee. |
 
@@ -35,23 +35,31 @@ Each interviewer has the flexibility to incorporate these questions naturally in
 
 ## Questions for Student Brigade
 
-| Question | Purpose |
-| -------- | ------- |
+### Questions for students with access to the brigade
+
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+
+### Questions for brigadiers
+
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+
 
 ## Questions for Food Waste
 
-| Question | Purpose |
-| -------- | ------- |
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
 
 ## Questions for Clothes in Bogotá
 
-| Question | Purpose |
-| -------- | ------- |
-| _What do you do with clothes you no longer wear but are still in good condition?_ | Identify whether people already donate, repurpose, or throw away clothes. |
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _What do you do with clothes you no longer wear but are still in good condition?_ | Identify whether people already donate, repurpose, or throw away clothes. | Open |
 ## Questions for Adressing sensor and computing bottlenecks in Robotics
 
-| Question | Purpose |
-| -------- | ------- |
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
 
 # 3. Interview Summary
 
