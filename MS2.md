@@ -39,11 +39,41 @@ Each interviewer has the flexibility to incorporate these questions naturally in
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
+| _“Have you experienced a recent emergency situation on campus?”_  | | _Closed_ |
+
+If the interviewee answers positively, we proceed with the following questions:
+
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _“Can you describe a recent emergency situation you experienced on campus?”_  | | _Open_ |
+| _“How long did it take for the brigadiers to respond to the emergency?”_ | | _Open_ |
+| _“Can you describe your experience with reporting emergencies on campus?”_ | | _Open_ |
+
+If the interviewee has not experienced any emergency, we proceed with the following questions: 
+
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _“Do you know what methods are currently available for communicating with the emergency response team?”_  | | _Open_ |
+| _“If you found yourself in an emergency situation, what would you do?”_ | | _Open_ |
+| _“Can you describe your experience with reporting emergencies on campus?”_ | | _Open_ |
+
+Questions for all interviewees: 
+
+| Question | Purpose | Type |
+| -------- | ------- | ---- |
+| _“Do you know what the student Brigade is?”_  | | _Closed_ |
+| _“Would you be interested in having a faster and accessible way to communicate with the University’s Brigade? Why?”_ | | _Open_ |
+
 
 ### Questions for brigadiers
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
+| _“Can you describe your role and responsibilities as a brigadier during campus emergencies?”_  | | _Open_ |
+| _“Currently, when an emergency occurs, by what means do you receive alerts?”_ | | _Open_ |
+| _“Have you ever missed an alert? If so, why?”_ | | _Open_ |
+| _“How quickly are you typically able to respond to emergencies once you are notified?”_ | | _Open_ |
+| _"Would you be interested in having a faster and accessible way for people on campus to communicate with the University’s Brigade? Why?"_ | | _Open_ |
 
 
 ## Questions for Food Waste
