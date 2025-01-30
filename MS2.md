@@ -192,15 +192,27 @@ Finishing questions:
 ## Interview 1 Situations
 
 | Situation | What? | How? | Why? | Who? |
-| --------- | ----- | ---- | ---- | ---- |
+|-----------|-------|------|------|------|
+| **1** | A person is trying to connect a microcontroller to their computer for the first time. | They plug in the device, but nothing happens. After searching online for drivers and troubleshooting for 30 minutes, they finally get it working. | Setting up a microcontroller can be frustrating, especially for beginners, due to compatibility issues and lack of clear documentation. | A developer or hobbyist who is interested in microcontrollers but struggles with the initial setup. |
+| **2** | A person needs to integrate a new sensor with their microcontroller but doesn’t find a compatible library. | They search GitHub and forums for a solution, eventually deciding to write their own code from scratch. | Many microcontrollers don’t have built-in support for all peripherals, making integration time-consuming. | An engineer or maker working on an IoT or automation project who often needs to work with various sensors. |
+| **3** | A developer wants to run a machine learning model on a microcontroller but realizes it’s too complex. | They attempt to optimize the model, but performance is still poor, forcing them to offload processing to another device. | Microcontrollers have limited computational power, making them unsuitable for heavy AI tasks. | Someone working on AI-powered embedded systems who wants to leverage machine learning but faces hardware limitations. |
+| **4** | A person is developing a real-time embedded application and struggles with debugging. | They use serial prints to diagnose issues, but it’s slow and inefficient. They wish there were better debugging tools. | Debugging on microcontrollers is often difficult due to limited feedback mechanisms. | A software or embedded engineer working on low-level systems who needs efficient debugging tools. |
 
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
 ## Interview 2 Situations
 
+
 | Situation | What? | How? | Why? | Who? |
-| --------- | ----- | ---- | ---- | ---- |
+|-----------|-------|------|------|------|
+| **1** | A person sends multiple messages in a group chat, asking if anyone wants to play but gets few or no responses. | They check their phone repeatedly, sighing in frustration. Eventually, they stop trying and give up on playing that day. | Organizing a game is difficult because people don’t always respond quickly or commit to playing. | Someone who enjoys playing sports but struggles to find enough players regularly. |
+| **2** | A person opens a sports facility website to check availability but sees limited information. | They switch between different websites and call a venue to ask about slots. After a long wait, they hang up and decide not to book. | Finding available courts is time-consuming, and lack of real-time information discourages booking. | A casual player who wants to play spontaneously but is put off by complicated booking processes. |
+| **3** | A group of friends arrives at a sports venue without a reservation, hoping to find an open court. | They walk around, checking for empty spots, but all are taken. They end up waiting or leaving. | There is no easy way to check real-time availability before arriving. | A group that plays casually and prefers flexibility but is frustrated by lack of open courts. |
+| **4** | A person tries to book a venue online but finds the process confusing or requires too many steps. | They frown at their screen, switching between tabs to compare locations and prices. Eventually, they abandon the booking. | Booking should be quick and simple, but unclear pricing or complicated steps make it frustrating. | Someone who wants to play but doesn’t have time to go through a long booking process. |
+| **5** | A player joins a game but realizes they don’t know anyone there. | They hesitate before stepping onto the court, looking unsure. During the game, they slowly start engaging. | Meeting new people through sports is exciting but can be intimidating at first. | A sports enthusiast who wants to play more often but lacks a consistent group of friends to play with. |
+| **6** | A person tries to split the cost of a court booking among friends. | They send payment requests via a messaging app, but some people delay paying. | Handling payments manually is inconvenient, and some people forget to contribute. | Someone who frequently books courts and struggles to get everyone to pay their share on time. |
+
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
