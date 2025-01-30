@@ -272,4 +272,22 @@ SportHub Jorney Map:
 
 # 6. Brainstorming Process
 
+The brainstorming process was conducted by the team during a scheduled session on January 30th, 2025. The session was structured following the Design Thinking process, specifically within the Ideate stage. The purpose of this brainstorming was to develop innovative solutions for the problem of SportHub and Clothes in Bogotá.
+
+Prior to the brainstorming session, the team completed the Empathize and Define stages by conducting user interviews and synthesizing insights, which are documented in previous sections. The team employed the Divergence-Convergence pattern to first generate a broad range of ideas before refining them into feasible solutions.
+
+## Divergence
+
+The first stage of the brainstorming process focused on generating a wide range of ideas without restrictions, allowing for creativity and free thinking.
+
+Methodology Used:
+
+1. Collaborative Ideation Board
+   * The team used a Miro board to document and categorize ideas.
+   * Each team member contributed ideas through virtual sticky notes.
+2. Live Discussion & Debate
+   * The team engaged in an open discussion to expand on ideas and identify connections between different concepts.
+   * All ideas were documented without judgment to maintain creativity.
+
+
 # 7. Solution Prototype
