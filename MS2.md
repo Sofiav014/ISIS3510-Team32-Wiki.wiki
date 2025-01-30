@@ -243,8 +243,11 @@ Finishing questions:
 ## Interview 5 Situations
 
 | Situation | What? | How? | Why? | Who? |
-| --------- | ----- | ---- | ---- | ---- |
-
+|-----------|-------|------|------|------|
+| **1** | A person struggles to decide which clothes to donate due to emotional attachment. | They find it difficult to part with clothes they haven’t worn in over a year but still feel connected to. | Emotional bonding with clothing items can make the donation process challenging, even when the clothes are no longer used. | Someone who values sentimental items but wants to declutter or donate responsibly. |
+| **2** | A person faces challenges finding reliable donation centers or organizations. | They rely on family members to handle donations but are unsure of the process or where the clothes end up. | Lack of transparency or accessibility in donation systems can discourage people from donating regularly. | Individuals who want to donate but lack information about trustworthy organizations. |
+| **3** | A person has clothes in poor condition (e.g., holes, stains) and doesn’t know how to recycle them properly. | They repurpose the clothes as rags or other household items but are unsure if this is the most sustainable option. | Limited knowledge about recycling options for damaged clothing can lead to inefficient or incomplete recycling efforts. | Someone who wants to recycle clothes responsibly but lacks guidance on proper methods. |
+| **4** | A person feels overwhelmed by the amount of unused clothes in their closet. | They clean out their closet only once every year or two, leading to clutter and decision fatigue. | Infrequent closet cleaning can result in a buildup of unused clothes, making it harder to manage and donate effectively. | Individuals who struggle with organization or procrastination in managing their wardrobe. |
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
