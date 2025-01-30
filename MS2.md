@@ -220,6 +220,11 @@ Finishing questions:
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
+|**1** | | | | |
+|**2** | | | | |
+|**3** | | | | |
+|**4** | | | | |
+|**5** | | | | |
 
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
