@@ -257,16 +257,18 @@ Finishing questions:
 | 3 | A person holds a phone and browses a second-hand marketplace app. A pile of clothes is next to them | There is hesitation when switching between the "sell" and "donate" options. A slight frown appears when comparing potential earnings versus giving them away | Selling offers financial benefits, while donating feels like a positive action. The difficulty of donation compared to selling influences the decision | A budget-conscious individual who cares about sustainability but also sees selling as a practical choice |
 | 4 | A person sits in front of a computer, typing “where to donate clothes near me” into a search engine. | Clicking through multiple pages, a look of frustration appears. Browsing slows as information becomes unclear, and after a few minutes, the search is abandoned | Finding a donation center is not straightforward. Lack of structured, updated information makes it easier to give up rather than complete the donation | A well-intentioned donor who wants to contribute but lacks time to navigate unclear donation processes |
 
-	
-
-
-
-
-
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
 
 # 5. Journey Maps
+
+Clothes in Bogotá Journey Map:
+
+![Clothes in Bogotá Journey Map](https://github.com/user-attachments/assets/21716145-e913-451b-882c-af019724b5ef)
+
+SportHub Jorney Map:
+
+![SportHub Journey Map](https://github.com/user-attachments/assets/6227b272-c6a8-4207-b2bd-dc1c7c2cf461)
 
 # 6. Brainstorming Process
 
