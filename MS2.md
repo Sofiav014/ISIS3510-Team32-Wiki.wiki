@@ -136,13 +136,13 @@ Finishing questions:
 
 |# | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
 | - | ----------- | ----------- | ------- | -------------- | ----------------- |
-| 1 | Wyo Hann Chu | | Adressing sensor and computing bottlenecks in Robotics |
-| 2 | Wyo Hann Chu | | SportHub |
-| 3 | Ana Sofia Padilla | | Student Brigade |
-| 4 | Leidy Johana Lozano | | Student Brigade |
-| 5 | Nicolas Saavedra | | Clothes in Bogotá |
-| 6 | Sergio Oliveros |  | Adressing sensor and computing bottlenecks in Robotics |
-| 7 | Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá | [Full Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | [Summary](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+| [1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-1-situations) | Wyo Hann Chu | | Adressing sensor and computing bottlenecks in Robotics |
+| [2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-2-situations) | Wyo Hann Chu | | SportHub |
+| [3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-3-situations) | Ana Sofia Padilla | | Student Brigade |
+| [4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-4-situations) | Leidy Johana Lozano | | Student Brigade |
+| [5](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-5-situations) | Nicolas Saavedra | | Clothes in Bogotá |
+| [6](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-6-situations) | Sergio Oliveros |  | Adressing sensor and computing bottlenecks in Robotics |
+| [7](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-7-situations) | Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá | [Full Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | [Summary](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 # 4. Interview Situations
 
