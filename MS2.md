@@ -195,35 +195,54 @@ Finishing questions:
 | --------- | ----- | ---- | ---- | ---- |
 
 
+[Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
+
 ## Interview 2 Situations
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
+
+[Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
 ## Interview 3 Situations
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
 
+
+[Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
+
 ## Interview 4 Situations
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
+
+
+[Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
 ## Interview 5 Situations
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
 
+
+[Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
+
 ## Interview 6 Situations
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
 
+
+[Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
+
 ## Interview 7 Situations
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
+
+
+[Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
 
 # 5. Journey Maps
