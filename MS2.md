@@ -6,7 +6,7 @@ Analyze constraints and motivational elements that impact design decisions and y
 
 # 1. Problem Selection
 
-Two problems were selected from the [padlet](https://uniandes.padlet.org/vn_gomez/problems-202510-zo8w6g7xrmmjofmc). The selected problems are:
+Four problems were selected from the [padlet](https://uniandes.padlet.org/vn_gomez/problems-202510-zo8w6g7xrmmjofmc). The selected problems are:
 
 1. Student Brigade
 2. Clothes in bogotá
