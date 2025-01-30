@@ -240,6 +240,15 @@ Finishing questions:
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
+| 1 | A person stuffs clothes into a plastic bag and hands it to a family member, trusting them to pass it along to those in need | Actions are quick, almost routine-like, without second-guessing. A look of relief appears once the bag is out of sight | Donating through a family member is easier than finding a donation center. Trust in personal networks makes this method more appealing | Someone who has donated before but only within a family system, never through a formal organization|
+| 2 | A person takes clothes out of a closet and places them on the bed, sorting through them | Movements are slow and hesitant. A sigh follows as certain items are picked up and put back. The person seems unsure about what to keep or remove | There is uncertainty about whether the clothes might still be useful. Sentimental attachment or lack of clarity about donation options might be factors | A frequent shopper or trend follower who accumulates clothes and struggles with decluttering decisions |
+| 3 | A person holds a phone and browses a second-hand marketplace app. A pile of clothes is next to them | There is hesitation when switching between the "sell" and "donate" options. A slight frown appears when comparing potential earnings versus giving them away | Selling offers financial benefits, while donating feels like a positive action. The difficulty of donation compared to selling influences the decision | A budget-conscious individual who cares about sustainability but also sees selling as a practical choice |
+| 4 | A person sits in front of a computer, typing “where to donate clothes near me” into a search engine. | Clicking through multiple pages, a look of frustration appears. Browsing slows as information becomes unclear, and after a few minutes, the search is abandoned | Finding a donation center is not straightforward. Lack of structured, updated information makes it easier to give up rather than complete the donation | A well-intentioned donor who wants to contribute but lacks time to navigate unclear donation processes |
+
+	
+
+
+
 
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
