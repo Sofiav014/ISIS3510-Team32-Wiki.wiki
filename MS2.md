@@ -222,9 +222,9 @@ Finishing questions:
 | --------- | ----- | ---- | ---- | ---- |
 | **1** | University brigadiers receive emergency alerts via WhatsApp. | When an emergency occurs, someone in the group sends a message indicating the incident’s location, and brigadiers respond based on their availability. | The WhatsApp communication system allows for a quick and coordinated response, although not all situations are serious. | Campus brigadiers, including students and administrative staff. |
 | **2** | There was an earthquake at the university. | Some people felt it and were somewhat concerned, but it was not considered a significant emergency. | The event did not cause significant damage, and the university community was informed about the situation. | The entire university community, including brigadiers and students. |
-| **3** | A student who feels dizzy or sick receives assistance from the brigadiers. | | | |
-| **4** | The university has an emergency hotline that filters and redirects calls before activating a brigadier response. | | | |
-| **5** | | | | |
+| **3** | A student who feels dizzy or sick receives assistance from the brigadiers. | When someone feels unwell in class, a brigadier available in the WhatsApp group responds and goes to the classroom. | The protocol is designed to provide a quick response to minor medical emergencies without triggering a general alarm. | Students, brigadiers, and campus security staff. |
+| **4** | The university has an emergency hotline that filters and redirects calls before activating a brigadier response. | People must call a specific number, where an operator decides whether the emergency requires a brigadier’s intervention. | This system prevents false emergencies and helps prioritize real incidents that need urgent attention. | University emergency hotline operators and brigadiers. |
+| **5** | A student suggests implementing a faster and more accessible communication system for emergencies on campus. | He acknowledges that the current system relies on phone calls to a university emergency number but believes a more efficient method could be useful. | Although the current system works, it requires calling a number and being redirected, which could delay response time. A more direct way to contact the brigadiers could improve emergency handling. | The student (Alejandro Díaz-Granados) and the university's emergency response team. |
 
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
