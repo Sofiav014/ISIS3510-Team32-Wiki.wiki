@@ -88,18 +88,18 @@ If the interviewee has not experienced any emergency, we proceed with the follow
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
 | _Do you know what the student Brigade is?_  | Asses if the student brigade is known around campus or if it is an issue that could be addressed. | _Closed (Yes/No)_ |
-| _Would you be interested in having a faster and accessible way to communicate with the University’s Brigade? Why?_ | Asses if the interviewee has an existing interest in the issue of communicating with the brigade and if they could be interested in a we might develop. | _Open_ |
+| _Would you be interested in having a faster and accessible way to communicate with the University’s Brigade? Why?_ | Asses if the interviewee has an existing interest in the issue of communicating with the brigade and if they could be interested in a solution we might develop. | _Open_ |
 
 
 ### Questions for brigadiers
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _Can you describe your role and responsibilities as a brigadier during campus emergencies?_  | | _Open_ |
-| _Currently, when an emergency occurs, by what means do you receive alerts?_ | | _Open_ |
-| _Have you ever missed an alert? If so, why?_ | | _Open_ |
-| _How quickly are you typically able to respond to emergencies once you are notified?_ | | _Open_ |
-| _Would you be interested in having a faster and accessible way for people on campus to communicate with the University’s Brigade? Why?_ | | _Open_ |
+| _Can you describe your role and responsibilities as a brigadier during campus emergencies?_  | Understand the experience of brigadiers and any challenges they may face, to also assess if they could be addressed by an app-based solution. | _Open_ |
+| _Currently, when an emergency occurs, by what means do you receive alerts?_ | IIdentify how brigadiers get alerts about emergencies throughout campus and assess if it is an efficient channel. | _Open_ |
+| _Have you ever missed an alert? If so, why?_ | Determine the effectiveness and efficiency of the current alert system and identify any issues with it. | _Open_ |
+| _How quickly are you typically able to respond to emergencies once you are notified?_ | Assess the response time of brigadiers and identify factors that influence it. Also, to understand if the issues concerning brigadier responses are due to problems with notifications of emergencies or with the response time or brigadiers. | _Open_ |
+| _Would you be interested in having a faster and accessible way for people on campus to communicate with the University’s Brigade? Why?_ | Asses if the interviewee has an existing interest in the issue of communicating emergencies around campus and if they could be interested in a solution we might develop. | _Open_ |
 
 ## Questions for SportHub
 
