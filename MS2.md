@@ -152,8 +152,8 @@ Finishing questions:
 
 |# | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
 | - | ----------- | ----------- | ------- | -------------- | ----------------- |
-| [1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-1-situations) | Wyo Hann Chu | David Burgos Méndez | Adressing sensor and computing bottlenecks in Robotics |
-| [2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-2-situations) | Wyo Hann Chu | Federico Melo Barrero | SportHub |
+| [1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-1-situations) | Wyo Hann Chu | David Burgos Méndez | Adressing sensor and computing bottlenecks in Robotics | [Full Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/w_chu_uniandes_edu_co/EQ4hfHZYELFCgqKg-On-h5oB7kjKA9FksnZfnTmj0qKhdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6PSSiw)
+| [2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-2-situations) | Wyo Hann Chu | Federico Melo Barrero | SportHub | [Full Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/w_chu_uniandes_edu_co/EV-hWsQ28-pNig005Y9ayvEBeBL5QHrFdCbC0LEaCMBfdA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=szynF4)
 | [3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-3-situations) | Ana Sofia Padilla | | Student Brigade |
 | [4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-4-situations) | Leidy Johana Lozano | | Student Brigade |
 | [5](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-5-situations) | Nicolas Saavedra | | Clothes in Bogotá |
