@@ -4,6 +4,33 @@ In this Micro Sprint you will:
 Explore different methods for collecting and analyzing data from a context.  
 Analyze constraints and motivational elements that impact design decisions and you will get a deeper understanding of the Design Thinking methodology
 
+# Table of Contents
+
+* [1. Problem Selection](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#1-problem-selection)
+* [2. Interview Structure](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#2-interview-structure)
+  * [Introduction and Background Information](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#introduction-and-background-information)
+  * [Questions for Student Brigade](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#questions-for-student-brigade)
+    * [Questions for students with access to the brigade](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#questions-for-students-with-access-to-the-brigade)
+    * [Questions for all interviewees](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#questions-for-all-interviewees)
+    * [Questions for brigadiers](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#questions-for-brigadiers)
+  * [Questions for SportHub](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#questions-for-sporthub)
+  * [Questions for Clothes in Bogotá](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#questions-for-clothes-in-bogot%C3%A1)
+  * [Questions for Adressing sensor and computing bottlenecks in Robotics](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#questions-for-adressing-sensor-and-computing-bottlenecks-in-robotics)
+* [3. Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
+* [4. Interview Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#4-interview-situations)
+  * [Interview 1 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-1-situations)
+  * [Interview 2 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-2-situations)
+  * [Interview 3 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-3-situations)
+  * [Interview 4 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-4-situations)
+  * [Interview 5 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-5-situations)
+  * [Interview 6 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-6-situations)
+  * [Interview 7 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-7-situations)
+* [5. Journey Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#5-journey-maps)
+* [6. Brainstorming Process](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#6-brainstorming-process)
+* [7. Solution Prototype](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#7-solution-prototype)
+
+
+
 # 1. Problem Selection
 
 Four problems were selected from the [padlet](https://uniandes.padlet.org/vn_gomez/problems-202510-zo8w6g7xrmmjofmc). The selected problems are:
