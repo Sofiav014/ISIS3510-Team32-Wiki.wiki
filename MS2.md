@@ -66,15 +66,15 @@ Each interviewer has the flexibility to incorporate these questions naturally in
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _“Have you experienced a recent emergency situation on campus?”_  | | _Closed (Yes/No)_ |
+| _“Have you experienced a recent emergency situation on campus?”_  | Gather information about people who have experienced emergency incidents to undestand the context or asses if even the people who have no experienced emergencies on campus know about the brigade and how to get in contact with them. | _Closed (Yes/No)_ |
 
 If the interviewee answers positively, we proceed with the following questions:
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _Can you describe a recent emergency situation you experienced on campus?_  | | _Open_ |
-| _How long did it take for the brigadiers to respond to the emergency?_ | | _Open_ |
-| _Can you describe your experience with reporting emergencies on campus?_ | | _Open_ |
+| _Can you describe a recent emergency situation you experienced on campus?_  | Gather first hand information about emergencies on campus and the response of the brigade on these cases. | _Open_ |
+| _How long did it take for the brigadiers to respond to the emergency?_ | Identify if the time of response from Brigadiers during emergencies is an issue. | _Open_ |
+| _Can you describe your experience with reporting emergencies on campus?_ | Understand the esperience opf the user and identify possible issues or inconviniences with the expirience of reporting incidents on campus | _Open_ |
 
 If the interviewee has not experienced any emergency, we proceed with the following questions: 
 
