@@ -227,8 +227,11 @@ Finishing questions:
 ## Interview 4 Situations
 
 | Situation | What? | How? | Why? | Who? |
-| --------- | ----- | ---- | ---- | ---- |
-
+|-----------|-------|------|------|------|
+| **1** | A student needs to report an emergency but doesn’t remember the contact number. | They look for a phone in the nearest classroom and attempt to call the emergency extension, assuming they can find it quickly. | Students may not memorize emergency contact numbers, making response times slower in critical situations. | Any student or faculty member on campus who may need to report an emergency. |
+| **2** | A student is unsure about how to react in an emergency beyond calling the brigade. | They provide location details over the phone but are uncertain about other immediate actions they could take. | Lack of awareness about basic emergency response procedures can lead to hesitation or inefficiency in handling situations. | Students, staff, and the emergency brigade team who rely on effective first-response actions. |
+| **3** | A student witnesses an emergency but doesn’t know how the brigade operates. | They see someone being assisted by the emergency team but don’t engage further, as they are unaware of the brigade’s responsibilities. | Limited visibility and knowledge about the student brigade reduce confidence in its role and impact. | Students who may need help or want to participate in the brigade. |
+| **4** | A student wonders if the emergency team might miss a call during an urgent situation. | They compare it to calling technical support and assume it would be answered quickly. | The efficiency of the system is assumed based on past interactions, but there’s no personal experience confirming it. | Students and faculty who need reassurance about the reliability of the emergency response system. |
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
 
