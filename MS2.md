@@ -220,11 +220,11 @@ Finishing questions:
 
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
-|**1** | | | | |
-|**2** | | | | |
-|**3** | | | | |
-|**4** | | | | |
-|**5** | | | | |
+| **1** | University brigadiers receive emergency alerts via WhatsApp. | When an emergency occurs, someone in the group sends a message indicating the incident’s location, and brigadiers respond based on their availability. | The WhatsApp communication system allows for a quick and coordinated response, although not all situations are serious. | Campus brigadiers, including students and administrative staff. |
+| **2** | There was an earthquake at the university. | Some people felt it and were somewhat concerned, but it was not considered a significant emergency. | The event did not cause significant damage, and the university community was informed about the situation. | The entire university community, including brigadiers and students. |
+| **3** | A student who feels dizzy or sick receives assistance from the brigadiers. | | | |
+| **4** | The university has an emergency hotline that filters and redirects calls before activating a brigadier response. | | | |
+| **5** | | | | |
 
 
 [Back to Interview Summary](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#3-interview-summary)
