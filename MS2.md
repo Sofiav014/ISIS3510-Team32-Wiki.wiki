@@ -80,15 +80,15 @@ If the interviewee has not experienced any emergency, we proceed with the follow
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _Do you know what methods are currently available for communicating with the emergency response team?_  | | _Open_ |
-| _If you found yourself in an emergency situation, what would you do?_ | | _Open_ |
+| _Do you know what methods are currently available for communicating with the emergency response team?_  | Asses if the user has knowledge of how to contact the brigade. | _Open_ |
+| _If you found yourself in an emergency situation, what would you do?_ | Understand the user experience and thought process in the case of an emergency and identify if any issues would arrive pertaining to the student brigade. | _Open_ |
 
 ### Questions for all interviewees: 
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
-| _Do you know what the student Brigade is?_  | | _Closed (Yes/No)_ |
-| _Would you be interested in having a faster and accessible way to communicate with the University’s Brigade? Why?_ | | _Open_ |
+| _Do you know what the student Brigade is?_  | Asses if the student brigade is known around campus or if it is an issue that could be addressed. | _Closed (Yes/No)_ |
+| _Would you be interested in having a faster and accessible way to communicate with the University’s Brigade? Why?_ | Asses if the interviewee has an existing interest in the issue of communicating with the brigade and if they could be interested in a we might develop. | _Open_ |
 
 
 ### Questions for brigadiers
