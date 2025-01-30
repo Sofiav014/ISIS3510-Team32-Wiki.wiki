@@ -152,8 +152,8 @@ Finishing questions:
 
 |# | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
 | - | ----------- | ----------- | ------- | -------------- | ----------------- |
-| [1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-1-situations) | Wyo Hann Chu | | Adressing sensor and computing bottlenecks in Robotics |
-| [2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-2-situations) | Wyo Hann Chu | | SportHub |
+| [1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-1-situations) | Wyo Hann Chu | David Burgos Méndez | Adressing sensor and computing bottlenecks in Robotics |
+| [2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-2-situations) | Wyo Hann Chu | Federico Melo Barrero | SportHub |
 | [3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-3-situations) | Ana Sofia Padilla | | Student Brigade |
 | [4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-4-situations) | Leidy Johana Lozano | | Student Brigade |
 | [5](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-5-situations) | Nicolas Saavedra | | Clothes in Bogotá |
