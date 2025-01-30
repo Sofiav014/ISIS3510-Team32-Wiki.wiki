@@ -27,6 +27,8 @@ Analyze constraints and motivational elements that impact design decisions and y
   * [Interview 7 Situations](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#interview-7-situations)
 * [5. Journey Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#5-journey-maps)
 * [6. Brainstorming Process](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#6-brainstorming-process)
+  * [Divergence](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#divergence)
+  * [Convergence](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#convergence)
 * [7. Solution Prototype](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#7-solution-prototype)
 
 
