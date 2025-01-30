@@ -132,10 +132,6 @@ Finishing questions:
 | _If you were to use a smartphone as a microcontroller, what specific hardware and software features would be most crucial for you?_ | Crucial needs the user may need when using our solution | _Open_ |
 | _How do you view the potential of incorporating control systems engineering tools, such as those found in MATLAB/Simulink, directly into a smartphone-based development environment?_ | How the user see potential use in our solution | _Open_ |
 
-
-
-
-
 # 3. Interview Summary
 
 |# | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
@@ -149,6 +145,43 @@ Finishing questions:
 | 7 | Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá | [Full Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | [Summary](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 # 4. Interview Situations
+
+## Interview 1 Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+
+
+## Interview 2 Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+
+## Interview 3 Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+
+## Interview 4 Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+
+## Interview 5 Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+
+## Interview 6 Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+
+## Interview 7 Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+
 
 # 5. Journey Maps
 
