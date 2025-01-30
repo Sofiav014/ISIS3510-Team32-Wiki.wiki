@@ -146,7 +146,7 @@ Finishing questions:
 | 4 | Leidy Johana Lozano | | Student Brigade |
 | 5 | Nicolas Saavedra | | Clothes in Bogotá |
 | 6 | Sergio Oliveros |  | Adressing sensor and computing bottlenecks in Robotics |
-| 7 | Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá |
+| 7 | Sofia Velasquez | Daniela Velasquez | Clothes in Bogotá | [Full Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | [Summary](https://uniandes-my.sharepoint.com/:v:/g/personal/s_velasquezm2_uniandes_edu_co/EYJ9g1i0ltxPuSuPAGi-PVIBTlNGtjObh7XVpKh357xPQg?e=jrfWDy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 # 4. Interview Situations
 
