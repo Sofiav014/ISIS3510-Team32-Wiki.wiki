@@ -300,5 +300,7 @@ Methodology Used:
    * The team engaged in an open discussion to expand on ideas and identify connections between different concepts.
    * All ideas were documented without judgment to maintain creativity.
 
+![Brainstorming MS2 (1)](https://github.com/user-attachments/assets/ff393802-03db-452a-a48b-53fa69553d2e)
+
 
 # 7. Solution Prototype
