@@ -300,7 +300,16 @@ Methodology Used:
    * The team engaged in an open discussion to expand on ideas and identify connections between different concepts.
    * All ideas were documented without judgment to maintain creativity.
 
-![Brainstorming MS2 (1)](https://github.com/user-attachments/assets/ff393802-03db-452a-a48b-53fa69553d2e)
+![Brainstorming MS2 Divergence](https://github.com/user-attachments/assets/ff393802-03db-452a-a48b-53fa69553d2e)
+
+After categorizing the ideas, the team chose SportHub as the focus for the Convergence stage.
+
+
+## Convergence
+
+The second stage of the brainstorming process was Convergence, where the team refined and selected the most impactful, feasible solutions for SportHub.
+
+The team utilized a second Padlet post-it board as a refinement tool, allowing members to extract ideas from the initial board, enhance them, merge related concepts, or introduce new suggestions inspired by the existing ones.
 
 
 # 7. Solution Prototype
