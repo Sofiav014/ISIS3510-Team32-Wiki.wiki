@@ -78,6 +78,22 @@ If the interviewee has not experienced any emergency, we proceed with the follow
 
 | Question | Purpose | Type |
 | -------- | ------- | ---- |
+| _Have you ever booked a sports facility online?_ | To validate if the user has experience with online sports facility booking. | _Closed (Yes/No)_ |
+| _Do you usually struggle to find available sports venues when you want to play?_ | To understand if availability is a common issue for users. | _Closed (Yes/No)_ |
+| _Is it easy for you to organize matches with enough players when booking a sports venue?_ | To identify challenges in gathering enough players. | _Closed (Yes/No)_ |
+| _What is your usual process for organizing a sports game with friends or other players?_ | To learn how users currently handle game organization. | _Open_ |
+| _What are the biggest challenges you face when trying to book a sports venue?_ | To identify pain points and areas where the app could provide value. | _Open_ |
+| _How often do you find yourself needing extra players to complete a match?_ | To validate the need for a feature that allows others to join existing games. | _Open_ |
+| _What factors influence your choice of a sports venue (e.g., price, location, availability, amenities)?_ | To understand user preferences when choosing a venue. | _Probing_ |
+| _How important is it for you to see real-time availability of sports venues before booking?_ | To validate the need for real-time booking updates. | _Checking_ |
+| _Do you ever find it difficult to coordinate payments when booking a venue with multiple players?_ | To assess the potential value of integrated payment solutions. | _Closed (Yes/No)_ |
+| _What are your biggest frustrations with the current ways of booking and organizing sports games?_ | To uncover pain points in the current solutions. | _Probing_ |
+| _How would you feel about an app that allows you to create a match, set the number of players needed, and let others join in?_ | To gauge interest in the core feature of SportHUB. | _Open_ |
+| _What are some potential advantages you see in using an app to organize and find sports matches?_ | To identify benefits that could be emphasized in the app. | _Open_ |
+| _What concerns or reservations do you have about using an app to book sports venues and organize matches?_ | To understand potential barriers to adoption. | _Open_ |
+| _If you were to use an app like SportHUB, what specific features would be most crucial for you?_ | To determine key features that users expect. | _Probing_ |
+| _How do you view the potential of integrating features like in-app chat, automated scheduling, or ranking systems for players?_ | To explore additional functionalities that might enhance the user experience. | _Probing_ |
+
 
 ## Questions for Clothes in Bogotá
 
