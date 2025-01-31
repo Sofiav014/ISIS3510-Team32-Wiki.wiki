@@ -8,9 +8,15 @@ In this Micro Sprint you will:
 
 # Table of contents
 
+* [1. Brainstorming Process](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#1-brainstorming-process)
+*
+* [3. XY Empathy Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#3-xy-empathy-maps)
+* [4. YX Personas](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#4-yx-personas)
+* [5. Solution](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#5-solution)
+
 # 1. Brainstorming Process
 
-# 2. The Decision Process (Divergence & Convergence strategic)
+# 2. The Decision Process (Divergence & Convergence Strategy)
 
 # 3. XY Empathy Maps
 
