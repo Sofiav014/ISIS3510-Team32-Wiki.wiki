@@ -319,5 +319,7 @@ The second stage of the brainstorming process was Convergence, where the team re
 
 The team utilized a second Padlet post-it board as a refinement tool, allowing members to extract ideas from the initial board, enhance them, merge related concepts, or introduce new suggestions inspired by the existing ones.
 
+![Brainstorming MS2 Convergence](https://github.com/user-attachments/assets/7a2f8045-60bd-4709-b778-dc368daea79d)
+
 
 # 7. Solution Prototype
