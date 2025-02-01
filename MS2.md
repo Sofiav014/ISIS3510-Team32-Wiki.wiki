@@ -326,3 +326,6 @@ The team utilized a second Padlet post-it board as a refinement tool, allowing m
 
 [Prototype](https://www.figma.com/proto/fc4nUFbTHInn6PWIfnVfFr/SportHub?node-id=2-3&t=00qCKGA2q5og6G9B-1)
 
+# 8. Solution Video
+
+[Video Link](https://youtu.be/xLheCasmrWg)
