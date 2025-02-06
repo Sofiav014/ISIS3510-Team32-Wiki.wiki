@@ -21,6 +21,8 @@ In this Micro Sprint, you will:
 # 3. XY Empathy Maps.
 
 # 4. Personas.
+## Persona 1: His name is Alejandro Diaz. He is a university student who plays for the university’s team. He wants to be a professional basketball player so he practices every day. However, he is bad a making friends and his current ones don’t like to play basketball with him. 
+
 ![personaAlejandro](https://github.com/user-attachments/assets/e6c5dfd0-aa94-46f1-a016-08f6fdf0b542)
 
 
