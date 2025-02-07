@@ -10,8 +10,6 @@ In this Micro Sprint, you will:
 
 * [1. Brainstorming Process](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#1-brainstorming-process)
 * [2. The Decision Process (Divergence & Convergence Method)](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#2-the-decision-process-divergence--convergence-strategy)
-
-
 * [3. Empathy Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#3-xy-empathy-maps)
   * [Eric](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#eric)
   * [Alejandro](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#alejandro)
@@ -24,6 +22,71 @@ In this Micro Sprint, you will:
 * [5. Solution](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#5-solution)
 
 # 1. Brainstorming Process.
+
+### Overview
+
+The brainstorming process was conducted as part of the Ideation stage in the Design Thinking methodology. The objective was to generate a wide range of creative solutions for the challenges addressed by the problems selected in [MS2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2). The session was structured to maximize idea generation and later refine the most promising concepts.
+
+### Methodology
+
+The team employed a structured approach using the Divergence-Convergence Pattern, ensuring an open flow of ideas followed by a selective refinement process.
+
+#### Divergence Stage
+
+Collaborative Ideation Board:
+
+* The team used a digital board (Miro) to capture and categorize ideas.
+
+* Each team member contributed thoughts via virtual sticky notes, fostering a dynamic exchange of perspectives.
+
+Live Discussion & Expansion:
+
+* Ideas were debated and expanded upon in a real-time brainstorming session.
+
+* Participants were encouraged to think beyond conventional solutions and propose innovative concepts without judgment.
+
+#### Convergence Stage
+
+Idea Categorization:
+
+* The team organized ideas into themes, filtering out less feasible suggestions.
+
+* Concepts were grouped based on their relevance to user needs and potential impact.
+
+Evaluation Criteria:
+
+* The Rational Choice: The idea that is the most logical and feasible to implement.
+
+* The Most Likely to Delight: The idea that is expected to have the greatest positive impact on user experience.
+
+* The Darling: The idea that the team is most passionate about.
+
+* The Long Shot: A highly innovative or ambitious idea that may be difficult to implement but could yield significant results.
+
+***
+
+***
+
+The team first diverged to generate as many ideas as possible. The ideas generated were registered in the following Miro board:
+![Brainstorming MS2 Divergence](https://github.com/user-attachments/assets/ff393802-03db-452a-a48b-53fa69553d2e)
+
+After that divergence stage, the team converged to select the best idea. For the convergence stage, the team categorized the ideas into the four categories explored in class:
+
+* The rational choice
+* The most likely to delight
+* The darling
+* The long shot
+
+The categorization is shown in the following table:
+
+| **Category**                      | **Ideas** |
+|------------------------------------|------------------------------------|
+| **The Rational Choice** (Logical and Feasible) | - Smart filters for sport, date, and location <br> - Reputation system for rating past players <br> - Real-time availability of courts <br> - Cancellation prevention system <br> - Brigadiers receive specific alerts on their phone <br> - The app lists brigade roles and responsibilities |
+| **The Most Likely to Delight** (Enhances User Experience) | - Open matches with available slots <br> - AI clothing sorting assistant <br> - Anonymous donation tracking for privacy <br> - Credit system for clothing donations <br> - Virtual closet decluttering tool <br> - Charity profiles showcasing donations and impact |
+| **The Darling** (Team’s Favorite) | - Donation pickup service for scheduled free pickups <br> - AI chatbot for emergency guidance <br> - Breathing exercises feature for emergencies <br> - Panic button that contacts the brigade <br> - Smart emergency reporting system for universities |
+| **The Long Shot** (Highly Ambitious but Impactful) | - Microcontroller connectivity for sports facilities <br> - Users sending phone signals to microcontrollers <br> - Using a USB-C connection for additional data transfer <br> - Multi-category drop-off points for multiple donation types <br> - AI-powered recommendations for emergency situations |
+
+The selected project for the semester is the development of a mobile application called "SportHUB." This app is designed to simplify court reservations and match organization by connecting players and optimizing sports facility usage. The following section delves into the convergence stage of the Divergence-Convergence Pattern, detailing the reasoning behind the team’s decision to pursue this idea. It also explains why "SportHub" was ultimately chosen as the focus of the project.
 
 # 2. The Decision Process (Divergence & Convergence Method)
 
