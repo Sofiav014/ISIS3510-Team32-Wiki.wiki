@@ -13,6 +13,7 @@ In this Micro Sprint, you will:
 * [3. XY Empathy Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#3-xy-empathy-maps)
 * [4. Personas](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#4-personas)
   * [Persona 1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#persona-1)
+  * [Persona 2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#persona-2)
 * [5. Solution](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#5-solution)
 
 # 1. Brainstorming Process.
