@@ -22,19 +22,19 @@ In this Micro Sprint, you will:
 
 # 3. XY Empathy Maps.
 
-### Eric
+## Eric
 ![Eric](https://github.com/user-attachments/assets/cc2b1d19-c9c0-4b85-afa5-849b6bb0129f)
 
-### Alejandro
+## Alejandro
 ![Alejandro](https://github.com/user-attachments/assets/a316ed45-d9a5-446e-a420-48b38c093ed8)
 
-### Euber Dario
+## Euber Dario
 ![Euber Dario](https://github.com/user-attachments/assets/e0a5fb76-290e-4a6d-9504-7c7dfd56c2a1)
 
-### Lily
+## Lily
 ![Lily](https://github.com/user-attachments/assets/adae54d5-8427-4693-b6b1-e2d5c495114a)
 
-### Oscar 
+## Oscar 
 ![Oscar](https://github.com/user-attachments/assets/5ef1f7c5-eb2b-448d-8741-ca292cb4ccf3)
 
 # 4. Personas.
