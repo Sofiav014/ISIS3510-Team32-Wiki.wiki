@@ -28,8 +28,7 @@ Eric is an early planner who values his ability to book sports venues ahead of t
 
 ## Alejandro
 ![Alejandro](https://github.com/user-attachments/assets/a316ed45-d9a5-446e-a420-48b38c093ed8)
-Alejandro struggles to find good places to play his favorite sports, often feeling frustrated when reservations are required weeks in advance. He enjoys playing but is discouraged when courts are full or when his friends can’t join him. He believes the process of booking sports venues is overly complicated and that many of his friends might not be interested in the sports he likes. Alejandro frequently sees people making long-term reservations, while others arrive at courts without bookings and are forced to leave. As a result, he often plays alone or with just one friend and resorts to using rundown park courts when better options are unavailable. To secure a spot, he sometimes cancels other plans and adjusts his schedule to fit the availability of his preferred courts.
-
+Alejandro struggles to find good places to play his favorite sports, often feeling frustrated when reservations are required weeks in advance. He enjoys playing but is discouraged when courts are full or when his friends don’t join him. He believes the process of booking sports venues is overly complicated. He also feels that many of his friends might not be interested in the sports he likes. Alejandro frequently sees people making ahead of time reservations, while others arrive at courts without bookings and are forced to leave. As a result, he often plays alone and resorts to using rundown park courts when better options are unavailable. To secure a spot, he sometimes cancels other plans and adjusts his schedule to fit the availability of his preferred courts.
 
 
 ## Euber Dario
