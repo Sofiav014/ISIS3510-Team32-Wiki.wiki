@@ -162,8 +162,9 @@ Oscar is a venue manager struggling to balance multiple reservations manually, f
 
 ## Persona 1
 
-His name is Alejandro Diaz. He is a university student who plays for the university’s team. He wants to be a professional basketball player, so he practices every day. However, he is bad a making friends, and his current ones don’t like to play basketball with him. 
-![personaAlejandro](https://github.com/user-attachments/assets/e6c5dfd0-aa94-46f1-a016-08f6fdf0b542)
+His name is Armando Casas. He is a university student who plays for the university’s team. He wants to be a professional basketball player, so he practices every day. However, he is bad a making friends, and his current ones don’t like to play basketball with him. 
+![personaArmando](https://github.com/user-attachments/assets/649ddd64-2ef6-4b6b-8b9d-5df4acb03e29)
+
 
 
 ## Persona 2
