@@ -11,13 +11,13 @@ In this Micro Sprint, you will:
 * [1. Brainstorming Process](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#1-brainstorming-process)
 * [2. The Decision Process (Divergence & Convergence Method)](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#2-the-decision-process-divergence--convergence-strategy)
 
+
+* [3. Empathy Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#3-xy-empathy-maps)
   * [Eric](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#eric)
   * [Alejandro](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#alejandro)
   * [Euber Dario](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#euber-dario)
   * [Lily](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#lily)
   * [Oscar](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#oscar)
-
-* [3. Empathy Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#3-xy-empathy-maps)
 * [4. Personas](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#4-personas)
   * [Persona 1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#persona-1)
   * [Persona 2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#persona-2)
@@ -41,7 +41,7 @@ Alejandro struggles to find good places to play his favorite sports, frequently 
 
 ## Euber Dario
 ![Euber Dario](https://github.com/user-attachments/assets/e0a5fb76-290e-4a6d-9504-7c7dfd56c2a1)
-Euber Dario faces the challenge of organizing games, often dealing with last-minute cancellations and unreliable confirmations. He finds it exhausting to track who will participate and frustrating when venues don’t meet quality expectations. The process of arranging games consumes a lot of time, as he must contact multiple people to coordinate, secure reservations, and collect payments. He worries about ensuring that all participants receive the necessary information and arrive on time. Additionally, he struggles with finding locations that are convenient for everyone. To manage this, he spends hours making calls, constantly checks his messages and emails for updates, and frequently reminds others about payments and reservations. Despite these difficulties, he finds great satisfaction in playing a well-organized match where everyone can give their best effort.
+Euber Dario faces the challenge of organizing games, frequently dealing with last-minute cancellations and unreliable confirmations. He finds it exhausting to track who will participate and frustrating when venues don’t meet quality expectations. The process of arranging games consumes a lot of time, as he must contact multiple people to coordinate, secure reservations, and collect payments. He worries about ensuring that all participants receive the necessary information and arrive on time. Additionally, he struggles with finding locations that are convenient for everyone. To manage this, he spends hours making calls, constantly checks his messages and emails for updates, and frequently reminds others about payments and reservations. Despite these difficulties, he finds great satisfaction in playing a well-organized match where everyone can give their best effort.
 
 ## Lily
 ![Lily](https://github.com/user-attachments/assets/adae54d5-8427-4693-b6b1-e2d5c495114a)
@@ -49,18 +49,18 @@ Lily struggles with a sense of missing out on college experiences because she do
 
 ## Oscar 
 ![Oscar](https://github.com/user-attachments/assets/5ef1f7c5-eb2b-448d-8741-ca292cb4ccf3)
-Oscar is a venue manager struggling to balance multiple reservations manually, feeling overwhelmed by the constant need to handle bookings, cancellations, and customer complaints. He experiences frustration when last-minute cancellations result in lost revenue and disrupt scheduling, but he is excited when the venue is fully booked and running efficiently. He worries about maintaining a good reputation and preventing negative reviews while also facing anxiety over revenue inconsistency, especially during slow seasons. He sees empty courts during off-peak hours, frustrated customers waiting for booking confirmations, and competitors with more efficient booking systems. Oscar constantly receives messages and calls from players inquiring about availability. To address these challenges, he manually manages reservations through spreadsheets and direct communication, negotiates promotions to attract more players, and updates social media to fill empty slots. He wonders if automating bookings could help streamline operations without losing the personal touch that keeps customers loyal.
+Oscar is a venue manager struggling to balance multiple reservations manually, feeling overwhelmed by the constant need to handle bookings, cancellations, and customer complaints. He experiences frustration when last-minute cancellations result in lost revenue and disrupt scheduling, but he is excited when the venue is fully booked and running efficiently. He worries about maintaining a good reputation and preventing negative reviews, while also facing anxiety over revenue inconsistency, especially during slow seasons. Furthermore, he sees empty courts during off-peak hours, frustrated customers waiting for booking confirmations, and competitors with more efficient booking systems. Oscar constantly receives messages and calls from players inquiring about availability. To address these challenges, he manually manages reservations through spreadsheets and direct communication, negotiates promotions to attract more players, and updates social media to fill empty slots. He wonders if automating bookings could help streamline operations without losing the personal touch that keeps customers loyal.
 
 # 4. Personas.
 
 ## Persona 1
 
-His name is Alejandro Diaz. He is a university student who plays for the university’s team. He wants to be a professional basketball player so he practices every day. However, he is bad a making friends and his current ones don’t like to play basketball with him. 
+His name is Alejandro Diaz. He is a university student who plays for the university’s team. He wants to be a professional basketball player, so he practices every day. However, he is bad a making friends, and his current ones don’t like to play basketball with him. 
 ![personaAlejandro](https://github.com/user-attachments/assets/e6c5dfd0-aa94-46f1-a016-08f6fdf0b542)
 
 
 ## Persona 2
-His name is Andrés Guerreo. He is a 40-year-old sports venue owner who has been managing his facility for over a decade. He is passionate about providing a great experience for players and wants to grow his business by optimizing court usage. However, he struggles with managing bookings efficiently and attracting customers during off-peak hours, which affects his revenue and workload.
+His name is Andrés Guerrero. He is a 40-year-old sports venue owner who has been managing his facility for over a decade. He is passionate about providing a great experience for players and wants to grow his business by optimizing court usage. However, he struggles with managing bookings efficiently and attracting customers during off-peak hours, which affects his revenue and workload.
 ![personaAndres](https://github.com/user-attachments/assets/d1e18c09-a3ae-48ea-8c42-ecd051e23a0a)
 
 # 5. Solution
