@@ -90,6 +90,50 @@ The selected project for the semester is the development of a mobile application
 
 # 2. The Decision Process (Divergence & Convergence Method)
 
+After categorizing the ideas in the table from the previous section, we observed that the SportHUB concept offered a balance of feasibility and innovation. Many ideas related to clothing donations and recycling were impactful but required extensive logistical coordination, making them harder to implement effectively within the semester. On the other hand, SportHUB provided a clear problem-solving approach with a high potential for community engagement.
+
+### Comparing the Ideas
+1. Feasibility & Practicality
+    * Ideas related to clothing donations involved complex logistics, including partnerships with charities, donation tracking, and AI-driven sorting. 
+    * SportHUB focused on optimizing an existing system—sports facility reservations—by improving accessibility and user experience. 
+    * Implementing SportHUB required fewer external dependencies, making it a more manageable project within the semester.
+
+2. Innovation & Impact
+    * Many ideas within SportHUB fit into the "Most Likely to Delight" and "The Darling" categories, such as open match creation, reputation-based ratings, and real-time availability tracking.
+    * It introduces a novel approach to solving an existing problem, leveraging smart booking and player-matching systems to enhance engagement.
+    * The app has scalability potential, as similar reservation issues exist in universities, sports clubs, and community centers globally.
+3. User-Centric Approach
+    * SportHUB directly addresses a common frustration among students and amateur players—difficulty in finding and booking courts.
+    * It improves the overall sports experience by reducing scheduling conflicts and promoting community engagement through player-matching features.
+
+### The Decision-Making Process
+After analyzing these factors, the team unanimously agreed that SportHUB was the best project to pursue. We then moved into the Convergence Stage of the Divergence-Convergence Pattern, where we refined and expanded on the SportHUB concept. A second ideation board was created, focusing on key features, technical feasibility, and user experience enhancements.
+
+![Brainstorming MS2 Convergence](https://github.com/user-attachments/assets/7a2f8045-60bd-4709-b778-dc368daea79d)
+
+| **Category**                      | **Ideas from Brainstorming Image** |
+|------------------------------------|------------------------------------|
+| **The Rational Choice** (Logical and Feasible) | - Users can log in to their accounts <br> - User can cancel reservations <br> - Users can see their backlog of previous visits as a historic archive <br> - Users can search for an establishment <br> - Users can opt-out of notifications at any time |
+| **The Most Likely to Delight** (Enhances User Experience) | - User can rate a player after they played with them <br> - User can rate a place they played between 1 to 5 stars <br> - Users will receive custom notifications via Email or In-App notifications <br> - The creator of the match must specify how many players they need |
+| **The Darling** (Team’s Favorite) | - Users can create a match of the sport of their interest <br> - The match creator may choose between a limited set of sports (e.g., Padel, basketball, tennis, and soccer) <br> - The creator of the match must add a place and time for their match <br> - Once the required number of players is met, the match will not allow any more sign-ups |
+| **The Long Shot** (Highly Ambitious but Impactful) | - Users may register their establishment for others to create a reservation <br> - The user can explore the city map to locate sports venues <br> - Different users may register on the app with different roles |
+
+This structured approach ensured that the final project selection aligned with both innovation and practicality, making SportHUB the optimal choice for development during the semester.
+Building on this foundation, these factors were taken into account when exploring the perspectives of the Empathy Maps and Personas, as well as when defining the solution description.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 3. Empathy Maps.
 > **Note:** Professor Camilo said that it was okay to change the course template, as long as the format is maintained across all our Empathy Maps. 
 
