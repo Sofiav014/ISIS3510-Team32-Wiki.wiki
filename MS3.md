@@ -27,15 +27,16 @@ In this Micro Sprint, you will:
 
 # 2. The Decision Process (Divergence & Convergence Method)
 
-# 3. XY Empathy Maps.
+# 3. Empathy Maps.
+> **Note:** Professor Camilo said that it was okay to change the course template, as long as the format is maintained across all our Empathy Maps. 
 
 ## Eric
 ![Eric](https://github.com/user-attachments/assets/cc2b1d19-c9c0-4b85-afa5-849b6bb0129f)
-Eric is an early planner who values his ability to book sports venues ahead of time, ensuring he has an uninterrupted experience. He enjoys the peace of early morning sessions, feeling smart and satisfied with his approach. He thinks that many people struggle with booking because they procrastinate, believing that those who truly want to play should plan in advance or arrive early when venues are free. Eric notices the frustration of families and other players who fail to secure reservations, though he remains indifferent since he has already played by then. He prefers in-person reservations over digital alternatives and often criticizes online booking systems. His behavior revolves around avoiding peak times, ensuring he can play freely before spending time with his girlfriend.
+Eric is an early planner who values his ability to book sports venues ahead of time, ensuring he has an uninterrupted experience. He enjoys the peace of early morning sessions, feeling smart and satisfied with his approach. He thinks that many people struggle with booking because they procrastinate, believing that those who truly want to play should plan in advance or arrive early when venues are free. Eric notices the frustration of families and other players who fail to secure reservations, though he remains indifferent since he has already played by then. He prefers in-person reservations to digital alternatives and often criticizes online booking systems. His behavior revolves around avoiding peak times, ensuring he can play freely before spending time with his girlfriend.
 
 ## Alejandro
 ![Alejandro](https://github.com/user-attachments/assets/a316ed45-d9a5-446e-a420-48b38c093ed8)
-Alejandro struggles to find good places to play his favorite sports, often feeling frustrated when reservations are required weeks in advance. He enjoys playing but is discouraged when courts are full or when his friends don’t join him. He believes the process of booking sports venues is overly complicated. He also feels that many of his friends might not be interested in the sports he likes. Alejandro frequently sees people making ahead of time reservations, while others arrive at courts without bookings and are forced to leave. As a result, he often plays alone and resorts to using rundown park courts when better options are unavailable. To secure a spot, he sometimes cancels other plans and adjusts his schedule to fit the availability of his preferred courts.
+Alejandro struggles to find good places to play his favorite sports, frequently feeling frustrated when reservations are required weeks in advance. He enjoys playing, but is discouraged when courts are full or when his friends don’t join him. He believes the process of booking sports venues is overly complicated. Furthermore, he also feels that many of his friends might not be interested in the sports he likes. Alejandro frequently sees people making ahead of time reservations, while others arrive at courts without bookings and are forced to leave. As a result, he often plays alone and resorts to using rundown park courts when better options are unavailable. To secure a spot, he sometimes cancels other plans and adjusts his schedule to fit the availability of his preferred courts.
 
 
 ## Euber Dario
@@ -49,8 +50,6 @@ Lily struggles with a sense of missing out on college experiences because she do
 ## Oscar 
 ![Oscar](https://github.com/user-attachments/assets/5ef1f7c5-eb2b-448d-8741-ca292cb4ccf3)
 Oscar is a venue manager struggling to balance multiple reservations manually, feeling overwhelmed by the constant need to handle bookings, cancellations, and customer complaints. He experiences frustration when last-minute cancellations result in lost revenue and disrupt scheduling, but he is excited when the venue is fully booked and running efficiently. He worries about maintaining a good reputation and preventing negative reviews while also facing anxiety over revenue inconsistency, especially during slow seasons. He sees empty courts during off-peak hours, frustrated customers waiting for booking confirmations, and competitors with more efficient booking systems. Oscar constantly receives messages and calls from players inquiring about availability. To address these challenges, he manually manages reservations through spreadsheets and direct communication, negotiates promotions to attract more players, and updates social media to fill empty slots. He wonders if automating bookings could help streamline operations without losing the personal touch that keeps customers loyal.
-
-
 
 # 4. Personas.
 
