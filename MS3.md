@@ -57,13 +57,11 @@ Oscar is a venue manager struggling to balance multiple reservations manually, f
 ## Persona 1
 
 His name is Alejandro Diaz. He is a university student who plays for the university’s team. He wants to be a professional basketball player so he practices every day. However, he is bad a making friends and his current ones don’t like to play basketball with him. 
-
 ![personaAlejandro](https://github.com/user-attachments/assets/e6c5dfd0-aa94-46f1-a016-08f6fdf0b542)
 
 
 ## Persona 2
 His name is Oscar Ramirez. He is a 40-year-old sports venue owner who has been managing his facility for over a decade. He is passionate about providing a great experience for players and wants to grow his business by optimizing court usage. However, he struggles with managing bookings efficiently and attracting customers during off-peak hours, which affects his revenue and workload.
-
 ![personaOscar](https://github.com/user-attachments/assets/402faf93-5655-431e-8894-0125e5cbe0f9)
 
 # 5. Solution
