@@ -10,6 +10,13 @@ In this Micro Sprint, you will:
 
 * [1. Brainstorming Process](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#1-brainstorming-process)
 * [2. The Decision Process (Divergence & Convergence Method)](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#2-the-decision-process-divergence--convergence-strategy)
+
+  * [Eric](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#eric)
+  * [Alejandro](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#alejandro)
+  * [Euber Dario](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#euber-dario)
+  * [Lily](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#lily)
+  * [Oscar](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#oscar)
+
 * [3. XY Empathy Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#3-xy-empathy-maps)
 * [4. Personas](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#4-personas)
   * [Persona 1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#persona-1)
