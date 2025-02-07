@@ -32,6 +32,7 @@ His name is Alejandro Diaz. He is a university student who plays for the univers
 
 
 ## Persona 2
+His name is Oscar Ramirez. He is a 40-year-old sports venue owner who has been managing his facility for over a decade. He is passionate about providing a great experience for players and wants to grow his business by optimizing court usage. However, he struggles with managing bookings efficiently and attracting customers during off-peak hours, which affects his revenue and workload.
 
 ![personaOscar](https://github.com/user-attachments/assets/15dda2ff-b203-4ff1-8dac-36295e7bbc4d)
 
