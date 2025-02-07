@@ -171,6 +171,11 @@ His name is Armando Casas. He is a university student who plays for the universi
 His name is Andrés Guerrero. He is a 40-year-old sports venue owner who has been managing his facility for over a decade. He is passionate about providing a great experience for players and wants to grow his business by optimizing court usage. However, he struggles with managing bookings efficiently and attracting customers during off-peak hours, which affects his revenue and workload.
 ![personaAndres](https://github.com/user-attachments/assets/d1e18c09-a3ae-48ea-8c42-ecd051e23a0a)
 
+## Persona 3
+Her name is Helena Ramirez. She is a 20-year old university student who is in the middle of her classes, starting to exit her university life. She is shy and introverted, usually keeps indoors, but is frustrated with her lifestyle. She wishes to change her lifestyle before finishing university and meeting a group of friends and to hang out with them and do some physical activity at the same time.
+![personaHelena](https://github.com/user-attachments/assets/9dd7c523-8f4f-40ac-9c42-ee0c4e0766cf)
+
+
 # 5. Solution
 
 *SportHUB: Connecting Players and Simplifying Amateur Sports*
