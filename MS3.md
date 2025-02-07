@@ -24,18 +24,27 @@ In this Micro Sprint, you will:
 
 ## Eric
 ![Eric](https://github.com/user-attachments/assets/cc2b1d19-c9c0-4b85-afa5-849b6bb0129f)
+Eric is an early planner who values his ability to book sports venues ahead of time, ensuring he has an uninterrupted experience. He enjoys the peace of early morning sessions, feeling smart and satisfied with his approach. He thinks that many people struggle with booking because they procrastinate, believing that those who truly want to play should plan in advance or arrive early when venues are free. Eric notices the frustration of families and other players who fail to secure reservations, though he remains indifferent since he has already played by then. He prefers in-person reservations over digital alternatives and often criticizes online booking systems. His behavior revolves around avoiding peak times, ensuring he can play freely before spending time with his girlfriend.
 
 ## Alejandro
 ![Alejandro](https://github.com/user-attachments/assets/a316ed45-d9a5-446e-a420-48b38c093ed8)
+Alejandro struggles to find good places to play his favorite sports, often feeling frustrated when reservations are required weeks in advance. He enjoys playing but is discouraged when courts are full or when his friends can’t join him. He believes the process of booking sports venues is overly complicated and that many of his friends might not be interested in the sports he likes. Alejandro frequently sees people making long-term reservations, while others arrive at courts without bookings and are forced to leave. As a result, he often plays alone or with just one friend and resorts to using rundown park courts when better options are unavailable. To secure a spot, he sometimes cancels other plans and adjusts his schedule to fit the availability of his preferred courts.
+
+
 
 ## Euber Dario
 ![Euber Dario](https://github.com/user-attachments/assets/e0a5fb76-290e-4a6d-9504-7c7dfd56c2a1)
+Euber Dario faces the challenge of organizing games, often dealing with last-minute cancellations and unreliable confirmations. He finds it exhausting to track who will participate and frustrating when venues don’t meet quality expectations. The process of arranging games consumes a lot of time, as he must contact multiple people to coordinate, secure reservations, and collect payments. He worries about ensuring that all participants receive the necessary information and arrive on time. Additionally, he struggles with finding locations that are convenient for everyone. To manage this, he spends hours making calls, constantly checks his messages and emails for updates, and frequently reminds others about payments and reservations. Despite these difficulties, he finds great satisfaction in playing a well-organized match where everyone can give their best effort.
 
 ## Lily
 ![Lily](https://github.com/user-attachments/assets/adae54d5-8427-4693-b6b1-e2d5c495114a)
+Lily struggles with a sense of missing out on college experiences because she doesn’t participate in sports. She craves some physical activity but lacks the motivation to exercise on her own. She believes that playing a team sport could help her become more outgoing by forcing her to cooperate with others. However, she is also intimidated by people who are overly passionate about sports and avoids approaching them. When she sees groups of friends playing basketball at venues, she admires their fun but doesn’t feel confident enough to ask if they need an extra player. Instead, she watches from afar, hesitating due to self-doubt about her abilities. In the end, she resigns herself to playing games like Balatro alone, wishing there were an easier way to bridge the gap between her introverted nature and joining a sports community.
 
 ## Oscar 
 ![Oscar](https://github.com/user-attachments/assets/5ef1f7c5-eb2b-448d-8741-ca292cb4ccf3)
+Oscar is a venue manager struggling to balance multiple reservations manually, feeling overwhelmed by the constant need to handle bookings, cancellations, and customer complaints. He experiences frustration when last-minute cancellations result in lost revenue and disrupt scheduling, but he is excited when the venue is fully booked and running efficiently. He worries about maintaining a good reputation and preventing negative reviews while also facing anxiety over revenue inconsistency, especially during slow seasons. He sees empty courts during off-peak hours, frustrated customers waiting for booking confirmations, and competitors with more efficient booking systems. Oscar constantly receives messages and calls from players inquiring about availability. To address these challenges, he manually manages reservations through spreadsheets and direct communication, negotiates promotions to attract more players, and updates social media to fill empty slots. He wonders if automating bookings could help streamline operations without losing the personal touch that keeps customers loyal.
+
+
 
 # 4. Personas.
 
