@@ -41,7 +41,7 @@ With features like smart filters, reputation systems for players and venues, and
 | 3 | I own a soccer venue, cancellations often happen without enough time to fill the spot, leading to wasted time and frustration.| I always keep a waiting list, after 15 minutes I call the next person on the list. Therefore, I lose between 20 minutes and one hour of the reservation.| A booking system with live updates, that notifies me instantly when a booking is cancelled, facilitating the process of getting new players. |
 | 4 | He owns a basketball venue, communicates with players via WhatsApp, and records reservations in a notebook, but he can't fully optimize his court bookings because of the inefficient system. | He deals with having an underutilized court.| An app that automates the booking process, his only responsabilitie is to post his court. The app takes care of displaying available courts and blocking the offer when the number of players is reached.|
 | 5 | I'm an amateur, and I can't easily find or join games on short notice due to the need for pre-organized groups.| I walk arround sports venues and sometimes ask them if I can join, but most of the time I get too anxious.| An app that lets me join matchs that've been already organized. |
-| 6 | PROBLEM | aLTERNATIVE| SOLUTION. |
+| 6 | I'm a professional basketball player, and I need constant practice, but most of my friends don't like to play with me.| I try to contact strangers, but most of the time is hard to get in touch with comitted folks. | An app that lets me create my own matches, giving anyone the opportunitie to join me. |
 | 7 | PROBLEM | aLTERNATIVE| SOLUTION. |
 | 8 | PROBLEM | aLTERNATIVE| SOLUTION. |
 | 9 | PROBLEM | aLTERNATIVE| SOLUTION. |
