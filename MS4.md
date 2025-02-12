@@ -36,9 +36,9 @@ With features like smart filters, reputation systems for players and venues, and
 
 | # | Problem | Alternative | Solution
 | -- | -- | -- | --
-| 1 | PROBLEM | aLTERNATIVE| SOLUTION. |
-| 2 | PROBLEM | aLTERNATIVE| SOLUTION. |
-| 3 | PROBLEM | aLTERNATIVE| SOLUTION. |
+| 1 | He really loves playing basketball, but many sports venues lack a seamless system to view or book availability. | He calls sports venues directly to inquire about availability and reserve courts.| A booking system that shows live availability for courts, enabling users to see open time slots and reserve them instantly, this ensures no more waiting for venue replies or uncertainty about availability. |
+| 2 | She struggles to gather players in time for a padel match, as group chats or direct calls are often disorganized. | She organizes matches by creating group chats with friends or acquaintances, taking the risk of being left on read. | An app that lets players create or join open games with other users. For it encourages spontaneous participation, increasing social interaction and overall sports engagement. |
+| 3 | I own a soccer venue, cancellations often happen without enough time to fill the spot, leading to wasted time and frustration.| I always keep a waiting list, after 15 minutes I call the next person on the list. Therefore, I lose between 20 minutes and one hour of the reservation.| A booking system with live updates, that notifies me instantly when a booking is cancelled, facilitating the process of getting new players. |
 | 4 | PROBLEM | aLTERNATIVE| SOLUTION. |
 | 5 | PROBLEM | aLTERNATIVE| SOLUTION. |
 | 6 | PROBLEM | aLTERNATIVE| SOLUTION. |
