@@ -11,6 +11,11 @@ All of this considering the previous information you gathered from the observati
 
 # 1. Description of the Problem and Solution.
 
+## Problem
+
+## Solution
+Our proposed solution is SportHub. This is an mobile application that lets the user either book a court or post one for others to book.
+
 # 2. Analytics Persona.
 
 # 3. Problems-Alternative-Solutions (PAS).
