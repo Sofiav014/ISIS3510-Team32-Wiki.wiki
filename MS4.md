@@ -20,9 +20,9 @@ Existing solutions for booking sports facilities are often inflexible and discon
 Without a centralized, real-time platform, players rely on messy group chats, slow website searches, or direct calls to venues, making the entire process inefficient. The lack of an easy way to discover, book, and organize matches results in missed playing opportunities and prevents many people from engaging in sports as often as they would like.
 
 ## Solution
-Our proposed solution is SportHub. This is an mobile application that lets the user either book a court or post one for others to book.
-
 ### SportHUB: Connecting Players and Simplifying Amateur Sports
+
+Our proposed solution is SportHub. This is an mobile application that lets the user either book a court or post one for others to book.
 
 SportHUB is an innovative solution designed to simplify court reservations and match organization, efficiently connecting players while optimizing sports facility usage.
 
