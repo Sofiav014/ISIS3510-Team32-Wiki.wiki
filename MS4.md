@@ -60,7 +60,7 @@ With features like smart filters, reputation systems for players and venues, and
 
 ## Type 2
 1. What sports is the user booking more often?
-2. P2
+2. What sport venue gets booked the most?
 3. P3
 4. P4
 
