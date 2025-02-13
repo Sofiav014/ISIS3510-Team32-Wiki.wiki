@@ -55,17 +55,25 @@ With features like smart filters, reputation systems for players and venues, and
 # 5. Business Questions.
 
 ## Type 1
-- Which part of the code causes the most crashes?
-     - This question can help us identify possible problems in the code and it can aid the team in keeping the code clean.
+1. Which part of the code causes the most crashes?
+     a. This question can help us identify possible problems in the code and it can aid the team in keeping the code clean.
 
 ## Type 2
-- What sports is the user booking more often?
+1. What sports is the user booking more often?
+2. P2
+3. P3
+4. P4
 
 ## Type 3
+1. P1
+2. P2
+3. P3
 
 ## Type 4
+1. P1
 
 ## Type *
+1. P1
 
 # 6. VD Map.
 
