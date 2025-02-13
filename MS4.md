@@ -60,20 +60,43 @@ With features like smart filters, reputation systems for players and venues, and
 
 ## Type 2
 1. What sports is the user booking more often?
-2. What sport venue gets booked the most?
-3. P3
-4. P4
+     - Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for 
+       trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers.
+2. What sports venue gets booked the most?
+     - Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to 
+       negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues.
+3. On average, how long does it take a player to choose a sports venue?
+     - Measuring the time it takes for a user to decide on a venue helps assess the user experience and decision-making friction. A longer 
+       selection time may indicate difficulty in finding suitable options, suggesting an opportunity to enhance search filters, add personalized 
+       recommendations, or improve venue descriptions and visuals.
+4. Is the last time that the user created or joined a reservation within a expected range of 10 days?
+     - Tracking user activity within a set timeframe helps gauge engagement and retention. Users falling outside this range may require re- 
+       engagement strategies such as push notifications or personalized offers, while consistent activity indicates healthy user behavior and 
+       satisfaction.
+
 
 ## Type 3
 1. Which core feature is being used the least in the booking system?
-2. P2
-3. P3
+     - Identifying underutilized features provides insight into potential usability issues or features that may not meet user needs. This 
+       information helps prioritize product improvements, reduce clutter, and ensure development resources are focused on impactful features.
+2. What is the percentage of users that join a match via the "Matches you may want to join" view vs. the map view?
+     - Comparing engagement across different entry points reveals user behavior and preferences. This can guide UI/UX improvements, refine 
+       recommendation algorithms, and help determine whether to promote certain features or simplify navigation.
+3. What proportion of users create reservations and what proportion of users join existings reservations?
+     - Understanding this proportion clarifies how users interact with the platform. A high rate of users joining existing reservations might 
+       indicate strong community-driven activity, while a higher proportion of reservations being created could reveal demand for more spontaneous 
+       or personalized sports sessions.
 
 ## Type 4
-1. P1
+1. Which days and times see the highest user engagement on the app?
+     - Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase 
+       visibility.
 
 ## Type *
-1. P1
+1. How long does a user take to fill out a reservation?
+     - Types covered: 2/3
+     - Measuring the time taken to complete a reservation helps evaluate the booking flow’s efficiency. A lengthy process may indicate confusing 
+       steps or excessive fields, suggesting the need for optimization to improve user experience and reduce drop-off rates.
 
 # 6. VD Map.
 
