@@ -65,7 +65,7 @@ With features like smart filters, reputation systems for players and venues, and
 4. P4
 
 ## Type 3
-1. P1
+1. Which core feature is being used the least in the booking system?
 2. P2
 3. P3
 
