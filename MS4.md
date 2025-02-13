@@ -69,7 +69,7 @@ With features like smart filters, reputation systems for players and venues, and
      - Measuring the time it takes for a user to decide on a venue helps assess the user experience and decision-making friction. A longer 
        selection time may indicate difficulty in finding suitable options, suggesting an opportunity to enhance search filters, add personalized 
        recommendations, or improve venue descriptions and visuals.
-5. Is the last time that the user created or joined a reservation within a expected range of 10 days?
+5. Has the user created or joined a reservation within the last 10 days?
      - Tracking user activity within a set timeframe helps gauge engagement and retention. Users falling outside this range may require re- 
        engagement strategies such as push notifications or personalized offers, while consistent activity indicates healthy user behavior and 
        satisfaction.
