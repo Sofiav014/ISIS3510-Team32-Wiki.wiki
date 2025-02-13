@@ -56,7 +56,7 @@ With features like smart filters, reputation systems for players and venues, and
 
 ## Type 1
 1. Which part of the code causes the most crashes?
-     a. This question can help us identify possible problems in the code and it can aid the team in keeping the code clean.
+     - This question can help us identify possible problems in the code and it can aid the team in keeping the code clean.
 
 ## Type 2
 1. What sports is the user booking more often?
