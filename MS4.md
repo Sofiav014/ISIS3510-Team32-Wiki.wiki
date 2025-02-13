@@ -55,9 +55,15 @@ With features like smart filters, reputation systems for players and venues, and
 # 5. Business Questions.
 
 ## Type 1
+- Which part of the code causes the most crashes?
+
 ## Type 2
+- What sports is the user booking more often?
+
 ## Type 3
+
 ## Type 4
+
 ## Type *
 
 # 6. VD Map.
