@@ -31,6 +31,7 @@ Through an intuitive, real-time platform, users can search and book courts, chec
 With features like smart filters, reputation systems for players and venues, and notifications to prevent last-minute cancellations, SportHUB transforms how people engage in sports, making the experience more accessible, organized, and social.
 
 # 2. Analytics Persona.
+![Contex Canvas -Analytics Persona drawio](https://github.com/user-attachments/assets/b1141a0a-30ba-4caa-82c6-d8df562d7f07)
 
 # 3. Problems-Alternative-Solutions (PAS).
 
@@ -55,10 +56,13 @@ With features like smart filters, reputation systems for players and venues, and
 # 5. Business Questions.
 
 ## Type 1
-1. Which part of the code causes the most crashes?
+1. What are the types of crashes most common during runtime?
      - This question can help us identify possible problems in the code and it can aid the team in keeping the code clean.
 
 ## Type 2
+
+1. What is the most popular venue based on ratings?
+     - 
 2. What sports is the user booking more often?
      - Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for 
        trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers.
@@ -69,20 +73,15 @@ With features like smart filters, reputation systems for players and venues, and
      - Measuring the time it takes for a user to decide on a venue helps assess the user experience and decision-making friction. A longer 
        selection time may indicate difficulty in finding suitable options, suggesting an opportunity to enhance search filters, add personalized 
        recommendations, or improve venue descriptions and visuals.
-5. Has the user created or joined a reservation within the last 10 days?
-     - Tracking user activity within a set timeframe helps gauge engagement and retention. Users falling outside this range may require re- 
-       engagement strategies such as push notifications or personalized offers, while consistent activity indicates healthy user behavior and 
-       satisfaction.
-
 
 ## Type 3
-6. Which core feature is being used the least in the booking system?
+1. Which core feature is being used the least in the application?
      - Identifying underutilized features provides insight into potential usability issues or features that may not meet user needs. This 
        information helps prioritize product improvements, reduce clutter, and ensure development resources are focused on impactful features.
-7. What is the percentage of users that join a match via the "Matches you may want to join" view vs. the map view?
+2. What view is the most used to book matches?
      - Comparing engagement across different entry points reveals user behavior and preferences. This can guide UI/UX improvements, refine 
        recommendation algorithms, and help determine whether to promote certain features or simplify navigation.
-8. What proportion of users create reservations and what proportion of users join existings reservations?
+3. What percentage of users create reservations and what percentage of users join existings ones?
      - Understanding this proportion clarifies how users interact with the platform. A high rate of users joining existing reservations might 
        indicate strong community-driven activity, while a higher proportion of reservations being created could reveal demand for more spontaneous 
        or personalized sports sessions.
