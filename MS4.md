@@ -45,7 +45,7 @@ With features like smart filters, reputation systems for players and venues, and
 | 6 | I'm a professional basketball player, and I need constant practice, but most of my friends don't like to play with me.| I try to contact strangers, but most of the time is hard to get in touch with comitted folks. | An app that lets me create my own matches, giving anyone the opportunitie to join me. |
 | 7 | He is an sport enthusiast who finds it hard to book venues to practice sports in the hours he is available. | He practices in his residential complex which has a small court. | An application that lets the user book courts and show their availability so they can book them in advance. |
 | 8 | She wants to exercise more as she wants to improve her habits and make friends. | She tries to folow YouTube tutorials at home but gets unmotivated | A feature in the app that indicates the user level in each sports and their openness to practice with other people. |
-| 9 | PROBLEM | aLTERNATIVE| SOLUTION. |
+| 9 | As a kid’s sports trainer it is hard to consistently book places with the adequate equipment for training and improving specific sports skills.  | When booking a training space isn't possible, I take my team to a local park. We can usually find an open field, but the lack of equipment is a drawback.| An app feature that allows for recurring bookings, where it is possible to schedule the same time and day each week (or other chosen interval).|
 | 10 | PROBLEM | aLTERNATIVE| SOLUTION. |
 | 11 | PROBLEM | aLTERNATIVE| SOLUTION. |
 | 12 | PROBLEM | aLTERNATIVE| SOLUTION. |
