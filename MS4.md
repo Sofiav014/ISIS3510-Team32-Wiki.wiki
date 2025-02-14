@@ -62,19 +62,20 @@ With features like smart filters, reputation systems for players and venues, and
 ## Type 2
 
 1. What is the most popular venue based on ratings?
-     - 
+     - Yes.
 2. What sports is the user booking more often?
      - Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for 
        trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers.
 3. What sports venue gets booked the most?
      - Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to 
        negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues.
-4. On average, how long does it take a player to choose a sports venue?
+4. Which venues should we recommend to the user?
      - Measuring the time it takes for a user to decide on a venue helps assess the user experience and decision-making friction. A longer 
        selection time may indicate difficulty in finding suitable options, suggesting an opportunity to enhance search filters, add personalized 
        recommendations, or improve venue descriptions and visuals.
 
 ## Type 3
+
 1. Which core feature is being used the least in the application?
      - Identifying underutilized features provides insight into potential usability issues or features that may not meet user needs. This 
        information helps prioritize product improvements, reduce clutter, and ensure development resources are focused on impactful features.
@@ -87,7 +88,7 @@ With features like smart filters, reputation systems for players and venues, and
        or personalized sports sessions.
 
 ## Type 4
-9. Which days and times see the highest user engagement on the app?
+9. Which time has the highest user interaction on the app?
      - Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase 
        visibility.
 
