@@ -56,7 +56,7 @@ With features like smart filters, reputation systems for players and venues, and
 # 5. Business Questions.
 
 ## Type 1
-1. What are the types of crashes most common during runtime?
+1. What types of crashes are most common during runtime?
      - This question can help us identify possible problems in the code and it can aid the team in keeping the code clean.
 
 ## Type 2
