@@ -47,8 +47,8 @@ With features like smart filters, reputation systems for players and venues, and
 | 8 | She wants to exercise more as she wants to improve her habits and make friends. | She tries to folow YouTube tutorials at home but gets unmotivated | A feature in the app that indicates the user level in each sports and their openness to practice with other people. |
 | 9 | As a kid’s sports trainer it is hard to consistently book places with the adequate equipment for training and improving specific sports skills.  | When booking a training space isn't possible, I take my team to a local park. We can usually find an open field, but the lack of equipment is a drawback.| An app feature that allows for recurring bookings, where it is possible to schedule the same time and day each week (or other chosen interval).|
 | 10 | As a kid’s sports trainer, I need specific equipment for certain activities. Lack of access to this equipment disrupts my schedule. | When I'm unable to obtain the required equipment, I'm forced to reschedule or cancel sessions.| When booking a sports field that has access to specific equipment, it would be ideal to also specify which equipment is required during the booked session. |
-| 11 | PROBLEM | aLTERNATIVE| SOLUTION. |
-| 12 | PROBLEM | aLTERNATIVE| SOLUTION. |
+| 11 | After a match, I like to shower and freshen up before continuing with my day. However, it's often unclear whether the venue provides these services. | I have to ask around about shower facilities, and if there aren't any, I have to continue my day feeling sweaty. | The app clearly displays the number of showers and restrooms at each venue, making it easy to plan ahead. |
+| 12 | After a match, I often want to grab a bite with friends. It's disappointing when the venue we book doesn't have food options. | We then have to search for somewhere to eat, but since we're often unfamiliar with the area, we often strike out and go home empty-handed.| The app clearly displays the food options at each venue, allowing to plan with recreation in mind. |
 
 
 # 4. Context Canvas.
