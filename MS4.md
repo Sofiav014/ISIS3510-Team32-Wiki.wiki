@@ -7,6 +7,24 @@ Define functional scenarios
 Define quality scenarios
 All of this considering the previous information you gathered from the observational process.
 
+# Table of Contents
+
+* [1. Description of the Problem and Solution.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#1-description-of-the-problem-and-solution)
+  * [Problem](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#problem)
+  * [Solution](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#solution)
+* [2. Analytics Persona.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#2-analytics-persona)
+* [3. Problems-Alternative-Solutions (PAS).](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#3-problems-alternative-solutions-pas)
+* [4. Context Canvas.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#4-context-canvas)
+* [5. Business Questions.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#5-business-questions)
+  * [Type 1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#type-1)
+  *   [Type 2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#type-2)
+  *   [Type 3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#type-3)
+  *   [Type 4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#type-4)
+  *   [Type *](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#type-)
+* [6. VD Map.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#6-vd-map)
+
+
+
 # 1. Description of the Problem and Solution.
 
 ## Problem
