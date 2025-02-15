@@ -7,8 +7,6 @@ Define functional scenarios
 Define quality scenarios
 All of this considering the previous information you gathered from the observational process.
 
-# Table of Contents
-
 # 1. Description of the Problem and Solution.
 
 ## Problem
