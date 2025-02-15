@@ -52,6 +52,8 @@ With features like smart filters, reputation systems for players and venues, and
 
 # 4. Context Canvas.
 
+![Contex Canvas](https://github.com/user-attachments/assets/9d4c6a3b-d41d-407e-a1ab-28ae681d34fa)
+
 # 5. Business Questions.
 
 ## Type 1
