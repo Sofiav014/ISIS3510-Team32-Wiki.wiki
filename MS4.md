@@ -84,10 +84,9 @@ With features like smart filters, reputation systems for players and venues, and
 2. What view is the most used to book matches?
      - Comparing engagement across different entry points reveals user behavior and preferences. This can guide UI/UX improvements, refine 
        recommendation algorithms, and help determine whether to promote certain features or simplify navigation.
-3. What percentage of users create reservations and what percentage of users join existings ones?
-     - Understanding this proportion clarifies how users interact with the platform. A high rate of users joining existing reservations might 
-       indicate strong community-driven activity, while a higher proportion of reservations being created could reveal demand for more spontaneous 
-       or personalized sports sessions.
+3. How many users customize their theme settings versus letting the app handle it automatically?
+     - Evaluating the usage of the manual feature versus the automatic feature helps asses whether they should be maintained or removed.
+
 
 ## Type 4
 9. Which time has the highest user interaction on the app?
