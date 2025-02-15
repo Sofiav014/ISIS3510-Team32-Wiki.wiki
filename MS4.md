@@ -61,7 +61,9 @@ With features like smart filters, reputation systems for players and venues, and
 ## Type 2
 
 1. What is the most popular venue based on ratings?
-     - Yes.
+     - Understanding the top-rated venue helps highlight quality standards and user preferences. This insight can be used to promote highly-rated venues, 
+       , and encourage lower-rated venues to improve their services. Additionally, showcasing top venues can enhance user trust and engagement with the 
+       platform.
 2. What sports is the user booking more often?
      - Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for 
        trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers.
