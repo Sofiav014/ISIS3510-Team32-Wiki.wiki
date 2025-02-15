@@ -107,12 +107,12 @@ With features like smart filters, reputation systems for players and venues, and
 
 
 ## Type 4
-9. Which time has the highest user interaction on the app?
+1. Which time has the highest user interaction on the app?
      - Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase 
        visibility.
 
 ## Type *
-10. How long does a user take to fill out a reservation?
+1. How long does a user take to fill out a reservation?
      - Types covered: 2/3
      - Measuring the time taken to complete a reservation helps evaluate the booking flow’s efficiency. A lengthy process may indicate confusing 
        steps or excessive fields, suggesting the need for optimization to improve user experience and reduce drop-off rates.
