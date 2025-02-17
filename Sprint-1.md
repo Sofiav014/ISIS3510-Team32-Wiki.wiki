@@ -17,7 +17,7 @@ Many of the items lead to the respective pages where the work was originally don
 * [5. Empathy Maps](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#5-empathy-maps)
 * [6. Business Questions](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#6-business-questions)
 * [7. VD Map](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#7-vd-map)
-* [8. functional Scenarios (FS)](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#8-functional-scenarios--fs)
+* [8. Functional Scenarios (FS)](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#8-functional-scenarios--fs)
 * [9. Quality Scenarios (QS)](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#9--quality-scenarios-qs)
 * [10. Ethics Video](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#10-ethics-video)
 
@@ -81,8 +81,8 @@ TODO
 
 # 7. VD Map.
 
-# 8. functional Scenarios  (FS)
+# 8. Functional Scenarios  (FS)
 
-# 9.  Quality Scenarios (QS)
+# 9. Quality Scenarios (QS)
 
 # 10. Ethics Video.
