@@ -83,6 +83,11 @@ TODO
 
 # 8. Functional Scenarios  (FS)
 
+| # | User Action | System Response | Execution Context |
+| --- | -------- | -----------------| -------------- |
+| 1   | The user does something. | The system |The user  |
+
+
 # 9. Quality Scenarios (QS)
 
 # 10. Ethics Video.
