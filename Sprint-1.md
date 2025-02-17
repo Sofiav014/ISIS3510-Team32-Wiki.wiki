@@ -100,4 +100,17 @@ TODO
 
 # 9. Quality Scenarios (QS)
 
+| # | Scenario name | Quality attributes involved in the scenario | App status and context | Changes in the context | System reaction to the changes in the context |
+| --- | ----------- | ------------------------------------------- | ---------------------- | ---------------------- | -------------------- |
+| 1 |
+| 1 |
+| 1 |
+| 1 |
+| 1 |
+| 1 |
+| 1 |
+| 1 |
+
+
+
 # 10. Ethics Video.
