@@ -103,14 +103,16 @@ TODO
 | # | Scenario name | Quality attributes involved in the scenario | App status and context | Changes in the context | System reaction to the changes in the context |
 | --- | ----------- | ------------------------------------------- | ---------------------- | ---------------------- | -------------------- |
 | 1 |
-| 1 |
-| 1 |
-| 1 |
-| 1 |
-| 1 |
-| 1 |
-| 1 |
-
-
+| 2 |
+| 3 |
+| 4 |
+| 5 |
+| 6 |
+| 7 |
+| 8 |
+| 9 |
+| 10 |
+| 11 |
+| 12 |
 
 # 10. Ethics Video.
