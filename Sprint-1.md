@@ -86,7 +86,7 @@ TODO
 | # | User Action | System Response | Execution Context |
 | --- | -------- | -----------------| -------------- |
 | 1   | The user does downloads the app, opens it and clicks the sign-up botton and enters and email and a password. He selects the "player" option. | The system registers the user and its password in the database. | The user wants to start using the app to search for court to play his favorite sports |
-| 2   | The user clicks the search button. | The system |The user  |
+| 2   | The user clicks the search button. then moves the map to find a location close to them and chooses a spot clicking on the purple location icon and confirming the selection by clicking the place card on the screen.| The system displays the create booking view with the information of the court. The user is also shown a date selection form and a list of times which the user can choose the preffered one. | The user wants to book a court of his favorite sport that is near him so that he can play with his friends. |
 | 3   | The user does something. | The system |The user  |
 | 4   | The user does something. | The system |The user  |
 | 5   | The user does something. | The system |The user  |
