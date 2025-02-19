@@ -47,11 +47,38 @@ With features like smart filters, reputation systems for players and venues, and
 
 ## Revenue Model.
 
-TODO
+To ensure SportHUB's sustainability while maintaining accessibility for users, the team explored various revenue models. Several approaches were considered but ultimately discarded:
+
+- **One-Time Purchase:** Charging users upfront would discourage adoption, especially when free alternatives like social media groups exist. Many casual players might be hesitant to pay before experiencing the app's value.
+- **Selling User Data:** Monetizing user data was ruled out due to ethical concerns and the potential loss of trust, which could negatively impact the platform’s reputation.
+- **Donations:** While donations could provide some revenue, they are unreliable and do not offer a scalable financial model.
+
+After careful analysis, **SportHUB will adopt a hybrid revenue model** that balances monetization with user accessibility. This includes:
+
+1. **Transaction Fees on Bookings:** A **small commission (5%-10%)** will be charged per court reservation, ensuring that revenue generation is directly tied to the app’s core function—connecting players with available venues.
+2. **Premium Subscriptions:** Users can opt for **a paid membership** to unlock exclusive perks, such as **priority access to high-demand time slots, reduced service fees, and personalized match recommendations.**
+3. **Integrated Advertising:** Businesses targeting amateur athletes—such as sportswear brands, energy drink companies, and fitness centers—can promote their products via **non-intrusive, native ads** embedded into the platform, such as **featured sports venues or sponsored events.**
+4. **Venue Management Tools:** **Sports facility owners** can subscribe to additional services that enhance their **booking system, analytics, and promotional reach,** helping them manage their business more effectively.
+
+By diversifying revenue streams, SportHUB creates a **sustainable financial model that aligns with user needs, encourages venue partnerships, and fosters long-term platform growth.**
+
 
 ## Value Proposal.
 
-TODO
+**Less hassle, more play.**
+
+SportHUB **removes the friction** from organizing sports activities, making it easier than ever to **find available courts, book games, and connect with players**—all in one place.
+
+No more **endless group chats, venue phone calls, or last-minute cancellations**. With real-time availability, automatic matchmaking, and built-in payment solutions, SportHUB **turns sports planning into a seamless experience.**
+
+### **Key Benefits:**
+
+✅ **Instant Court Reservations** – Find and book venues effortlessly.  
+✅ **Player Matchmaking** – Join or create games and fill open spots.  
+✅ **Hassle-Free Payments & Scheduling** – Split costs and manage bookings in-app.  
+✅ **Better Visibility for Sports Venues** – Helping facility owners attract and retain players.
+
+SportHUB isn’t just about booking a space—it’s about making sports more **accessible, organized, and social.** Stop planning, start playing.
 
 # 2. Problems-Alternative-Solutions (PAS)
 
