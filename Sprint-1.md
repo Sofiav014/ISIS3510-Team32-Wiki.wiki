@@ -55,7 +55,7 @@ To ensure SportHUB's sustainability while maintaining accessibility for users, t
 
 After careful analysis, **SportHUB will adopt a hybrid revenue model** that balances monetization with user accessibility. This includes:
 
-1. **Transaction Fees on Bookings:** A **small commission (5%-10%)** will be charged per court reservation, ensuring revenue generation is directly tied to the app’s core function—connecting players with available venues.
+1. **Transaction Fees on Bookings:** A **small commission (5%-10%)** will be charged per court reservation, ensuring revenue generation is directly tied to the app’s core function connecting players with available venues.
 2. **Premium Subscriptions:** Users can opt for **a paid membership** to unlock exclusive perks, such as **priority access to high-demand time slots, reduced service fees, and personalized match recommendations.**
 3. **Integrated Advertising:** Businesses targeting amateur athletes such as sportswear brands, energy drink companies, and fitness centers can promote their products via **non-intrusive, native ads** embedded into the platform, such as **featured sports venues or sponsored events.**
 4. **Venue Management Tools:** **Sports facility owners** can subscribe to additional services that enhance their **booking system, analytics, and promotional reach,** helping them manage their business more effectively.
