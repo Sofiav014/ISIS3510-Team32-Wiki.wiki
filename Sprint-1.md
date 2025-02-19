@@ -7,10 +7,10 @@ Many of the items lead to the respective pages where the work was originally don
 # Table of Contents
 
 * [1. SportHub](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#1-sporthub)
-  * [1.1. Selected Problem](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#11-selected-problem)
-  * [1.2. Proposed Solution](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#12-proposed-solution)
-  * [1.3. Revenue Model](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#13-revenue-model)
-  * [1.4. Value Proposal](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#14-value-proposal)
+  * [Selected Problem](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#11-selected-problem)
+  * [Proposed Solution](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#12-proposed-solution)
+  * [Revenue Model](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#13-revenue-model)
+  * [Value Proposal](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#14-value-proposal)
 * [2. Problems-Alternative-Solutions (PAS)](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#2-problems-alternative-solutions-pas)
 * [3. Context Canvas](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#3-context-canvas)
 * [4. Personas](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#4-personas)
@@ -23,7 +23,7 @@ Many of the items lead to the respective pages where the work was originally don
 
 # 1. SportHub
 
-## 1.1. Selected Problem.
+## Selected Problem.
 
 Playing sports should be an easy and enjoyable experience, but in reality, finding an available court and gathering enough players can be frustrating and time-consuming. Many athletes struggle with last-minute cancellations, unclear venue availability, and difficulty in coordinating matches, leading to wasted opportunities and discouragement.
 
@@ -33,7 +33,7 @@ Without a centralized, real-time platform, players rely on messy group chats, sl
 
 The team agreed to tackling this issue after an extensive thought process. The though process and brainstorming behind it was documented in the [Brainstorming Process section of MS2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#6-brainstorming-process) and [Brainstorming Process section of MS3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#1-brainstorming-process). The decision process is explained thoroughly in the [Decision Process section of MS3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#2-the-decision-process-divergence--convergence-method).
 
-## 1.2. Proposed Solution.
+## Proposed Solution.
 
 SportHUB: Connecting Players and Simplifying Amateur Sports
 
@@ -45,11 +45,11 @@ Through an intuitive, real-time platform, users can search and book courts, chec
 
 With features like smart filters, reputation systems for players and venues, and notifications to prevent last-minute cancellations, SportHUB transforms how people engage in sports, making the experience more accessible, organized, and social.
 
-## 1.3. Revenue Model.
+## Revenue Model.
 
 TODO
 
-## 1.4. Value Proposal.
+## Value Proposal.
 
 TODO
 
