@@ -25,13 +25,25 @@ Many of the items lead to the respective pages where the work was originally don
 
 ## 1.1. Selected Problem.
 
-The selected problem is Sport Hub. Our own description of the issue can be found in the [Problem description section of MS4.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#problem)
+Playing sports should be an easy and enjoyable experience, but in reality, finding an available court and gathering enough players can be frustrating and time-consuming. Many athletes struggle with last-minute cancellations, unclear venue availability, and difficulty in coordinating matches, leading to wasted opportunities and discouragement.
+
+Existing solutions for booking sports facilities are often inflexible and disconnected from the actual needs of amateur players, who frequently need to find teammates on short notice or join existing games rather than organizing everything from scratch. Additionally, sports venue owners frequently face underutilized courts due to inefficient booking systems and lack of visibility among potential players.
+
+Without a centralized, real-time platform, players rely on messy group chats, slow website searches, or direct calls to venues, making the entire process inefficient. The lack of an easy way to discover, book, and organize matches results in missed playing opportunities and prevents many people from engaging in sports as regularly as they would like.
 
 The team agreed to tackling this issue after an extensive thought process. The though process and brainstorming behind it was documented in the [Brainstorming Process section of MS2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS2#6-brainstorming-process) and [Brainstorming Process section of MS3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#1-brainstorming-process). The decision process is explained thoroughly in the [Decision Process section of MS3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#2-the-decision-process-divergence--convergence-method).
 
 ## 1.2. Proposed Solution.
 
-The solution is described in detail in the [Solution Description section of MS3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#5-solution) and more clearly in the [Solution section of MS4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#solution).
+SportHUB: Connecting Players and Simplifying Amateur Sports
+
+Our proposed solution is SportHub. This is a mobile application that lets the user either book a court or post one for others to book.
+
+SportHUB is an innovative solution designed to simplify court reservations and match organization, efficiently connecting players while optimizing sports facility usage.
+
+Through an intuitive, real-time platform, users can search and book courts, check live availability, and most importantly, create and join open matches, allowing players without a fixed group to easily find teammates. This reduces planning friction and encourages spontaneous sports participation. Moreover, SportHUB benefits not only athletes but also sports venue owners, helping them increase occupancy and automate reservations.
+
+With features like smart filters, reputation systems for players and venues, and notifications to prevent last-minute cancellations, SportHUB transforms how people engage in sports, making the experience more accessible, organized, and social.
 
 ## 1.3. Revenue Model.
 
@@ -51,11 +63,46 @@ A context canvas is provided for the solution in the [Context Canvas section of 
 
 # 4. Personas
 
-Three prospective personas and an analytics persona were described for the problem. They can be found in the [Personas section of MS3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#4-personas) and [Analytics Persona section of MS4.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#2-analytics-persona)
+## Prospective personas
+
+### Persona 1
+
+His name is Armando Casas. He is a university student who plays for the university’s team. He wants to be a professional basketball player, so he practices every day. However, he is bad a making friends, and his current ones don’t like to play basketball with him. 
+![personaArmando](https://github.com/user-attachments/assets/649ddd64-2ef6-4b6b-8b9d-5df4acb03e29)
+
+### Persona 2
+His name is Andrés Guerrero. He is a 40-year-old sports venue owner who has been managing his facility for over a decade. He is passionate about providing a great experience for players and wants to grow his business by optimizing court usage. However, he struggles with managing bookings efficiently and attracting customers during off-peak hours, which affects his revenue and workload.
+![personaAndres](https://github.com/user-attachments/assets/d1e18c09-a3ae-48ea-8c42-ecd051e23a0a)
+
+### Persona 3
+Her name is Helena Ramirez. She is a 20-year old university student who is in the middle of her classes, starting to exit her university life. She is shy and introverted, usually keeps indoors, but is frustrated with her lifestyle. She wishes to change her lifestyle before finishing university and meeting a group of friends and to hang out with them and do some physical activity at the same time.
+![personaHelena](https://github.com/user-attachments/assets/9dd7c523-8f4f-40ac-9c42-ee0c4e0766cf)
+
+## Analytic persona
+
+
 
 # 5. Empathy Maps.
 
-Four empathy maps, each one corresponding to a prospective user of the app, were described for the issue. They can be found in the [Empathy Maps section of MS3.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS3#3-empathy-maps)
+## Eric
+![Eric](https://github.com/user-attachments/assets/cc2b1d19-c9c0-4b85-afa5-849b6bb0129f)
+Eric is an early planner who values his ability to book sports venues ahead of time, ensuring he has an uninterrupted experience. He enjoys the peace of early morning sessions, feeling smart and satisfied with his approach. He thinks that many people struggle with booking because they procrastinate, believing that those who truly want to play should plan in advance or arrive early when venues are free. Eric notices the frustration of families and other players who fail to secure reservations, though he remains indifferent since he has already played by then. He prefers in-person reservations to digital alternatives and often criticizes online booking systems. His behavior revolves around avoiding peak times, ensuring he can play freely before spending time with his girlfriend.
+
+## Alejandro
+![Alejandro](https://github.com/user-attachments/assets/a316ed45-d9a5-446e-a420-48b38c093ed8)
+Alejandro struggles to find good places to play his favorite sports, frequently feeling frustrated when reservations are required weeks in advance. He enjoys playing, but is discouraged when courts are full or when his friends don’t join him. He believes the process of booking sports venues is overly complicated. Furthermore, he also feels that many of his friends might not be interested in the sports he likes. Alejandro frequently sees people making ahead of time reservations, while others arrive at courts without bookings and are forced to leave. As a result, he often plays alone and resorts to using rundown park courts when better options are unavailable. To secure a spot, he sometimes cancels other plans and adjusts his schedule to fit the availability of his preferred courts.
+
+## Euber Dario
+![Euber Dario](https://github.com/user-attachments/assets/e0a5fb76-290e-4a6d-9504-7c7dfd56c2a1)
+Euber Dario faces the challenge of organizing games, frequently dealing with last-minute cancellations and unreliable confirmations. He finds it exhausting to track who will participate and frustrating when venues don’t meet quality expectations. The process of arranging games consumes a lot of time, as he must contact multiple people to coordinate, secure reservations, and collect payments. He worries about ensuring that all participants receive the necessary information and arrive on time. Additionally, he struggles with finding locations that are convenient for everyone. To manage this, he spends hours making calls, constantly checks his messages and emails for updates, and frequently reminds others about payments and reservations. Despite these difficulties, he finds great satisfaction in playing a well-organized match where everyone can give their best effort.
+
+## Lily
+![Lily](https://github.com/user-attachments/assets/adae54d5-8427-4693-b6b1-e2d5c495114a)
+Lily struggles with a sense of missing out on college experiences because she doesn’t participate in sports. She craves some physical activity but lacks the motivation to exercise on her own. She believes that playing a team sport could help her become more outgoing by forcing her to cooperate with others. However, she is also intimidated by people who are overly passionate about sports and avoids approaching them. When she sees groups of friends playing basketball at venues, she admires their fun but doesn’t feel confident enough to ask if they need an extra player. Instead, she watches from afar, hesitating due to self-doubt about her abilities. In the end, she resigns herself to playing games like Balatro alone, wishing there were an easier way to bridge the gap between her introverted nature and joining a sports community.
+
+## Oscar 
+![Oscar](https://github.com/user-attachments/assets/5ef1f7c5-eb2b-448d-8741-ca292cb4ccf3)
+Oscar is a venue manager struggling to balance multiple reservations manually, feeling overwhelmed by the constant need to handle bookings, cancellations, and customer complaints. He experiences frustration when last-minute cancellations result in lost revenue and disrupt scheduling, but he is excited when the venue is fully booked and running efficiently. He worries about maintaining a good reputation and preventing negative reviews, while also facing anxiety over revenue inconsistency, especially during slow seasons. Furthermore, he sees empty courts during off-peak hours, frustrated customers waiting for booking confirmations, and competitors with more efficient booking systems. Oscar constantly receives messages and calls from players inquiring about availability. To address these challenges, he manually manages reservations through spreadsheets and direct communication, negotiates promotions to attract more players, and updates social media to fill empty slots. He wonders if automating bookings could help streamline operations without losing the personal touch that keeps customers loyal.
 
 # 6. Business Questions.
 
