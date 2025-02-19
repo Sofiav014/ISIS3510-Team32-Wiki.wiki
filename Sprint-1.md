@@ -182,12 +182,16 @@ TODO
 | 4 | Performance Optimization     | Performance                                 | App slows down with many simultaneous bookings in a specific area.   | High traffic leads to server congestion.           | App increases memory allocation temporarily to handle high load, then returns to normal operation. |
 | 5 | Court Booking Conflict       | Usability, Availability                    | User books a court that's already scheduled for another user. | Conflicting bookings prevent both users from booking simultaneously. | App allows one user to adjust time slot if possible; otherwise, directs user to other options or waits until the conflict is resolved. |
 | 6 | Efficient Connectivity       | Eventual Connectivity                      | User wants real-time updates but app shows delayed data.  | User expects live data which takes time to load.    | App offers real-time alerts for new availability or shows updated info after a short delay. |
-| 7 | [Placeholder]                | [Placeholder]                            | [Placeholder]                                   | [Placeholder] | [Placeholder]                    |
-| 8 | [Placeholder]                | [Placeholder]                            | [Placeholder]                                   | [Placeholder] | [Placeholder]                    |
-| 9 | [Placeholder]                | [Placeholder]                            | [Placeholder]                                   | [Placeholder] | [Placeholder]                    |
-| 10| [Placeholder]               | [Placeholder]                             | [Placeholder]                                    | [Placeholder] | [Placeholder]                    |
-| 11| [Placeholder]               | [Placeholder]                             | [Placeholder]                                    | [Placeholder] | [Placeholder]                    |
-| 12| [Placeholder]               | [Placeholder]                             | [Placeholder]                                    | [Placeholder] | [Placeholder]                    |
+| 7 | Non-English System Language Usage | Internationalization, usability  | User opens the app on a device configured in a different language (non-English) | The app needs to display content and UI elements in the user's preferred language. | The app switches the interface to the detected system language, adapts to local date and number formats, and displays a notification if some content remains in English due to incomplete translation. |
+| 8 | Using the app in a low-light environment | Accessibility, usability	| The user is using the app in a bright environment with light mode on. Later, they move to a darker setting where the bright screen causes discomfort. | The ambient light decreases, making the bright screen uncomfortable for the user. | The app provides a dark mode option that the user can enable manually or set to follow system preferences. This improves readability and reduces eye strain in dark environments. |
+| 9 | Multi-Device Session Conflict	| Security, Data Integrity, Usability	| A user logs into SportHUB on both a phone and a tablet. | The user makes conflicting changes (e.g., booking a court on one device and canceling on another). | The system ensures real-time sync, prompts the user to confirm conflicting actions, and prevents data corruption. |
+| 10 | Simultaneous Login Attempt from Different Devices | Security, Privacy, Availability | A user is logged into SportHUB on their phone. | Another login attempt occurs from a different location or device. | The app detects the new login attempt, notifies the user, and either allows it by logging out the first session or blocks it if flagged as suspicious. | 
+| 11 | Low Battery Mode	| Accessibility, Performance	| The user is using the app with a low battery. | The phone enters low-power mode, limiting background activity.	| The app reduces non-essential animations, optimizes background processes, and prioritizes essential functions. |
+| 12 | Unauthorized Match Modification Attempt	| Security, resilience	| The user has created a match and published it for other players to join. | An unauthorized user attempts to edit or cancel the match.	| The app verifies authentication and ownership before allowing changes. If unauthorized, the action is denied, the match owner is notified, and repeated unauthorized attempts trigger an account security check or temporary lock. |
+
+
+
+
 
 
 
