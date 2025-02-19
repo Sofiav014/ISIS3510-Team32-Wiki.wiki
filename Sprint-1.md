@@ -87,10 +87,10 @@ TODO
 | --- | -------- | -----------------| -------------- |
 | 1   | The user does downloads the app, opens it and clicks the sign-up botton and enters and email and a password. He selects the "player" option. | The system registers the user and its password in the database. | The user wants to start using the app to search for court to play his favorite sports |
 | 2   | The user clicks the search button. then moves the map to find a location close to them and chooses a spot clicking on the purple location icon and confirming the selection by clicking the place card on the screen.| The system displays the create booking view with the information of the court. The user is also shown a date selection form and a list of times which the user can choose the preffered one. | The user wants to book a court of his favorite sport that is near him so that he can play with his friends. |
-| 3   | The user does something. | The system |The user  |
-| 4   | The user does something. | The system |The user  |
-| 5   | The user does something. | The system |The user  |
-| 6   | The user does something. | The system |The user  |
+| 3   | The user is in the home page and clicks on a match that is under: "Matches you may want to join". | The system |The user  |
+| 4   | The owner user is in the venues view and clicks on the button to create a venue. | The system |The user  |
+| 5   | The user clicks on the create booking and chooses a court for 6 people. | The system |The user  |
+| 6   | The user clicks on the profile icon to check on their statistics for the past week. | The system |The user  |
 | 7   | The user does something. | The system |The user  |
 | 8   | The user does something. | The system |The user  |
 | 9   | The user does something. | The system |The user  |
