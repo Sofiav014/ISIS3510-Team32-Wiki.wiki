@@ -147,19 +147,22 @@ TODO
 
 # 9. Quality Scenarios (QS)
 
-| # | Scenario name | Quality attributes involved in the scenario | App status and context | Changes in the context | System reaction to the changes in the context |
-| --- | ----------- | ------------------------------------------- | ---------------------- | ---------------------- | -------------------- |
-| 1 |
-| 2 |
-| 3 |
-| 4 |
-| 5 |
-| 6 |
-| 7 |
-| 8 |
-| 9 |
-| 10 |
-| 11 |
-| 12 |
+| # | Scenario name               | Quality attributes involved in the scenario | App status and context                          | Changes in the context                           | System reaction and context                     |
+|---|-----------------------------|---------------------------------------------|-------------------------------------------------|--------------------------------------------------|-------------------------------------------------|
+| 1 | Court Availability          | Availability                               | User searches for courts but finds none available. | User selects a location and filters by time, but no courts match criteria. | App displays "No available courts at this location" message with options to adjust search parameters or try later. |
+| 2 | Responsive Design            | Responsiveness                             | User navigates the app interface on a small screen device. | Navigation buttons are too close together for comfort. | App zooms out to show more options or reorganizes layout for better usability on smaller screens. |
+| 3 | Connectivity Issue           | Eventual Connectivity, Resilience         | User loses internet during login.                    | User is disconnected while app is loading data. | App shows "Connection lost" message and offers retry option with mobile hotspot if available. |
+| 4 | Performance Optimization     | Performance                                 | App slows down with many simultaneous bookings in a specific area.   | High traffic leads to server congestion.           | App increases memory allocation temporarily to handle high load, then returns to normal operation. |
+| 5 | Court Booking Conflict       | Usability, Availability                    | User books a court that's already scheduled for another user. | Conflicting bookings prevent both users from booking simultaneously. | App allows one user to adjust time slot if possible; otherwise, directs user to other options or waits until the conflict is resolved. |
+| 6 | Efficient Connectivity       | Eventual Connectivity                      | User wants real-time updates but app shows delayed data.  | User expects live data which takes time to load.    | App offers real-time alerts for new availability or shows updated info after a short delay. |
+| 7 | [Placeholder]                | [Placeholder]                            | [Placeholder]                                   | [Placeholder] | [Placeholder]                    |
+| 8 | [Placeholder]                | [Placeholder]                            | [Placeholder]                                   | [Placeholder] | [Placeholder]                    |
+| 9 | [Placeholder]                | [Placeholder]                            | [Placeholder]                                   | [Placeholder] | [Placeholder]                    |
+| 10| [Placeholder]               | [Placeholder]                             | [Placeholder]                                    | [Placeholder] | [Placeholder]                    |
+| 11| [Placeholder]               | [Placeholder]                             | [Placeholder]                                    | [Placeholder] | [Placeholder]                    |
+| 12| [Placeholder]               | [Placeholder]                             | [Placeholder]                                    | [Placeholder] | [Placeholder]                    |
+
+
+
 
 # 10. Ethics Video.
