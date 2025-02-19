@@ -85,8 +85,8 @@ TODO
 
 | # | User Action | System Response | Execution Context |
 | --- | -------- | -----------------| -------------- |
-| 1   | The user does something. | The system |The user  |
-| 2   | The user does something. | The system |The user  |
+| 1   | The user does downloads the app, opens it and clicks the sign-up botton and enters and email and a password. He selects the "player" option. | The system registers the user and its password in the database. | The user wants to start using the app to search for court to play his favorite sports |
+| 2   | The user clicks the search button. | The system |The user  |
 | 3   | The user does something. | The system |The user  |
 | 4   | The user does something. | The system |The user  |
 | 5   | The user does something. | The system |The user  |
