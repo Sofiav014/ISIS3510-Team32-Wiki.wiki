@@ -154,6 +154,7 @@ Originally, 10 business questions were formulated: one type 1 question, four typ
 ### Type 5 - *
 
 - How long does it take a user to fill in their preferences after logging in? 
+    - Types covered: 2/4
     - Measuring the time users take to fill in their preferences helps identify any difficulties in the setup process. Improving this step can make the experience smoother, encourage engagement, and increase retention by ensuring users complete their setup easily.
 
 # 7. VD Map.
