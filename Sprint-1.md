@@ -159,6 +159,8 @@ Originally, 10 business questions were formulated: one type 1 question, four typ
 
 # 7. VD Map.
 
+![Contex Canvas -VD Map](https://github.com/user-attachments/assets/dbd6f4c3-9cf8-4be1-93d1-83d2741ac788)
+
 # 8. Functional Scenarios  (FS)
 
 | # | User Action | System Response | Execution Context |
