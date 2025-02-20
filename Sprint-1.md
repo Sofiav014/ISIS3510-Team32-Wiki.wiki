@@ -136,22 +136,25 @@ Oscar is a venue manager struggling to balance multiple reservations manually, f
 Originally, 10 business questions were formulated: one type 1 question, four type 2 questions, three type 3 questions, one type 4 question, and one type * question. They can be found in the [Business Questions section of MS4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#5-business-questions).
 
 ## Additional Business Questions:
+### Type 1 - Telemetric
 
-### Type 1
+- What is the average loading time for the home view?
+    - Given that the home view contains the recommendations section and popularity report, it's important to analyze their loading times and how they impact the user experience.
 
-TODO
+### Type 3 - Features
 
-### Type 3
+- What percentage of users have at least one liked venue? 
+    - Helps us identify whether the users are interacting with the liking feature, thus defining its relevance.
 
-TODO
+### Type 4 - Analytics
 
-### Type 4
+- What is the most popular sport among users, categorized by demographics? 
+    - This would help identify user behavior patterns, which are essential for optimizing the user experience.
 
-TODO
+### Type 5 - *
 
-### Type *
-
-TODO
+- How long does it take a user to fill in their preferences after logging in? 
+    - Measuring the time users take to fill in their preferences helps identify any difficulties in the setup process. Improving this step can make the experience smoother, encourage engagement, and increase retention by ensuring users complete their setup easily.
 
 # 7. VD Map.
 
