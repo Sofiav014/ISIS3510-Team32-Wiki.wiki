@@ -171,12 +171,12 @@ Originally, 10 business questions were formulated: one type 1 question, four typ
 | 4   | The owner user is in the venues view and clicks on the button to create a venue. | The system displays a form which the user has to fill with the information of the venue like address and availability. |The user wants to publish a venue so people can book it and more people can get to know his venues. |
 | 5   | The user clicks on the create booking and chooses a court for 6 people. | The system updates the database with the new booking and makes it available for other users to join. It also notifies the owner of the venue. |The user wants to make new friends and practice his favorite sport so he creates a booking for other people who like this sport can join. |
 | 6   | The user clicks on the profile icon to check on their statistics for the past week. | The system displays the average of hours played in the week, the number of different venues visited, the most played sports and the new sports played in the week. |The user wants to review his performance of the week and know fun information about his activity. |
-| 7   | The user does something. | The system |The user  |
-| 8   | The user does something. | The system |The user  |
-| 9   | The user does something (rating). | The system |The user  |
-| 10   | The user does something. | The system |The user  |
-| 11   | The user does something. | The system |The user  |
-| 12   | The user does something. | The system |The user  |
+| 7   | After a player arrives for their reservation, the venue owner confirms their attendance in the bookings tab. | The system updates the player's reservation status to indicate their presence. |A player arrives at the venue and confirms their reservation with the staff. |
+| 8   | After completing a reservation, a player submits a rating for the venue. | The system records the player's rating and updates the venue's displayed statistics. | Players are given the option to rate venues after their reservations.  |
+| 9   | While viewing another player's profile, a player clicks the "Add Friend" button. | The system generates a friend request and sends it to the other player. |The player recognizes someone they know and wants to add them as a friend to easily coordinate sports activities. |
+| 10   | On the bookings page for a specific service at one of their venues, a venue owner clicks the history button. | The system queries the database for past bookings related to that service at the selected venue and displays the results. |The venue owner is analyzing booking data to understand service popularity and usage trends. |
+| 11   | Upon opening the application, a player initiates a venue search, applying specific filters and criteria. | The system constructs a database query based on the player's criteria and returns a list of matching venues. |The player is searching for a venue that offers their desired sport.|
+| 12   | While browsing a list of venues, a player clicks on a specific venue to view its details. | The system queries the database for the selected venue's information and displays it to the player. |The player was searching for a suitable venue and reviewing details of several potential options. |
 
 # 9. Quality Scenarios (QS)
 
