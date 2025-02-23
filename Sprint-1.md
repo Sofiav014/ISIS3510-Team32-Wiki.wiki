@@ -121,7 +121,8 @@ SportHUB isn’t just about booking a space it’s about making sports more **ac
 
 # 3. Context Canvas.
 
-A context canvas is provided for the solution in the [Context Canvas section of MS4.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#4-context-canvas)
+![ContexCanvas](https://github.com/user-attachments/assets/b86defa7-0e92-4ad0-a2cf-bcb2153af578)
+
 
 # 4. Personas
 
