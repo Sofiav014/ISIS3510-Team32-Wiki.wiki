@@ -53,7 +53,8 @@ With features like smart filters, reputation systems for players and venues, and
 
 # 2. Analytics Persona.
 :pencil:
-![Analytics Persona](https://github.com/user-attachments/assets/45d98ca1-60c9-42e1-8b11-fdb7448663c2)
+
+![image](https://github.com/user-attachments/assets/3c94058d-a3f5-40ea-ba34-90f5e1ca0854)
 
 # 3. Problems-Alternative-Solutions (PAS).
 
