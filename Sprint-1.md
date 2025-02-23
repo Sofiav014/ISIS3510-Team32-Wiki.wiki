@@ -147,7 +147,49 @@ Oscar is a venue manager struggling to balance multiple reservations manually, f
 
 # 6. Business Questions.
 
-Originally, 10 business questions were formulated: one type 1 question, four type 2 questions, three type 3 questions, one type 4 question, and one type * question. They can be found in the [Business Questions section of MS4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#5-business-questions).
+## Type 1
+1. What types of crashes are most common during runtime?
+     - This question can help us identify possible problems in the code and it can aid the team in keeping the code clean.
+
+## Type 2
+
+1. What is the most popular venue based on ratings?
+     - Understanding the top-rated venue helps highlight quality standards and user preferences. This insight can be used to promote highly-rated venues, 
+       , and encourage lower-rated venues to improve their services. Additionally, showcasing top venues can enhance user trust and engagement with the 
+       platform.
+2. What sports is the user booking more often?
+     - Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for 
+       trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers.
+3. What sports venue gets booked the most?
+     - Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to 
+       negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues.
+4. Which venues should we recommend to the user?
+     - Personalized venue recommendations enhance user experience by making booking quicker and more intuitive. By suggesting venues based on user 
+       preferences, and past behavior, the platform can increase engagement, improve retention, and drive more reservations.
+
+## Type 3
+
+1. Which core feature is being used the least in the application?
+     - Identifying underutilized features provides insight into potential usability issues or features that may not meet user needs. This 
+       information helps prioritize product improvements, reduce clutter, and ensure development resources are focused on impactful features.
+2. What view is the most used to book matches?
+     - Comparing engagement across different entry points reveals user behavior and preferences. This can guide UI/UX improvements, refine 
+       recommendation algorithms, and help determine whether to promote certain features or simplify navigation.
+3. How many users customize their theme settings versus letting the app handle it automatically?
+     - Evaluating the usage of the manual feature versus the automatic feature helps asses whether they should be maintained or removed.
+
+
+## Type 4
+1. Which time has the highest user interaction on the app?
+     - Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase 
+       visibility.
+
+## Type *
+1. How long does a user take to fill out a reservation?
+     - Types covered: 2/3
+     - Measuring the time taken to complete a reservation helps evaluate the booking flow’s efficiency. A lengthy process may indicate confusing 
+       steps or excessive fields, suggesting the need for optimization to improve user experience and reduce drop-off rates.
+
 
 ## Additional Business Questions:
 ### Type 1 - Telemetric
