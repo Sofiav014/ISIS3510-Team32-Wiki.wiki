@@ -215,7 +215,7 @@ Oscar is a venue manager struggling to balance multiple reservations manually, f
 
 # 7. VD Map.
 
-![Contex Canvas -VD Map](https://github.com/user-attachments/assets/dbd6f4c3-9cf8-4be1-93d1-83d2741ac788)
+![VDMAP](https://github.com/user-attachments/assets/200aeb3e-b585-4ebd-8397-18ac98b39aa2)
 
 # 8. Functional Scenarios  (FS)
 
@@ -250,12 +250,5 @@ Oscar is a venue manager struggling to balance multiple reservations manually, f
 | 10 | Simultaneous Login Attempt from Different Devices | Security, Privacy, Availability | A user is logged into SportHUB on their phone. | Another login attempt occurs from a different location or device. | The app detects the new login attempt, notifies the user, and either allows it by logging out the first session or blocks it if flagged as suspicious. | 
 | 11 | Low Battery Mode	| Accessibility, Performance	| The user is using the app with a low battery. | The phone enters low-power mode, limiting background activity.	| The app reduces non-essential animations, optimizes background processes, and prioritizes essential functions. |
 | 12 | Unauthorized Match Modification Attempt	| Security, resilience	| The user has created a match and published it for other players to join. | An unauthorized user attempts to edit or cancel the match.	| The app verifies authentication and ownership before allowing changes. If unauthorized, the action is denied, the match owner is notified, and repeated unauthorized attempts trigger an account security check or temporary lock. |
-
-
-
-
-
-
-
 
 # 10. Ethics Video.
