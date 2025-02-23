@@ -143,7 +143,8 @@ Her name is Helena Ramirez. She is a 20-year old university student who is in th
 ## Analytic persona
 
 Based on MS4'S feedback, we made some corrections to our analytics persona. She is Claudia Jimenez, an industrial engineer that focuses on business strategies' development. She is working towards improving the business' revenue model and enhancing the user experience, while dealing with poor data recollection and effective communication of her findings.
-![Analytics Persona](https://github.com/user-attachments/assets/bc52b1f3-9b23-46b6-ade0-498500174db6)
+![Analytics Persona](https://github.com/user-attachments/assets/8f4d6534-d651-4b1c-97b7-996e6d9fe213)
+
 # 5. Empathy Maps.
 
 ## Eric
