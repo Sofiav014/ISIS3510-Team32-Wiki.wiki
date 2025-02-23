@@ -7,6 +7,10 @@ Define functional scenarios
 Define quality scenarios
 All of this considering the previous information you gathered from the observational process.
 
+
+***
+Elements marked with a :pencil: were changed based on the given feedback.
+
 # Table of Contents
 
 * [1. Description of the Problem and Solution.](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS4#1-description-of-the-problem-and-solution)
@@ -48,7 +52,8 @@ Through an intuitive, real-time platform, users can search and book courts, chec
 With features like smart filters, reputation systems for players and venues, and notifications to prevent last-minute cancellations, SportHUB transforms how people engage in sports, making the experience more accessible, organized, and social.
 
 # 2. Analytics Persona.
-![Contex Canvas -Analytics Persona drawio](https://github.com/user-attachments/assets/b1141a0a-30ba-4caa-82c6-d8df562d7f07)
+:pencil:
+![Analytics Persona](https://github.com/user-attachments/assets/45d98ca1-60c9-42e1-8b11-fdb7448663c2)
 
 # 3. Problems-Alternative-Solutions (PAS).
 
@@ -69,9 +74,12 @@ With features like smart filters, reputation systems for players and venues, and
 
 
 # 4. Context Canvas.
+
 We recommend opening this image in a separate window for better visibility.
 
-![Contex Canvas](https://github.com/user-attachments/assets/9d4c6a3b-d41d-407e-a1ab-28ae681d34fa)
+:pencil:
+
+![ContexCanvas](https://github.com/user-attachments/assets/b86defa7-0e92-4ad0-a2cf-bcb2153af578)
 
 # 5. Business Questions.
 
