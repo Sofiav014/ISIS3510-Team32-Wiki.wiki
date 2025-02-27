@@ -38,6 +38,6 @@ This Wiki houses all deliverables and documentation related to the Mobile Applic
 
 | Link to Sprint or Micro-Sprint | Due Date |
 | ------------------------------ | -------- |
-| [MS7](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS7) | March 8th, 5:00 h |
 | [MS6](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS6) | (Optional), March 1st, 5:00 h |
+| [MS7](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS7) | March 8th, 5:00 h |
 | Sprint 2 | March 15th, 5:00 h |
