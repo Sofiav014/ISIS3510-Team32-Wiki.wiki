@@ -7,3 +7,23 @@ In this MS we will go over:
 * Android and iOS programming models
 * lifecycle on mobile apps
 * design patterns
+
+# Table of contents
+
+# 1. Value Proposition
+
+## Uniqueness of Solution
+
+## Comparison with Existing Solutions
+
+# 2. UI/UX Design
+
+## Colour Palette and Rationale
+
+## Fonts
+
+## Icons and Images
+
+## UI Prototype
+
+## Navigational Patterns
