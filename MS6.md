@@ -63,7 +63,37 @@ By combining technology with user convenience, SportHUB reinvents how sports are
 
 ## Colour Palette and Rationale
 
+This palette consists of four distinct colours, each serving a unique purpose in design:
+
+![colours](https://github.com/user-attachments/assets/ec2631f3-19a9-485d-bea6-6cd2848a02ef)
+
+* #60508C (Muted Purple): A deep yet softened purple, evoking a sense of sophistication, stability, and creativity. This colour is often associated with wisdom and trust, making it an excellent choice for key UI elements, buttons, or branding accents.
+
+* #FFFFFF (Pure White): A neutral and essential colour that provides clarity, openness, and contrast. White ensures readability, creates breathing space in the design, and enhances the vibrancy of the surrounding colours.
+
+* #FBD1A2 (Soft Peach): A warm, inviting shade that adds approachability and friendliness to the palette. This colour is frequently linked to warmth, optimism, and subtle energy, making it ideal for highlights, background elements, or call-to-action areas.
+
+* #070304 (Almost Black): A near-black tone that offers strong contrast, grounding the design. It provides depth and readability, ensuring text and essential elements stand out clearly. It also adds a sense of sophistication and elegance to the palette.
+
 ## Fonts
+
+For SportHUB, we selected Roboto and Kantumruy Pro as our primary fonts. We opted for these two sans-serif fonts to ensure a modern, clean, and highly readable interface. This combination balances professionalism with a dynamic and engaging aesthetic that suits the fast-paced nature of sports and reservations.
+
+**Roboto**
+
+![roboto](https://github.com/user-attachments/assets/fa8d3678-74c7-4862-95ce-bc2aa02af952)
+
+Roboto is a widely used sans-serif font known for its clarity and versatility. It was chosen for headings, buttons, and key interactive elements due to its strong presence and legibility. The slightly geometric yet friendly design of Roboto conveys reliability and efficiency, aligning with SportHUB’s goal of providing a seamless and trustworthy sports booking experience.
+
+
+
+**Kantumruy Pro**
+
+![Kantumruy Pro](https://github.com/user-attachments/assets/88e61765-faa2-40d0-acbc-1e0a863fe893)
+
+Kantumruy Pro is a modern, lightweight sans-serif font with a slightly condensed structure, making it ideal for paragraphs and secondary text in the app. Its refined and minimalistic appearance ensures that SportHUB maintains a sleek, contemporary feel without unnecessary visual distractions. This font enhances readability and keeps the interface feeling light and intuitive.
+
+
 
 ## Icons and Images
 
