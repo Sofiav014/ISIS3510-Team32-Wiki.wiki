@@ -102,6 +102,13 @@ Icons are a fundamental part of SportHUB’s navigation, ensuring quick recognit
 **Icons**
 ![Icons](https://github.com/user-attachments/assets/fe856e9f-8567-46ac-9db8-08eec3baa513)
 
+Outlined icons provide a clean and simple aesthetic that aligns with SportHUB’s modern design. Their open design allows them to blend naturally into the interface without overwhelming other elements. As for filled icons serve as indicators of active states, selected items, or primary actions. They provide a stronger visual cue, improving clarity and user engagement. Finally, the contrast between filled and outlined versions helps users immediately recognize their current selection or focus area.
+
+**Images**
+![Images](https://github.com/user-attachments/assets/3d647307-f65f-4e45-a07d-1005a6d9d4a4)
+
+The two-tone color scheme aligns seamlessly with SportHUB’s established color palette, ensuring a unified and recognizable visual identity.As for the 2D vector style, it keeps the design simple and uncluttered, making the interface visually appealing without unnecessary complexity. Lastly, the duochromatic colors maintain accessibility while ensuring that illustrations remain distinguishable across different screen sizes and lighting conditions.
+
 
 ## UI Prototype
 
