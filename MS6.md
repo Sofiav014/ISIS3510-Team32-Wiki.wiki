@@ -169,6 +169,38 @@ A dedicated section for tracking all upcoming reservations, including match deta
 
 ![my bookings](https://github.com/user-attachments/assets/5e60d34e-2d3d-45ff-9ffe-fba839496094)
 
-
-
 ## Navigational Patterns
+
+The following navigational patterns were designed to provide a seamless and efficient user experience, ensuring that players can quickly find and book sports venues, join matches, and manage their activities with minimal effort.
+
+**Bottom Tab Navigation**
+
+SportHUB features a persistent bottom navigation bar for core functionalities, ensuring quick access to the most frequently used sections:
+
+* Home – Displays venues, bookings, and upcoming matches.
+* Search – Allows users to explore sports facilities.
+* My Bookings – Provides a centralized view of upcoming and past reservations.
+* Profile – Gives access to user stats, preferences, and settings.
+
+This layout follows best practices for mobile sports and booking apps, making navigation intuitive and reducing friction.
+
+**Search & Filtering System**
+
+To help users quickly find the right venue or match, SportHUB includes multiple ways to refine searches:
+
+* Search Bar at the Top – Prominently placed on the venue list and booking pages, allowing users to find courts or matches instantly.
+* Filters for Venues & Matches – Users can sort venues based on availability, sport type, ratings, and location, making it easier to find a suitable option.
+
+**Map Integration**
+
+The interactive map feature allows users to visually explore venues nearby, providing a location-based alternative to the list view. Users can tap on a venue pin to see details and make a reservation directly from the map.
+
+**Quick Booking Flow**
+
+To streamline the reservation process, SportHUB minimizes the number of steps required to book a court or join a match:
+
+* Select a venue or match.
+* Choose a time slot or available spot.
+* Confirm and finalize the booking in one tap.
+
+This ensures that users can complete their actions quickly without unnecessary complexity.
