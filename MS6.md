@@ -100,16 +100,75 @@ Kantumruy Pro is a modern, lightweight sans-serif font with a slightly condensed
 Icons are a fundamental part of SportHUB’s navigation, ensuring quick recognition and intuitive interaction. The decision to incorporate both filled and outlined icon styles enhances usability by establishing a clear visual hierarchy. For the illustrations, we opted for a clean and minimalist aesthetic that aligns with SportHUB’s modern design. Therefore, we used duochromatic, 2D vector illustrations.
 
 **Icons**
+
 ![Icons](https://github.com/user-attachments/assets/fe856e9f-8567-46ac-9db8-08eec3baa513)
 
 Outlined icons provide a clean and simple aesthetic that aligns with SportHUB’s modern design. Their open design allows them to blend naturally into the interface without overwhelming other elements. As for filled icons serve as indicators of active states, selected items, or primary actions. They provide a stronger visual cue, improving clarity and user engagement. Finally, the contrast between filled and outlined versions helps users immediately recognize their current selection or focus area.
 
 **Images**
+
 ![Images](https://github.com/user-attachments/assets/3d647307-f65f-4e45-a07d-1005a6d9d4a4)
 
 The two-tone color scheme aligns seamlessly with SportHUB’s established color palette, ensuring a unified and recognizable visual identity.As for the 2D vector style, it keeps the design simple and uncluttered, making the interface visually appealing without unnecessary complexity. Lastly, the duochromatic colors maintain accessibility while ensuring that illustrations remain distinguishable across different screen sizes and lighting conditions.
 
 
 ## UI Prototype
+
+The SportHUB design focuses on intuitive navigation, streamlined booking, and social engagement, ensuring a seamless experience for sports enthusiasts looking to reserve courts and join matches.
+
+**Login View**
+
+A simple login interface allowing users to access their accounts quickly. The screen is designed for easy authentication with minimal fields and third-party login options.
+
+![login](https://github.com/user-attachments/assets/3719f67c-ecb5-4790-96a6-6d7421bca3d7)
+
+
+**Profile View**
+
+The profile page provides an overview of the user’s recent activity, including stats like weekly playtime, new friends made, and visited venues. Users can track their most-played sports and personalize their experience.
+
+![profile](https://github.com/user-attachments/assets/7920281b-afb9-44e1-aca6-1bdcb72b8060)
+
+
+**Venue List & Search View**
+
+Users can browse available sports venues with a search bar and filtering options. Each venue card displays an image, name, location, and type of sport available.
+
+![list](https://github.com/user-attachments/assets/e4486af2-b5d7-44a9-acd8-550209924ced)
+
+
+**Venue Detail View**
+
+A detailed venue page showcasing the selected court with images, ratings, and location details. Users can view active bookings or create a new one.
+
+![detail](https://github.com/user-attachments/assets/1a627d39-59a8-4bed-98ca-56f20ac8affd)
+
+
+**Booking Creation View**
+
+Users can select a date, time, and number of players to create a booking. The interface highlights available slots and simplifies the reservation process.
+
+![create](https://github.com/user-attachments/assets/64b4f8a6-8310-4166-a39b-eacb54a622be)
+
+**Join Booking View**
+
+Users can view upcoming matches and join an existing game by checking available slots and match details. A confirmation message appears once successfully joined.
+
+![join](https://github.com/user-attachments/assets/e6057d28-5699-4457-b511-f2978bdce4a0)
+
+
+**Map View**
+
+An interactive map helps users locate venues and view details about nearby courts, improving accessibility and decision-making.
+
+![map](https://github.com/user-attachments/assets/7b8e8402-163f-4afd-a738-bbb738203334)
+
+**My Bookings View**
+
+A dedicated section for tracking all upcoming reservations, including match details, number of players, and duration. Users can cancel bookings if needed.
+
+![my bookings](https://github.com/user-attachments/assets/5e60d34e-2d3d-45ff-9ffe-fba839496094)
+
+
 
 ## Navigational Patterns
