@@ -209,3 +209,5 @@ To streamline the reservation process, SportHUB minimizes the number of steps re
 This ensures that users can complete their actions quickly without unnecessary complexity.
 
 # 3. Figma prototype
+
+[Figma Prototype](https://www.figma.com/proto/fc4nUFbTHInn6PWIfnVfFr/SportHub?node-id=2-3&t=00qCKGA2q5og6G9B-1)
