@@ -151,7 +151,7 @@ A detailed venue page showcasing the selected court with images, ratings, and lo
 
 Users can select a date, time, and number of players to create a booking. The interface allows users to apply a variety of filters and highlights available slots, simplifying the reservation process by only displaying relevant information to the users. 
 
-![create](https://github.com/user-attachments/assets/64b4f8a6-8310-4166-a39b-eacb54a622be)
+![create](https://github.com/user-attachments/assets/a7c42f38-d8b6-494c-8977-f08a880b2ae1)
 
 **Join Booking View**
 
