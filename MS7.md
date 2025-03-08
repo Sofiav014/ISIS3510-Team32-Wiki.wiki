@@ -64,8 +64,8 @@ By combining technology with user convenience, SportHUB reinvents how sports are
 In the context of software development, smart features are characterized by their capacity to utilize prior user data to produce personalized responses, thereby catering to specific user needs. With this in mind, smart features are crucial for a competitive value proposition, as they inform the design process and lead to solutions that set SortHUB apart from traditional offerings. For instance, location data can filter out distant venues. Analyzing friends' sports preferences enables user specific novel sport recommendations. Tracking booking trends informs venue owners of high-demand sports, etc. Therefore, smart features create value by providing tailored solutions to user problems, rather than broad, generic ones. 
 
 ### How do the CAS features generate value?
-
-
+Furthermore, Context-Aware System (CAS) features, characterized by their ability to dynamically adjust to user or system context, represent a significant avenue for value generation. Understanding the distinction between context-aware (CAS) and smart features is essential to fully capitalize on their respective capabilities. Whereas smart features aim to predict the most suitable user response, CAS features adapt to real-time constraints. 
+For example, if a notification fails due to Wi-Fi unavailability, CAS feature can initiate an SMS fallback. In summary, smart and CAS features enable value creation through applications that effectively solve user problems and adapt to context changes.
 
 # 2. UI/UX Design
 
