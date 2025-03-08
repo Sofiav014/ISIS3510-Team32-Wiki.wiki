@@ -170,7 +170,7 @@ An interactive map helps users locate venues and view details about nearby court
 
 A dedicated section for tracking all upcoming reservations, including match details, number of players, and duration. Users can cancel bookings if needed.
 
-![image](https://github.com/user-attachments/assets/2e93de01-a7a3-45ca-9327-641c84712f5a)
+![my-bookings](https://github.com/user-attachments/assets/bf88dea1-46d5-42fd-950f-f0b44f9bac62)
 
 ## Navigational Patterns
 
