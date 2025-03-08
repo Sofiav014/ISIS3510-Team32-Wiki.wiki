@@ -73,7 +73,7 @@ For example, if a notification fails due to Wi-Fi unavailability, CAS feature ca
 
 This palette consists of four distinct colours, each serving a unique purpose in design:
 
-![colours](https://github.com/user-attachments/assets/ec2631f3-19a9-485d-bea6-6cd2848a02ef)
+![Colors](https://github.com/user-attachments/assets/7fdb4f2c-b9fe-4a49-8531-1eea32cef9cd)
 
 * Accent No. 1: #60508C (Muted Purple): A deep yet softened purple, evoking a sense of sophistication, stability, and creativity. This colour is often associated with wisdom and trust, making it an excellent choice for key UI elements, buttons, or branding accents.
 
@@ -82,6 +82,10 @@ This palette consists of four distinct colours, each serving a unique purpose in
 * Accent No. 2: #FBD1A2 (Soft Peach): A warm, inviting shade that adds approachability and friendliness to the palette. This colour is frequently linked to warmth, optimism, and subtle energy, making it ideal for highlights, background elements, or call-to-action areas.
 
 * Contrast: #070304 (Almost Black): A near-black tone that offers strong contrast, grounding the design. It provides depth and readability, ensuring text and essential elements stand out clearly. It also adds a sense of sophistication and elegance to the palette.
+
+* Accent No. 3: #E3533A (Red Cinnabar): Added with design standards in mind! Red evokes a sense of warning and alertness, that will surely call our user's attention.
+
+* Accent No. 4: #72EB93 (Light Green): Following a similar reasoning, green was added for its standard association with approval and success. Used with creation-related features.
 
 ## Fonts
 
