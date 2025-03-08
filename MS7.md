@@ -170,7 +170,7 @@ An interactive map helps users locate venues and view details about nearby court
 
 A dedicated section for tracking all upcoming reservations, including match details, number of players, and duration. Users can cancel bookings if needed.
 
-![my bookings](https://github.com/user-attachments/assets/5e60d34e-2d3d-45ff-9ffe-fba839496094)
+![image](https://github.com/user-attachments/assets/2e93de01-a7a3-45ca-9327-641c84712f5a)
 
 ## Navigational Patterns
 
@@ -210,4 +210,4 @@ This ensures that users can complete their actions quickly without unnecessary c
 
 # 3. Figma prototype
 
-[Figma Prototype](https://www.figma.com/proto/fc4nUFbTHInn6PWIfnVfFr/SportHub?node-id=2-3&t=00qCKGA2q5og6G9B-1)
+[Figma Prototype](https://www.figma.com/design/fc4nUFbTHInn6PWIfnVfFr/SportHub?node-id=2-3&t=JXKofycI3aRVrdCS-1)
