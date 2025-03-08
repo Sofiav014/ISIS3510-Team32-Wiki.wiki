@@ -105,7 +105,7 @@ Kantumruy Pro is a modern, lightweight sans-serif font with a slightly condensed
 
 ## Icons and Images
 
-Icons are a fundamental part of SportHUB’s navigation, ensuring quick recognition and intuitive interaction. The decision to incorporate both filled and outlined icon styles enhances usability by establishing a clear visual hierarchy. For the illustrations, we opted for a clean and minimalist aesthetic that aligns with SportHUB’s modern design. Therefore, we used duochromatic, 2D vector illustrations.
+Icons are a fundamental part of SportHUB’s navigation, ensuring quick recognition and intuitive interaction. The decision to incorporate both filled and outlined icon styles enhances usability by establishing a clear visual hierarchy. For the illustrations, we opted for a clean and minimalist aesthetic that aligns with SportHUB’s modern design. Therefore, we used duochromatic, 2D vector illustrations. It is our goal to use these icons and images both in the Kotlin and the Flutter versions.
 
 **Icons**
 
