@@ -135,7 +135,7 @@ The profile page provides an overview of the user’s recent activity, including
 
 **Venue List & Search View**
 
-Users can browse available sports venues with a search bar and filtering options. Each venue card displays an image, name, location, and type of sport available.
+Users can browse available sports venues with a search bar and filtering options. Each venue card displays an image, name, location, and type of sport available. Given the multiple ways sports and venue information can be grouped, the default view is structured to prioritize semantic coherence with user sports interests. Selecting 'search venue' from the bottom menu initiates a two-step process: first, displaying available sports (the view on the left), and then, upon sport selection, displaying relevant venue locations (the view on the right).
 
 ![list](https://github.com/user-attachments/assets/e4486af2-b5d7-44a9-acd8-550209924ced)
 
