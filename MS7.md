@@ -145,7 +145,7 @@ Users can browse available sports venues with a search bar and filtering options
 
 A detailed venue page showcasing the selected court with images, ratings, and location details. Users can view active bookings or create a new one.
 
-![detail](https://github.com/user-attachments/assets/35537f2f-8598-4509-917d-ea81cffae1a3)
+![detail](https://github.com/user-attachments/assets/ac8e4786-b13d-4c0e-bd02-5b0e33f1bb6b)
 
 **Booking Creation View**
 
