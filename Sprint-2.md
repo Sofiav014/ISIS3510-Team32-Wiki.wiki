@@ -136,6 +136,7 @@ This implementation provides a consistent way to create objects regardless of da
 
 ### 3.3.3. Singleton Pattern
 
+
 The Singleton Pattern is a creational design pattern that ensures a class has only one instance while providing a global point of access to this instance. In the Flutter repository, this pattern is implemented in the FirebaseService class to manage Firebase service connections.
 
 **Implementation:** 
@@ -196,6 +197,48 @@ The Singleton Pattern is used to centralize and manage Firebase service connecti
 **Benefits:**
 
 This implementation ensures efficient resource usage by maintaining only one connection to each Firebase service, centralizes Firebase configuration, and simplifies access to Firebase functionality throughout the application. It also makes testing easier by providing a single point for mocking Firebase services.
+
+### 3.3.4. Repository Pattern
+
+The Repository Pattern is an architectural design pattern that abstracts data access logic behind repository classes. It separates the business logic from the data layer by providing a dedicated class to handle interactions with data sources like Firebase Firestore.
+
+**Implementation:**
+
+A repository class handles:
+
+* Firebase Interaction: Connecting to Firebase services (e.g., Firestore) to perform queries or data operations.
+* Data Transformation: Converting raw data (often JSON) into application-specific models.
+* Error Management: Handling exceptions from Firebase and providing a consistent error strategy.
+
+**Example:**
+
+Components in the application can now access venue data without needing to understand the specifics of the underlying data storage. For example, a view model or service might call getVenuesBySportId on the VenueRepository to retrieve the necessary data:
+
+```dart
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:isis3510_team32_flutter/models/venue_model.dart';
+
+class VenueRepository {
+  final FirebaseFirestore _firestore = FirebaseService.instance.firestore;
+
+  Future<List<VenueModel>> getVenuesBySportId(String sportName) async {
+    try {
+      QuerySnapshot querySnapshot = await _firestore
+          .collection('venues')
+          .where('sport.name', isEqualTo: sportName)
+          .get();
+
+      return querySnapshot.docs.map((doc) {
+        return VenueModel.fromJson(doc.data() as Map<String, dynamic>);
+      }).toList();
+    } catch (e) {
+      print('Error fetching venues: $e');
+      return []; // Handle errors appropriately
+    }
+  }
+}
+```
+
 
 
 
