@@ -18,6 +18,40 @@ The following table contains all the business questions that were implemented in
 
 # 2. Analytics Pipeline
 
+The analytics pipeline is designed to clearly define each stage that contributes to the visualization of key business questions. To achieve this, the pipeline is structured into the following six distinct steps:
+
+**1. Data Source and 2. Data ingestion**
+The initial stage of the pipeline involves collecting data from this primary source:
+
+* Users Data: Captures user interactions, demographic details, list of bookings and preferences, which are essential for understanding behavior such as preferred sports and interaction timings.
+
+
+**3. Data Integration**
+
+Process:
+
+* Formats the ingested data into JSON, conforming to the Firebase schema.
+* This includes adding fields that capture relevant metrics (e.g., booking counts, venue ratings, liked status) and tagging data with timestamps for interaction analysis.
+
+**4. Data Storage**
+
+The pipeline utilizes two core Firebase services for data storage:
+
+* Cloud Firestore (NoSQL): This database stores users and listings data in a NoSQL structure.
+* Firebase Storage: This service is used for storing larger objects like images of the venues or images of the sports that are associated with the data.
+
+**5. Data Computation**
+
+Querying & Aggregation:
+
+* Leverages the Firebase REST API to run targeted queries that filter, aggregate, and compute data points.
+* This stage performs calculations such as counting bookings, determining peak interaction periods, and computing the percentage of users who have liked at least one venue.
+
+**6. Presentation**
+
+The final stage of the pipeline is the presentation layer. Here, the processed data is visualized using Power BI.
+
+
 # 3. Architectural Design
 
 ## 3.1. Technology Stack Overview
