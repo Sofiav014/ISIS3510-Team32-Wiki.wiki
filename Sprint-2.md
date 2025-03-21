@@ -12,9 +12,9 @@ The following table contains all the business questions that were implemented in
 | 1 | What sports venue gets booked the most? | Type 2 | Understanding the top-rated venue helps highlight quality standards and user preferences. This insight can be used to promote highly-rated venues, , and encourage lower-rated venues to improve their services. Additionally, showcasing top venues can enhance user trust and engagement with the platform. | Home View | 
 | 2 | What sports is the user booking more often? | Type 2 | Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers. | Home View | 
 | 3 | What is the most popular venue based on ratings? | Type 2 | Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues. | Home View | 
-| 4 | 
-| 5 |
-| 6 |
+| 4 | Which time has the highest user interaction on the app? | Type 4  |Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase visibility. | Analytics Dashboard |
+| 5 | What percentage of users have at least one liked venue? | Type 3 |Helps us identify whether the users are interacting with the liking feature, thus defining its relevance. | Analytics Dashboard |
+| 6 | What is the most popular sport among users, categorized by demographics? | Type 4 | This would help identify user behavior patterns, which are essential for optimizing the user experience. | Analytics Dashboard |
 
 # 2. Analytics Pipeline
 
