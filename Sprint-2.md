@@ -289,15 +289,30 @@ This architecture promotes code modularity, testability, and maintainability by 
 
 ### 3.4.2 Repository Pattern
 
+The Repository Pattern is a design pattern that abstracts the data layer, allowing the rest of the app (usually the UI or business logic) to access data without worrying about where it comes from (e.g., database, API, etc.).
+
+It helps:
+- Centralize data logic
+- Promote separation of concerns
+- Improve testability and maintainability
+
+In our project, we can see the Repository Pattern in action primarily in the repositories directory.
+This follows the repository pattern by:
+1. Encapsulation of Data Access, so sll Firebase logic is hidden inside the repositories.
+2. Decoupling, the viewModels do not have to worry about how the databse is managed
+3. Reusability, if the app changes from Firebase to another backend, you only update the repository layer—not the entire app.
+
+For example in: INSERT PICTURE OF REPOSITORY DIRECTORY AND CODE
+
 ### 3.4.3 Service Adapter
 
 ### 3.4.4 View Holder
 
-### 3.4.4 Factory
+### 3.4.5 Factory
 
-### 3.4.5 Singleton
+### 3.4.6 Singleton
 
-### 3.4.6 Observer
+### 3.4.7 Observer
 
 # 4. Implemented Features
 
