@@ -9,7 +9,7 @@ The following table contains all the business questions that were implemented in
 
 | # | Business Question | Type | Rationale | View where it was implemented |
 | - | ----------------- | ---- | --------- | ----------------------------- |
-| 1 | What sports venue gets booked the most?
+| 1 | What sports venue gets booked the most? | Type 2
 | 2 | What sports is the user booking more often?
 | 3 | What is the most popular venue based on ratings?
 | 4 | 
@@ -52,7 +52,8 @@ The diagram above is a UML components diagram for both applications. Recall, a c
 
 ### 3.3.1. High-Level Architecture Diagram
 
-![mvvm](https://github.com/user-attachments/assets/b9b369e1-8eee-4f74-b6c8-1bb28bb8f04e)
+![mvvm](https://github.com/user-attachments/assets/3b43d142-0442-4978-8192-effe3ee89598)
+
 
 The Flutter application shown in the diagram implements the MVVM (Model-View-ViewModel) architecture pattern, with integration of the BLoC (Business Logic Component) pattern for managing business logic. This architectural approach creates clear separation between the presentation layer and data handling.
 
