@@ -9,9 +9,9 @@ The following table contains all the business questions that were implemented in
 
 | # | Business Question | Type | Rationale | View where it was implemented |
 | - | ----------------- | ---- | --------- | ----------------------------- |
-| 1 | What sports venue gets booked the most? | Type 2
-| 2 | What sports is the user booking more often?
-| 3 | What is the most popular venue based on ratings?
+| 1 | What sports venue gets booked the most? | Type 2 | Understanding the top-rated venue helps highlight quality standards and user preferences. This insight can be used to promote highly-rated venues, , and encourage lower-rated venues to improve their services. Additionally, showcasing top venues can enhance user trust and engagement with the platform. | Home View | 
+| 2 | What sports is the user booking more often? | Type 2 | Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers. | Home View | 
+| 3 | What is the most popular venue based on ratings? | Type 2 | Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues. | Home View | 
 | 4 | 
 | 5 |
 | 6 |
