@@ -42,9 +42,40 @@ The mobile app project leverages a diverse set of technologies to ensure a high-
 
 * Custom Analytics Pipeline: The analytics pipeline tracks key user metrics, crashes, and engagement data, providing valuable insights that help answer business questions. These insights drive data-informed improvements, feature optimizations, and enhance decision-making processes for future development.
 
+## 3.2 Component Diagram
+
+![components](https://github.com/user-attachments/assets/7e06a4ec-b89b-42e5-9d3b-4dac8a0a553a)
+
+The diagram above is a UML components diagram for both applications. Recall, a component is an independent and self-contained unit of a system that performs a specific function. In this architecture, the Flutter Mobile Application and Kotlin Mobile Application serve as the client-side components, each communicating with Firebase services. Firebase components include the Firestore Database for storing structured data, Firebase Storage for managing venues images, and Firebase Authentication for securing user access.
 
 
-### 3.1.1.
+
+
+
+
+
+## 3.3 Flutter
+
+### 3.3.1. High-Level Architecture Diagram
+
+![mvvm](https://github.com/user-attachments/assets/b9b369e1-8eee-4f74-b6c8-1bb28bb8f04e)
+
+The Flutter application shown in the diagram implements the MVVM (Model-View-ViewModel) architecture pattern, with integration of the BLoC (Business Logic Component) pattern for managing business logic. This architectural approach creates clear separation between the presentation layer and data handling.
+
+In this architecture:
+
+* The View layer consists of Flutter Widgets (UI Components) that the user directly interacts with, sending UI events to the ViewModel and receiving data updates.
+* The ViewModel layer serves as the intermediary that processes UI events from the View and communicates with the Model. It contains a BLoC component for managing complex business logic and state.
+* The Model layer handles core data operations and connects to Firebase services, including Cloud Storage for files, Cloud Firestore for database operations, and Firebase Authentication for user management.
+
+Data flows bidirectionally through the system - UI events travel from View to ViewModel, the ViewModel processes logic and communicates with the Model, and data updates flow back through the system via callbacks and property change events.
+This architecture promotes code modularity, testability, and maintainability by clearly defining responsibilities and communication channels between components.
+
+![image](https://github.com/user-attachments/assets/11d12e09-4aeb-4109-8314-79c27cc09712)
+
+### 3.3.2.
+
+
 
 # 4. Implemented Features
 
