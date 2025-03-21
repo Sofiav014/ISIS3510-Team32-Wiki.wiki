@@ -274,7 +274,17 @@ class VenueRepository {
 }
 ```
 
+## 3.4 Kotlin 
+The Kotlin application, just as the flutter one, implements the MVVM (Model-View-ViewModel) architecture pattern. This architectural approach creates clear separation between the presentation layer and data handling that lets us distinguish between de database connections and the pure frontend.
 
+In this architecture:
+
+* The View layer consists of xml files with whcihc the user interacts with. This layer connects directly with the viewModels through the ui components.
+* The ViewModel layer serves as the intermediary that processes UI events from the View and communicates with the Model. It is represented by the folder named viewmodel that contains different kt files.
+* The Model layer handles core data operations and connects to Firebase services, including Cloud Storage for files, Cloud Firestore for database operations, and Firebase Authentication for user management. This is represented in the data folder which contains the models and repositories.
+
+Data flows bidirectionally through the system - UI events travel from View to ViewModel, the ViewModel processes logic and communicates with the Model, and data updates flow back through the system via callbacks and property change events.
+This architecture promotes code modularity, testability, and maintainability by clearly defining responsibilities and communication channels between components.
 
 
 # 4. Implemented Features
