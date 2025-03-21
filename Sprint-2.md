@@ -48,12 +48,6 @@ The mobile app project leverages a diverse set of technologies to ensure a high-
 
 The diagram above is a UML components diagram for both applications. Recall, a component is an independent and self-contained unit of a system that performs a specific function. In this architecture, the Flutter Mobile Application and Kotlin Mobile Application serve as the client-side components, each communicating with Firebase services. Firebase components include the Firestore Database for storing structured data, Firebase Storage for managing venues images, and Firebase Authentication for securing user access.
 
-
-
-
-
-
-
 ## 3.3 Flutter
 
 ### 3.3.1. High-Level Architecture Diagram
@@ -73,7 +67,135 @@ This architecture promotes code modularity, testability, and maintainability by 
 
 ![image](https://github.com/user-attachments/assets/11d12e09-4aeb-4109-8314-79c27cc09712)
 
-### 3.3.2.
+### 3.3.2. Factory Pattern
+Factory Pattern
+The Factory Pattern is a creational design pattern used to create objects without exposing the instantiation logic to the client. In the Flutter repository, this pattern is implemented in all the Model classes (`sport_model`, `booking_model`, `user_model` and `venue_model`).
+
+**Implementation:** 
+
+The Model class provides two factory constructors:
+
+* Model.fromJson() - Creates a Model instance from a JSON map
+* Model.fromFirestore() - Creates a Model instance from a Firestore document snapshot
+
+**Example:**
+
+```dart
+import 'package:cloud_firestore/cloud_firestore.dart';
+
+class SportModel {
+  final String id;
+  final String name;
+  final String logo;
+
+  SportModel({required this.id, required this.name, required this.logo});
+
+  factory SportModel.fromJson(Map<String, dynamic> json) {
+    return SportModel(
+      id: json['id'] ?? '',
+      name: json['name'] ?? '',
+      logo: json['logo'] ?? '',
+    );
+  }
+
+  factory SportModel.fromFirestore(
+    DocumentSnapshot<Map<String, dynamic>> snapshot,
+    SnapshotOptions? options,
+  ) {
+    return SportModel(
+      id: snapshot.id,
+      name: snapshot['name'] ?? '',
+      logo: snapshot['logo'] ?? '',
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'id': id,
+      'name': name,
+      'logo': logo,
+    };
+  }
+
+  Map<String, dynamic> toFirestore() {
+    return toJson();
+  }
+}
+
+```
+
+When fetching data from Firestore, documents can be directly converted to models using `SportModel.fromFirestore(documentSnapshot, null)` instead of manually extracting each field. Similarly, when dealing with JSON data, `SportModel.fromJson(jsonMap)` handles the conversion.
+
+**Why:** 
+
+The Factory Pattern is used to abstract the object creation process, allowing the same model to be instantiated from different data sources (JSON, Firestore) while maintaining clean, reusable code. This approach centralizes the creation logic, making it easier to modify how objects are constructed without changing the client code that uses these models.
+
+**Benefits:** 
+
+This implementation provides a consistent way to create objects regardless of data source, reduces duplicate code, and makes the application more maintainable as data structure changes only need to be updated in one place. The consistent application of this pattern across all models ensures a uniform approach to data handling throughout the application.
+
+### 3.3.3. Singleton Pattern
+
+The Singleton Pattern is a creational design pattern that ensures a class has only one instance while providing a global point of access to this instance. In the Flutter repository, this pattern is implemented in the FirebaseService class to manage Firebase service connections.
+
+**Implementation:** 
+
+The FirebaseService class uses several key techniques to ensure the singleton behavior:
+
+* A private constructor `FirebaseService._privateConstructor()` that prevents external instantiation
+* A static final instance `_instance` created with the private constructor
+* A public static getter `instance` that provides access to the singleton
+* Encapsulated Firebase services (`_firebaseAuth`, `_firebaseFirestore`, `_storage`) with public getters
+
+```dart
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_storage/firebase_storage.dart';
+
+class FirebaseService {
+
+  FirebaseService._privateConstructor();
+
+  // Singleton instance
+  static final FirebaseService _instance =
+      FirebaseService._privateConstructor();
+
+  // Public accessor for the singleton instance
+  static FirebaseService get instance => _instance;
+
+  // Firebase services as instance variables
+  final FirebaseAuth _firebaseAuth = FirebaseAuth.instance;
+  final FirebaseFirestore _firebaseFirestore = FirebaseFirestore.instance;
+  final FirebaseStorage _storage = FirebaseStorage.instance;
+
+  // Public getters
+  FirebaseAuth get auth => _firebaseAuth;
+  FirebaseFirestore get firestore => _firebaseFirestore;
+  FirebaseStorage get storage => _storage;
+
+}
+```
+
+**Example:**
+
+Any component in the application can access Firebase services using `FirebaseService.instance.auth` or `FirebaseService.instance.firestore` without creating new connections to Firebase.
+
+```dart
+class HomeRepository{
+  final FirebaseFirestore _firestore = FirebaseService.instance.firestore;
+
+  ...
+}
+```
+
+
+**Why:** 
+
+The Singleton Pattern is used to centralize and manage Firebase service connections. This prevents multiple unnecessary connections to Firebase services and provides a single source of truth for all Firebase interactions in the application.
+
+**Benefits:**
+
+This implementation ensures efficient resource usage by maintaining only one connection to each Firebase service, centralizes Firebase configuration, and simplifies access to Firebase functionality throughout the application. It also makes testing easier by providing a single point for mocking Firebase services.
 
 
 
