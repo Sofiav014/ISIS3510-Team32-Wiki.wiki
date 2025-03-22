@@ -487,8 +487,12 @@ With this implementation, application components can access venue data without n
 
 | # |  Feature | View | Description | Characteristics |
 | - | -------- | ---- | ----------- | --------------- |
-| 1 | User Autnentication | Login and Initiation | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | User Authentication |
-| 2 | Search Venues | Search | Allows the user to search through the available venues based on sport and user location | 1. Smart feature (personalized suggestions based on location), 2. Uses phone sensors (GPS) |
+| 1 | User Authentication | Login and Initiation | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | User Authentication |
+| 2 | Find Venues | Search | This feature helps a user find a suitable venue for creating a match, using GPS to list venues based on proximity to the user’s location. | 1. Context-aware, 2. Uses phone sensors (GPS) |
+| 3 | Matches You May Want to Join | Homepage | Lists upcoming matches based on the user's favorite sports. | 1. Smart feature (based on user preferences), 2. Personalized suggestions |
+| 4 | Popularity Report | Homepage | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | 1. Business Question (BQ) type 2, 2. Displays venue ratings and bookings |
+| 5 | Data Storing with Firebase Firestore | Background | Stores user preferences and relevant data, constantly fetched from Firestore for updates. | 1. External service (Firestore), 2. Data storage |
+
 
 # 5. Ethics Video
 
