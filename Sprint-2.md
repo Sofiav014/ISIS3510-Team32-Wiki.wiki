@@ -306,7 +306,7 @@ Model classes provide factory methods to create instances from different data so
 
 **Example:**
 
-```
+```kotlin
 data class Sport(
     val id: String = "",
     val name: String = "",
@@ -356,7 +356,7 @@ The Singleton Pattern ensures a class has only one instance while providing a gl
 
 The UserRepository class uses the Singleton pattern:
 
-```
+```kotlin
 class UserRepository private constructor() {
     // Single instance of Firestore
     private val db = FirebaseFirestore.getInstance()
@@ -407,7 +407,7 @@ A repository handles:
 
 **Example:**
 
-```
+```kotlin
 class VenueRepository private constructor() {
     private val db = FirebaseFirestore.getInstance()
     
