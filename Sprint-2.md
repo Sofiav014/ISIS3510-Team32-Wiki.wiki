@@ -95,6 +95,9 @@ The final stage of the pipeline is the presentation layer. Here, the processed d
 
 **What types of crashes are most common during runtime? (Type 1)**
 
+![image](https://github.com/user-attachments/assets/98373819-d542-4473-b06b-ebc11c29347c)
+
+
 
 **What percentage of users have at least one liked venue? (Type 3)**
 
