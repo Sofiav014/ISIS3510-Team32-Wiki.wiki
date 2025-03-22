@@ -20,36 +20,64 @@ The following table contains all the business questions that were implemented in
 
 The analytics pipeline is designed to clearly define each stage that contributes to the visualization of key business questions. To achieve this, the pipeline is structured into the following six distinct steps:
 
-**1. Data Source and 2. Data ingestion**
+## **1. Data Source and 2. Data ingestion**
 The initial stage of the pipeline involves collecting data from this primary source:
 
 * Users Data: Captures user interactions, demographic details, list of bookings and preferences, which are essential for understanding behavior such as preferred sports and interaction timings.
 
 
-**3. Data Integration**
+## **3. Data Integration**
 
 Process:
 
 * Formats the ingested data into JSON, conforming to the Firebase schema.
 * This includes adding fields that capture relevant metrics (e.g., booking counts, venue ratings, liked status) and tagging data with timestamps for interaction analysis.
 
-**4. Data Storage**
+## **4. Data Storage**
 
 The pipeline utilizes two core Firebase services for data storage:
 
 * Cloud Firestore (NoSQL): This database stores users and listings data in a NoSQL structure.
 * Firebase Storage: This service is used for storing larger objects like images of the venues or images of the sports that are associated with the data.
 
-**5. Data Computation**
+## **5. Data Computation**
 
 Querying & Aggregation:
 
 * Leverages the Firebase REST API to run targeted queries that filter, aggregate, and compute data points.
 * This stage performs calculations such as counting bookings, determining peak interaction periods, and computing the percentage of users who have liked at least one venue.
 
-**6. Presentation**
+## **6. Presentation**
 
 The final stage of the pipeline is the presentation layer. Here, the processed data is visualized using Power BI.
+
+![Presentation](https://github.com/user-attachments/assets/ea13a53f-6023-4024-9626-62dad2d86d1e)
+
+### Dashboard
+
+**What sports venue gets booked the most? (Type 2)**
+
+![image](https://github.com/user-attachments/assets/cfdb911c-5930-4880-bea6-a93dd5d3420b)
+
+**What sports is the user booking more often? (Type 2)**
+
+
+**What is the most popular venue based on ratings? (Type 2)**
+
+![image](https://github.com/user-attachments/assets/ec880f8c-a1c4-4314-b3ab-a48b0063d4cd)
+
+
+**What types of crashes are most common during runtime? (Type 1)**
+
+
+**What percentage of users have at least one liked venue? (Type 3)**
+
+![image](https://github.com/user-attachments/assets/84eacec6-c765-4d2d-9907-abacf4d1d205)
+
+
+**What is the most popular sport among users, categorized by demographics? (Type 4)**
+
+![image](https://github.com/user-attachments/assets/bd8a9de5-2c7f-4273-b568-9c86f3912413)
 
 
 # 3. Architectural Design
