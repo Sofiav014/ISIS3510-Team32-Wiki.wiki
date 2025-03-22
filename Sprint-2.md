@@ -275,45 +275,182 @@ class VenueRepository {
 ```
 
 ## 3.4 Kotlin 
-The Kotlin application, just as the flutter one, implements the MVVM (Model-View-ViewModel) architecture pattern. This architectural approach creates clear separation between the presentation layer and data handling that lets us distinguish between de database connections and the pure frontend.
+The Kotlin application, just as the flutter one, implements the MVVM (Model-View-ViewModel) architecture pattern. The SportHUB application implements the MVVM (Model-View-ViewModel) architecture pattern to clearly separate presentation logic from data handling. This architectural approach creates a clean separation of concerns while promoting code modularity, testability, and maintainability.
+
+![AD_Kotlin](https://github.com/user-attachments/assets/81b8becb-3068-4a79-95d3-cd9f0e041ffd)
+
 
 ### 3.4.1 MVVM
-In this architecture:
+In our implementation:
 
-* The View layer consists of xml files with whcihc the user interacts with. This layer connects directly with the viewModels through the ui components.
-* The ViewModel layer serves as the intermediary that processes UI events from the View and communicates with the Model. It is represented by the folder named viewmodel that contains different kt files.
-* The Model layer handles core data operations and connects to Firebase services, including Cloud Storage for files, Cloud Firestore for database operations, and Firebase Authentication for user management. This is represented in the data folder which contains the models and repositories.
+- **View Layer**: Consists of Android Activities and Fragments. These components are solely responsible for displaying the UI and capturing user interactions, sending them to the ViewModel and receiving data updates.
 
-Data flows bidirectionally through the system - UI events travel from View to ViewModel, the ViewModel processes logic and communicates with the Model, and data updates flow back through the system via callbacks and property change events.
-This architecture promotes code modularity, testability, and maintainability by clearly defining responsibilities and communication channels between components.
+- **ViewModel Layer**: Acts as an intermediary between the View and the Model. It processes UI events, executes business logic, and communicates with the Model to retrieve or modify data. ViewModels are independent of Android components, making them easily testable.
 
-### 3.4.2 Repository Pattern
+- **Model Layer**: Handles core data operations and connects to Firebase services, including Firebase Authentication for user management, Cloud Firestore for database operations, and Firebase Storage for file storage.
 
-The Repository Pattern is a design pattern that abstracts the data layer, allowing the rest of the app (usually the UI or business logic) to access data without worrying about where it comes from (e.g., database, API, etc.).
+Data flows bidirectionally through the system - UI events travel from View to ViewModel, the ViewModel processes logic and communicates with the Model, and data updates flow back through the system via LiveData and observers.
 
-It helps:
-- Centralize data logic
-- Promote separation of concerns
-- Improve testability and maintainability
+### 3.4.2 Factory Pattern
 
-In our project, we can see the Repository Pattern in action primarily in the repositories directory.
-This follows the repository pattern by:
-1. Encapsulation of Data Access, so sll Firebase logic is hidden inside the repositories.
-2. Decoupling, the viewModels do not have to worry about how the databse is managed
-3. Reusability, if the app changes from Firebase to another backend, you only update the repository layer—not the entire app.
+The Factory Pattern is a creational design pattern used to create objects without exposing the instantiation logic to the client. In our repository, this pattern is implemented in the model classes (Sport, Booking, User, Venue).
 
-For example in: INSERT PICTURE OF REPOSITORY DIRECTORY AND CODE
+**Implementation:**
 
-### 3.4.3 Service Adapter
+Model classes provide factory methods to create instances from different data sources:
+- `fromMap()` - Creates a model instance from a map (HashMap)
+- `fromFirestore()` - Creates a model instance from a Firestore document
 
-### 3.4.4 View Holder
+**Example:**
 
-### 3.4.5 Factory
+```
+data class Sport(
+    val id: String = "",
+    val name: String = "",
+    val logo: String = ""
+) {
+    companion object {
+        fun fromMap(map: Map<String, Any>): Sport {
+            return Sport(
+                id = map["id"] as? String ?: "",
+                name = map["name"] as? String ?: "",
+                logo = map["logo"] as? String ?: ""
+            )
+        }
+        
+        fun fromFirestore(document: DocumentSnapshot): Sport {
+            val data = document.data ?: mapOf<String, Any>()
+            return Sport(
+                id = document.id,
+                name = data["name"] as? String ?: "",
+                logo = data["logo"] as? String ?: ""
+            )
+        }
+    }
+    
+    fun toMap(): Map<String, Any> {
+        return mapOf(
+            "id" to id,
+            "name" to name,
+            "logo" to logo
+        )
+    }
+}
+```
 
-### 3.4.6 Singleton
+When fetching data from Firestore, documents can be directly converted to models using `Sport.fromFirestore(documentSnapshot)` instead of manually extracting each field.
 
-### 3.4.7 Observer
+**Benefits:**
+- Provides a consistent way to create objects regardless of data source
+- Reduces duplicate code
+- Improves maintainability by centralizing data structure changes
 
+### 3.4.3 Singleton Pattern
+
+The Singleton Pattern ensures a class has only one instance while providing a global point of access to this instance. In our application, this pattern is implemented in the handling of Firebase services.
+
+**Implementation:**
+
+The UserRepository class uses the Singleton pattern:
+
+```
+class UserRepository private constructor() {
+    // Single instance of Firestore
+    private val db = FirebaseFirestore.getInstance()
+    private val auth = FirebaseAuth.getInstance()
+    
+    // Repository methods
+    fun getCurrentUser(): FirebaseUser? = auth.currentUser
+    
+    fun getUserData(userId: String): Task<DocumentSnapshot> {
+        return db.collection("users").document(userId).get()
+    }
+    
+    fun updateUserBirthDate(userId: String, birthDate: Timestamp): Task<Void> {
+        return db.collection("users").document(userId).update("birth_date", birthDate)
+    }
+    
+    companion object {
+        @Volatile
+        private var INSTANCE: UserRepository? = null
+        
+        fun getInstance(): UserRepository {
+            return INSTANCE ?: synchronized(this) {
+                val instance = UserRepository()
+                INSTANCE = instance
+                instance
+            }
+        }
+    }
+}
+```
+
+**Benefits:**
+- Ensures a single connection to Firebase services
+- Centralizes Firebase configuration
+- Simplifies access to Firebase functionality throughout the application
+- Makes testing easier by providing a single point for mocking services
+
+### 3.4.4 Repository Pattern
+
+The Repository Pattern abstracts data access logic behind dedicated classes. It separates business logic from the data layer by providing a specialized class to handle interactions with data sources like Firebase Firestore.
+
+**Implementation:**
+
+A repository handles:
+- **Firebase Interaction**: Connecting to Firebase services to perform queries or data operations.
+- **Data Transformation**: Converting raw data into application-specific models.
+- **Error Management**: Handling exceptions from Firebase and providing a consistent error strategy.
+
+**Example:**
+
+```
+class VenueRepository private constructor() {
+    private val db = FirebaseFirestore.getInstance()
+    
+    fun getVenuesBySportId(sportName: String): Task<List<Venue>> {
+        return db.collection("venues")
+            .whereEqualTo("sport.name", sportName)
+            .get()
+            .continueWith { task ->
+                if (task.isSuccessful) {
+                    task.result?.documents?.mapNotNull { doc ->
+                        try {
+                            Venue.fromFirestore(doc)
+                        } catch (e: Exception) {
+                            Log.e("VenueRepository", "Error parsing venue: ${e.message}")
+                            null
+                        }
+                    } ?: emptyList()
+                } else {
+                    Log.e("VenueRepository", "Error fetching venues: ${task.exception?.message}")
+                    emptyList()
+                }
+            }
+    }
+    
+    companion object {
+        @Volatile
+        private var INSTANCE: VenueRepository? = null
+        
+        fun getInstance(): VenueRepository {
+            return INSTANCE ?: synchronized(this) {
+                val instance = VenueRepository()
+                INSTANCE = instance
+                instance
+            }
+        }
+    }
+}
+```
+
+With this implementation, application components can access venue data without needing to understand the specifics of the underlying data storage.
+
+**Benefits:**
+- Clearly separates responsibilities
+- Provides a clean API for accessing data
+- Centralizes error handling logic
+- Makes it easier to change the underlying data source without affecting the rest of the application
 # 4. Implemented Features
 
 # 5. Ethics Video
