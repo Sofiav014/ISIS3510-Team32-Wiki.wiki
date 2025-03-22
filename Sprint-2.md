@@ -275,12 +275,13 @@ class VenueRepository {
 ```
 
 ## 3.4 Kotlin 
+
+### 3.4.1 High-Level Architecture Diagram
+
 The Kotlin application, just as the flutter one, implements the MVVM (Model-View-ViewModel) architecture pattern. The SportHUB application implements the MVVM (Model-View-ViewModel) architecture pattern to clearly separate presentation logic from data handling. This architectural approach creates a clean separation of concerns while promoting code modularity, testability, and maintainability. Furthermore, we also implemeneted a few design patterns, three of them are described here.
 
 ![AD_Kotlin](https://github.com/user-attachments/assets/81b8becb-3068-4a79-95d3-cd9f0e041ffd)
 
-
-### 3.4.1 MVVM
 In our implementation:
 
 - **View Layer**: Consists of Android Activities and Fragments. These components are solely responsible for displaying the UI and capturing user interactions, sending them to the ViewModel and receiving data updates.
