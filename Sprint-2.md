@@ -513,11 +513,12 @@ With this implementation, application components can access venue data without n
 
 | # |  Feature | View | Description | Characteristics |
 | - | -------- | ---- | ----------- | --------------- |
-| 1 | User Authentication | Login and Initiation | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | User Authentication |
-| 2 | Find Venues | Search | This feature helps a user find a suitable venue for creating a match, using GPS to list venues based on proximity to the user’s location. | 1. Context-aware, 2. Uses phone sensors (GPS) |
-| 3 | Matches You May Want to Join | Homepage | Lists upcoming matches based on the user's favorite sports. | 1. Smart feature (based on user preferences), 2. Personalized suggestions |
-| 4 | Popularity Report | Homepage | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | 1. Business Question (BQ) type 2, 2. Displays venue ratings and bookings |
-| 5 | Data Storing with Firebase Firestore | Background | Stores user preferences and relevant data, constantly fetched from Firestore for updates. | 1. External service (Firestore), 2. Data storage |
+| 1 | User Authentication | Login and Initiation View | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | User Authentication / Aids the smart feature functionality (liked sports) |
+| 2 | Find Venues | Search View | This feature helps a user find a suitable venue for booking a match, using GPS to list venues based on proximity to the user’s location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) |
+| 3 | Matches You May Want to Join | Home View | Lists upcoming matches the user might be intrested based on the user's favorite sports. | Smart feature (based on user preferences) |
+| 4 | Popularity Report | Home View | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | Business Question (BQ) type 2 / Displays venue ratings and bookings |
+| 5 | Upcoming Booking | Home View| Shows the user's upcoming bookings | External service (Firestore) |
+| 6 | Data Storing with Firebase Firestore | Background | Stores user preferences and relevant data, constantly fetched from Firestore for updates. | External service (Firestore) /  Data storage |
 
 
 # 5. Ethics Video
