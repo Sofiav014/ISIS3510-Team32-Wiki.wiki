@@ -87,6 +87,10 @@ The final stage of the pipeline is the presentation layer. Here, the processed d
 
 **What sports is the user booking more often? (Type 2)**
 
+![image](https://github.com/user-attachments/assets/b83556d9-1eda-4e14-b572-5821e35aca62)
+![image](https://github.com/user-attachments/assets/20efa215-dc8d-4928-8370-85b20f5ddf61)
+
+
 
 **What is the most popular venue based on ratings? (Type 2)**
 
