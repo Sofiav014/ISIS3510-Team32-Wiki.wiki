@@ -275,7 +275,7 @@ class VenueRepository {
 ```
 
 ## 3.4 Kotlin 
-The Kotlin application, just as the flutter one, implements the MVVM (Model-View-ViewModel) architecture pattern. The SportHUB application implements the MVVM (Model-View-ViewModel) architecture pattern to clearly separate presentation logic from data handling. This architectural approach creates a clean separation of concerns while promoting code modularity, testability, and maintainability.
+The Kotlin application, just as the flutter one, implements the MVVM (Model-View-ViewModel) architecture pattern. The SportHUB application implements the MVVM (Model-View-ViewModel) architecture pattern to clearly separate presentation logic from data handling. This architectural approach creates a clean separation of concerns while promoting code modularity, testability, and maintainability. Furthermore, we also implemeneted a few design patterns, three of them are described here.
 
 ![AD_Kotlin](https://github.com/user-attachments/assets/81b8becb-3068-4a79-95d3-cd9f0e041ffd)
 
@@ -290,6 +290,9 @@ In our implementation:
 - **Model Layer**: Handles core data operations and connects to Firebase services, including Firebase Authentication for user management, Cloud Firestore for database operations, and Firebase Storage for file storage.
 
 Data flows bidirectionally through the system - UI events travel from View to ViewModel, the ViewModel processes logic and communicates with the Model, and data updates flow back through the system via LiveData and observers.
+
+![image](https://github.com/user-attachments/assets/55b8fb00-6bd6-4484-9b04-d48648feab4e)
+
 
 ### 3.4.2 Factory Pattern
 
