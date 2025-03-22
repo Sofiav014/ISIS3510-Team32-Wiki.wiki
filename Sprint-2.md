@@ -3,6 +3,32 @@ This page gathers all the work done during Sprint 2 into a written report.
 
 # Table of Contents
 
+* [1. Business Questions](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#1-business-questions)
+* [2. Analytics Pipeline](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#2-analytics-pipeline)
+   * [1. Data Source and 2. Data ingestion](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#1-data-source-and-2-data-ingestion)
+   * [3. Data Integration](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#3-data-integration)
+   * [4. Data Storage](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#4-data-storage)
+   * [5. Data Computation](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#5-data-computation)
+   * [6. Presentation](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#6-presentation)
+     * [Dashboard](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#dashboard)
+* [3. Architectural Design](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#3-architectural-design)
+   * [3.1. Technology Stack Overview](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#31-technology-stack-overview)
+   * [3.2 Component Diagram](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#32-component-diagram)
+   * [3.3 Flutter](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#33-flutter)
+     * [3.3.1. High-Level Architecture Diagram](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#331-high-level-architecture-diagram)
+     * [3.3.2. Factory Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#332-factory-pattern)
+     * [3.3.3. Singleton Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#333-singleton-pattern)
+     * [3.3.4. Repository Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#334-repository-pattern)
+   * [3.4 Kotlin](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#34-kotlin)
+     * [3.4.1 High-Level Architecture Diagram](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#341-high-level-architecture-diagram)
+     * [3.4.2 Factory Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#342-factory-pattern)
+     * [3.4.3 Singleton Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#343-singleton-pattern)
+     * [3.4.4 Repository Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#344-repository-pattern)
+* [4. Implemented Features](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#4-implemented-features)
+* [5. Ethics Video](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#5-ethics-video)
+
+
+
 # 1. Business Questions
 
 The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions are a subset of those presented in the [Sprint 1 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#6-business-questions).
