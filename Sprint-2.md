@@ -531,3 +531,4 @@ With this implementation, application components can access venue data without n
 
 # 5. Ethics Video
 
+Find the ethics video [here](https://youtu.be/pfx4w6PeHrI)!
