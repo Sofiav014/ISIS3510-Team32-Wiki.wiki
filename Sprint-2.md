@@ -164,9 +164,9 @@ This architecture promotes code modularity, testability, and maintainability by 
 
 ![image](https://github.com/user-attachments/assets/11d12e09-4aeb-4109-8314-79c27cc09712)
 
-### 3.3.2. Factory Pattern
-Factory Pattern
-The Factory Pattern is a creational design pattern used to create objects without exposing the instantiation logic to the client. In the Flutter repository, this pattern is implemented in all the Model classes (`sport_model`, `booking_model`, `user_model` and `venue_model`).
+### 3.3.2. Adapter Pattern
+
+The Adapter Pattern is a structural design pattern that allows objects with incompatible interfaces to work together by translating one interface into another. In the Flutter repository, this pattern is reflected in how the Model classes (`sport_model`, `booking_model`, `user_model`, and `venue_model`) adapt external data sources (e.g., JSON, Firestore) into the internal structure expected by the app.
 
 **Implementation:** 
 
@@ -221,18 +221,17 @@ class SportModel {
 
 ```
 
-When fetching data from Firestore, documents can be directly converted to models using `SportModel.fromFirestore(documentSnapshot, null)` instead of manually extracting each field. Similarly, when dealing with JSON data, `SportModel.fromJson(jsonMap)` handles the conversion.
+Here, fromJson() and fromFirestore() serve as adapters that translate external data formats into a common internal model (SportModel), allowing the application to work seamlessly with multiple data sources.
 
 **Why:** 
 
-The Factory Pattern is used to abstract the object creation process, allowing the same model to be instantiated from different data sources (JSON, Firestore) while maintaining clean, reusable code. This approach centralizes the creation logic, making it easier to modify how objects are constructed without changing the client code that uses these models.
+The Adapter Pattern is used to bridge the gap between external data formats and internal application structures. It helps keep data transformation logic encapsulated within the model, so that the rest of the application can interact with consistent, well-defined objects without worrying about the original data source or format.
 
 **Benefits:** 
 
-This implementation provides a consistent way to create objects regardless of data source, reduces duplicate code, and makes the application more maintainable as data structure changes only need to be updated in one place. The consistent application of this pattern across all models ensures a uniform approach to data handling throughout the application.
+Using the Adapter Pattern provides flexibility to work with various data sources while maintaining a clean and consistent internal API. It promotes code reuse, improves readability, and decouples data acquisition from business logic—making the application easier to maintain and extend.
 
 ### 3.3.3. Singleton Pattern
-
 
 The Singleton Pattern is a creational design pattern that ensures a class has only one instance while providing a global point of access to this instance. In the Flutter repository, this pattern is implemented in the FirebaseService class to manage Firebase service connections.
 
