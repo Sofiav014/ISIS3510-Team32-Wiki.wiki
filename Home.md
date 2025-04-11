@@ -41,4 +41,9 @@ This Wiki houses all deliverables and documentation related to the Mobile Applic
 | [MS6](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS6) | (Optional), March 1st, 5:00 h |
 | [MS7](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/MS7) | March 8th, 5:00 h |
 | [Sprint 2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2) | March 21th, 23:59 h |
+
+
+# Sprint 3
+| Link to Sprint or Micro-Sprint | Due Date |
+| ------------------------------ | -------- |
 | [Sprint 3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3) | April 25th, 5:00 h | 
