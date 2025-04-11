@@ -16,7 +16,7 @@ This page gathers all the work done during Sprint 2 into a written report.
    * [3.2 Component Diagram](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#32-component-diagram)
    * [3.3 Flutter](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#33-flutter)
      * [3.3.1. High-Level Architecture Diagram](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#331-high-level-architecture-diagram)
-     * [3.3.2. Factory Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#332-factory-pattern)
+     * [3.3.2. Adapter Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#332-adapter-pattern)
      * [3.3.3. Singleton Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#333-singleton-pattern)
      * [3.3.4. Repository Pattern](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#334-repository-pattern)
    * [3.4 Kotlin](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#34-kotlin)
