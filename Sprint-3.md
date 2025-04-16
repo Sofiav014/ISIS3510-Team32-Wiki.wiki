@@ -18,6 +18,16 @@ The following table contains all the business questions that were implemented in
 
 | # | Business Question | Type | Rationale | View where it was implemented | By whom? |
 | - | ----------------- | ---- | --------- | ----------------------------- | -------- |
+| 1 | How long does it take a user to fill in their preferences after logging in? | * | Measuring the time users take to fill in their preferences helps identify any difficulties in the setup process. Improving this step can make the experience smoother, encourage engagement, and increase retention by ensuring users complete their setup easily. | Analytics pipeline / Initiation view | #TODO |
+| 2 | What is the average loading time for the home view? | 1 | Given that the home view contains the recommendations section and popularity report, it's important to analyze their loading times and how they impact the user experience. | Analytics pipeline / Home view | #TODO |
+| 3 | How many users customize their theme settings versus letting the app handle it automatically? | 3 | Evaluating the usage of the manual feature versus the automatic feature helps asses whether they should be maintained or removed. | Analytics pipeline | #TODO | 
+| 4 | Which matches should we recommend to the user? | 2 | Personalized bookings recommendations enhance user experience by making booking quicker and more intuitive. By suggesting matches based on user preferences, the platform can increase engagement, improve retention, and drive more reservations. | Home view | #TODO |
+| 5 | How long does a user take to fill out a reservation? | * | Measuring the time taken to complete a reservation helps evaluate the booking flow’s efficiency. A lengthy process may indicate confusing steps or excessive fields, suggesting the need for optimization to improve user experience and reduce drop-off rates. | Analytics pipeline / Booking view | #TODO |
+| 6 | What view is the most used to book matches? | 3 | Comparing engagement across different entry points reveals user behavior and preferences. This can guide UI/UX improvements, refine recommendation algorithms, and help determine whether to promote certain features or simplify navigation. | Analytics pipeline | #TODO |
+
+
+
+
 
 
 
