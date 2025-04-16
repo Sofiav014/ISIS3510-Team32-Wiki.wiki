@@ -4,6 +4,9 @@ This page gathers all the work done during Sprint 1 into a written report.
 
 Many of the items lead to the respective pages where the work was originally done. This page is meant to be an accessible summary of all the deliverables expected for Sprint 1.
 
+***
+Elements marked with a :pencil: were changed based on the given feedback.
+
 # Table of Contents
 
 * [1. SportHub](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#1-sporthub)
@@ -186,9 +189,8 @@ Oscar is a venue manager struggling to balance multiple reservations manually, f
 3. What sports venue gets booked the most?
      - Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to 
        negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues.
-4. Which venues should we recommend to the user?
-     - Personalized venue recommendations enhance user experience by making booking quicker and more intuitive. By suggesting venues based on user 
-       preferences, and past behavior, the platform can increase engagement, improve retention, and drive more reservations.
+4. Which matches should we recommend to the user? :pencil:
+     -  Personalized bookings recommendations enhance user experience by making booking quicker and more intuitive. By suggesting matches based on user preferences, the platform can increase engagement, improve retention, and drive more reservations.
 
 ## Type 3
 
