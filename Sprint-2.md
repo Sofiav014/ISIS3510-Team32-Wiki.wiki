@@ -33,14 +33,14 @@ This page gathers all the work done during Sprint 2 into a written report.
 
 The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions are a subset of those presented in the [Sprint 1 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-1#6-business-questions).
 
-| # | Business Question | Type | Rationale | View where it was implemented |
-| - | ----------------- | ---- | --------- | ----------------------------- |
-| 1 | What sports venue gets booked the most? | Type 2 | Understanding the top-rated venue helps highlight quality standards and user preferences. This insight can be used to promote highly-rated venues, , and encourage lower-rated venues to improve their services. Additionally, showcasing top venues can enhance user trust and engagement with the platform. | Home View / Analytics Dashboard | 
-| 2 | What sports is the user booking more often? | Type 2 | Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers. | Home View / Analytics Dashboard| 
-| 3 | What is the most popular venue based on ratings? | Type 2 | Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues. | Home View / Analytics Dashboard | 
-| 4 | What types of crashes are most common during runtime? | Type 1  | This question can help us identify possible problems in the code and it can aid the team in keeping the code clean. | Analytics Dashboard |
-| 5 | What percentage of users have at least one liked venue? | Type 3 |Helps us identify whether the users are interacting with the liking feature, thus defining its relevance. | Analytics Dashboard |
-| 6 | What is the most popular sport among users, categorized by demographics? | Type 4 | This would help identify user behavior patterns, which are essential for optimizing the user experience. | Analytics Dashboard |
+| # | Business Question | Type | Rationale | View where it was implemented | By whom? |
+| - | ----------------- | ---- | --------- | ----------------------------- | -------- |
+| 1 | What sports venue gets booked the most? | Type 2 | Understanding the top-rated venue helps highlight quality standards and user preferences. This insight can be used to promote highly-rated venues, , and encourage lower-rated venues to improve their services. Additionally, showcasing top venues can enhance user trust and engagement with the platform. | Home View / Analytics Dashboard | Ana Sofía Padilla |
+| 2 | What sports is the user booking more often? | Type 2 | Understanding which sports are most popular helps optimize resources, improve app recommendations, and offer targeted promotions for trending sports. This can also assist in forming strategic partnerships with relevant sports clubs or equipment providers. | Home View / Analytics Dashboard| Leidy Lozano|
+| 3 | What is the most popular venue based on ratings? | Type 2 | Identifying the most popular venues provides insights into user preferences and venue quality. This information can be leveraged to negotiate exclusive deals, prioritize app promotions, and improve user satisfaction by highlighting highly-rated venues. | Home View / Analytics Dashboard | Sergio Oliveros |
+| 4 | What types of crashes are most common during runtime? | Type 1  | This question can help us identify possible problems in the code and it can aid the team in keeping the code clean. | Analytics Dashboard | Nicolás Saavedra |
+| 5 | What percentage of users have at least one liked venue? | Type 3 |Helps us identify whether the users are interacting with the liking feature, thus defining its relevance. | Analytics Dashboard | Wyo Hann Chu|
+| 6 | What is the most popular sport among users, categorized by demographics? | Type 4 | This would help identify user behavior patterns, which are essential for optimizing the user experience. | Analytics Dashboard | Sofía Velasquez |
 
 # 2. Analytics Pipeline
 
