@@ -16,6 +16,11 @@ This section lists all the features that are delivered in this third sprint. The
 | 4 | Popularity Report | Home View | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | Ana Padilla - Wyo Hann Chu / Sofia Velasquez | 2 |
 | 5 | Upcoming Booking | Home View| Shows the user's upcoming bookings | Ana Padilla / Sofia Velasquez | 2 |
 | 6 | Data Storing with Firebase Firestore | Background | Stores user preferences and relevant data, constantly fetched from Firestore for updates. | Whole team | 2 |
+| 7 | Check your preferences | Profile view | Displays the preferences the user set during the login process and also allows them to view their liked venues | Wyo Hann Chu / Nicolas Saavedra | 3 |
+| 8 | Edit your preferences | Profile view | Allows the user to edit the preferences they established during login (Name, gender, birthdate and favorite sports) | Wyo Hann Chu / Nicolas Saavedra | 3 |
+| 9 | Dark Mode | Profile View | Change the default theme to a dark mode. | Wyo Hann Chu / Nicolas Saavedra | 3 |
+| 10 | Venue Detail | Venue List View | Select a venue from the list to view its details, check current bookings, and access the option to create a new one. | Leidy Lozano / Sergio Oliveros | 3 |
+| 11 | Create a new booking | Create Booking View | Create a booking from a previously selected venue, choosing its date, duration and number of needed players. | Ana Padilla / Sofia Velasquez | 3 |
 
 # 3. & 9.b. Business Questions
 
