@@ -8,9 +8,14 @@ This page gathers all the work done during Sprint 3 into a written report.
 
 This section lists all the features that are delivered in this third sprint. The features are comprised of those implemented for the second sprint and those implemented for the current sprint.
 
-| # | Feature | Description | Views in which it was implemented | By whom? | Sprint # |
-| - | ------- | ----------- | --------------------------------- | -------- | ------- |
-
+| # | Feature | Views in which it was implemented | Description  | By whom? | Sprint # |
+| - | ------- | ----------- | --------------------------------- | -------- | :-------:|
+| 1 | User Authentication | Login and Initiation View | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | Wyo Hann Chu - Leidy Lozano / Nicolas Saavedra | 2 |
+| 2 | Find Venues | Search View | This feature helps a user find a suitable venue for booking a match, using GPS to list venues based on proximity to the user’s location. | Leidy Lozano - Ana Padilla / Sergio Oliveros | 2 |
+| 3 | Matches You May Want to Join | Home View | Lists upcoming matches the user might be intrested based on the user's favorite sports. | Ana Padilla / Sofia Velasquez | 2 |
+| 4 | Popularity Report | Home View | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | Ana Padilla - Wyo Hann Chu / Sofia Velasquez | 2 |
+| 5 | Upcoming Booking | Home View| Shows the user's upcoming bookings | Ana Padilla / Sofia Velasquez | 2 |
+| 6 | Data Storing with Firebase Firestore | Background | Stores user preferences and relevant data, constantly fetched from Firestore for updates. | Whole team | 2 |
 
 # 3. & 9.b. Business Questions
 
