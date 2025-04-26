@@ -90,5 +90,9 @@ When an internet connection is available, the app fetches fresh data from the re
 
 # 7. & 9.f. Caching Strategy
 
+## Flutter 
+
+## Kotlin 
+
 # 10. Ethics Video
 
