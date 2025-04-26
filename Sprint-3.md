@@ -101,6 +101,13 @@ Consequently, the overarching strategy we implemented for our application is an 
 For the Flutter version of our application, we've employed caching strategies to optimize performance. A key area where caching is implemented is within the venue search views. However, our approach to handling images across the entire application follows a "cache falling back to network" model. This means the application first attempts to load images from the local cache and only retrieves them from the network if they are not found locally.
 
 Image caching in our application is handled seamlessly by the `cached_network_image` package. This library automatically manages the image lifecycle: when an image URL is encountered, it first looks in the local cache. If found, the cached image is displayed instantly, improving load times. If not, the image is downloaded from the network. Given that images typically don't change often, this approach minimizes network usage. To ensure users eventually see updated images, cached versions have an expiration period. Once this period is over, the next request for that image will trigger a network update.
+
+This is exemplified in the following widget:
+
+![image](https://github.com/user-attachments/assets/acf4ef80-da33-4216-a554-aa70840a1e83)
+
+This widget showcases that alongside its caching features, this class includes the functionality to display specific icons to represent image loading in progress or the absence of an image.
+
 ## Kotlin 
 
 # 10. Ethics Video
