@@ -88,6 +88,14 @@ When an internet connection is available, the app fetches fresh data from the re
 
 ## Flutter
 
+In our Flutter implementation, multi-threading is handled using Isolates in the Flutter environment. These prove to be our main gateway to multithreading and performance improvements by delegating tasks outside the main thread. Our usage of Isolates was made in order to test out the capabilities of isolates compared to traditional async/await operations in the main thread.
+
+Our usage here is duing the Authentication process, where we fetch the user's model, and the user's auth details. To perform a fair comparison, we did the authentication based on the traditional async/await model, while we tested out the fetching using the Isolates for the userModel
+
+![image](https://github.com/user-attachments/assets/2900d83b-9de3-4190-bb49-a83f61dfab7f)
+
+Our results allowed us to test out the differences between management of regular single-threaded Futures and Isolates. We expect to be using isolates with more depth in later stages of the project with more intensive workloads to put devices under, and test out different manners of threading as well such as the `compute()` functions.
+
 ## Kotlin
 
 In our Kotlin implementation, multi-threading is handled primarily using Kotlin Coroutines, which provide an efficient and structured way to manage asynchronous tasks without blocking the main thread. This is crucial to maintaining a responsive and smooth user experience, especially during operations like authentication, network requests, and data storage.
