@@ -95,6 +95,8 @@ In our Kotlin implementation, multi-threading is handled primarily using Kotlin 
 One key example is during the Google Sign-In authentication flow in SignInActivity. When the user selects a Google account and authentication begins, we immediately launch a coroutine using lifecycleScope.launch(Dispatchers.Main) to start the process. The actual sign-in with Firebase and data-saving operations are offloaded to Dispatchers.IO, ensuring that network-bound and disk-bound operations do not interfere with the UI thread.
 
 This approach enables us to maintain clean code while handling concurrency safely and effectively, ensuring that expensive operations like Firestore writes or image uploads do not freeze or slow down the app.
+![image](https://github.com/user-attachments/assets/a246c042-caca-4e61-b753-d5a53f453b4e)
+
 
 Additionally, other parts of the app—such as fetching remote venue or booking data—also use coroutines to separate background work from UI updates. This enhances performance and stability, especially when dealing with high-latency operations or poor connectivity.
 
