@@ -76,6 +76,8 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ## Flutter
 
+For the Flutter application, the primary strategy we implemented for local storage involves the use of the Hive library to ensure data persistence and offline functionality. For scenarios like navigating to the home screen without an internet connection, the app queries Hive to retrieve previously stored data, such as upcoming bookings and the popularity report. If data is available, it is displayed to the user; if not, the app defaults to an empty state with a warning that suggestions cannot be loaded due to the lack of connectivity.
+
 ## Kotlin
 
 # 4. & 9.e. Multi-threading / Concurrency Strategy
