@@ -171,6 +171,7 @@ In the following snippet, the usage of this cache can be observed, following a n
 
 Finally, if both the connection is unavailable and the cache is empty, the flow ends with a generic fallback. The user can return to the `FindVenuesView`, where a broadcast receiver monitors the internet connection status and notifies the user via a Snackbar when connectivity is restored.
 
+![image](https://github.com/user-attachments/assets/77fd7e2f-8295-47ef-a728-319bddd77090)
 
 # 10. Ethics Video
 
