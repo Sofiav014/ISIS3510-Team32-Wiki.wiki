@@ -108,6 +108,17 @@ This is exemplified in the following widget:
 
 This widget showcases that alongside its caching features, this class includes the functionality to display specific icons to represent image loading in progress or the absence of an image.
 
+
+The image following illustrates that even without an internet connection, previously retrieved venues remain accessible in their individual views. However, a notification informs the user that this data may not be the latest version.
+![image](https://github.com/user-attachments/assets/a06b1cae-82d2-405d-ad1d-934d8fbded90)
+![image](https://github.com/user-attachments/assets/a18be6d0-7607-4b73-ba34-31b214fe4428)
+
+In the case venues were never initially fetched, the generic fallback is displayed. 
+
+![image](https://github.com/user-attachments/assets/ee1ab827-81bc-4120-97dc-7674e2b033a3)
+
+
+
 ## Kotlin 
 
 # 10. Ethics Video
