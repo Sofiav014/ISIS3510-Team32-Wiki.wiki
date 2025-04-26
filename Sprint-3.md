@@ -74,8 +74,9 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ![image](https://github.com/user-attachments/assets/0a598756-8165-4891-9aaf-51ca8645a21c)
 
+### Scenario 6
 
-
+![image](https://github.com/user-attachments/assets/9ad1a538-6b6a-4126-a31e-989a308364fa)
 
 # 5. & 9.d. Local Storage
 
