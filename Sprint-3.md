@@ -96,6 +96,8 @@ Consequently, the overarching strategy we implemented for our application is an 
 
 ## Flutter 
 
+For the Flutter version of our application, we've employed caching strategies to optimize performance. A key area where caching is implemented is within the venue search views. However, our approach to handling images across the entire application follows a "cache falling back to network" model. This means the application first attempts to load images from the local cache and only retrieves them from the network if they are not found locally.
+
 ## Kotlin 
 
 # 10. Ethics Video
