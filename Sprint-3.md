@@ -90,6 +90,10 @@ When an internet connection is available, the app fetches fresh data from the re
 
 # 7. & 9.f. Caching Strategy
 
+For our application, having the latest data is crucial, particularly for booking and occupancy checks, as users depend on this information for timely actions. Recognizing this, we are nonetheless committed to providing a seamless user experience by effectively managing eventual connectivity scenarios. Our strategy aims to deliver the most current information possible while ensuring the application remains functional and responsive, even when network conditions are less than ideal.
+
+Consequently, the overarching strategy we implemented for our application is an "online first" approach. This means that when data is required, our application initially attempts to retrieve the most current information from the internet. Only if an internet connection is unavailable does the application then check the device's local storage for any previously saved data.
+
 ## Flutter 
 
 ## Kotlin 
