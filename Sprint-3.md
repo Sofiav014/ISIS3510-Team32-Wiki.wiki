@@ -79,6 +79,8 @@ The eventual connectivity diagrams show how the application behaves on the event
 For the Flutter application, the primary strategy we implemented for local storage involves the use of the Hive library to ensure data persistence and offline functionality. For scenarios like navigating to the home screen without an internet connection, the app queries Hive to retrieve previously stored data, such as upcoming bookings and the popularity report. If data is available, it is displayed to the user; if not, the app defaults to an empty state with a warning that suggestions cannot be loaded due to the lack of connectivity.
 
 ## Kotlin
+In the Kotlin application, the local storage strategy relies on the use of SharedPreferences to ensure data persistence and support offline functionality. When navigating to the home screen, the HomeViewModel checks the network status. If the device is offline, it queries SharedPreferences ("home_cache") to retrieve previously saved data, such as recommended bookings, upcoming bookings, and the popularity report. If cached data exists, it is loaded and displayed to the user; if not, the app falls back to an empty or default state.
+When an internet connection is available, the app fetches fresh data from the repository and updates the cache accordingly using Gson for JSON serialization and deserialization.
 
 # 4. & 9.e. Multi-threading / Concurrency Strategy
 
