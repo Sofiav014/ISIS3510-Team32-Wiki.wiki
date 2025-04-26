@@ -82,13 +82,21 @@ For the Flutter application, the primary strategy we implemented for local stora
 
 ## Kotlin
 In the Kotlin application, the local storage strategy relies on the use of SharedPreferences to ensure data persistence and support offline functionality. For example, when navigating to the home screen, the HomeViewModel checks the network status. If the device is offline, it queries SharedPreferences ("home_cache") to retrieve previously saved data, such as recommended bookings, upcoming bookings, and the popularity report. If cached data exists, it is loaded and displayed to the user; if not, the app falls back to an empty or default state.
-When an internet connection is available, the app fetches fresh data from the repository and updates the cache accordingly using Gson for JSON serialization and deserialization.
+When an internet connection is available, the app fetches fresh data from the repository and updates the cache accordingly using Gson for JSON serialization and deserialization. Also shared preferences are used to store the different users theme selection in the app, so when changing accounts the correct theme is loaded
 
 # 4. & 9.e. Multi-threading / Concurrency Strategy
 
 ## Flutter
 
 ## Kotlin
+
+In our Kotlin implementation, multi-threading is handled primarily using Kotlin Coroutines, which provide an efficient and structured way to manage asynchronous tasks without blocking the main thread. This is crucial to maintaining a responsive and smooth user experience, especially during operations like authentication, network requests, and data storage.
+
+One key example is during the Google Sign-In authentication flow in SignInActivity. When the user selects a Google account and authentication begins, we immediately launch a coroutine using lifecycleScope.launch(Dispatchers.Main) to start the process. The actual sign-in with Firebase and data-saving operations are offloaded to Dispatchers.IO, ensuring that network-bound and disk-bound operations do not interfere with the UI thread.
+
+This approach enables us to maintain clean code while handling concurrency safely and effectively, ensuring that expensive operations like Firestore writes or image uploads do not freeze or slow down the app.
+
+Additionally, other parts of the app—such as fetching remote venue or booking data—also use coroutines to separate background work from UI updates. This enhances performance and stability, especially when dealing with high-latency operations or poor connectivity.
 
 # 7. & 9.f. Caching Strategy
 
