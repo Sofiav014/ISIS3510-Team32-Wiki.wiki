@@ -119,6 +119,7 @@ In our Kotlin implementation, multi-threading is handled primarily using Kotlin 
 One key example is during the Google Sign-In authentication flow in SignInActivity. When the user selects a Google account and authentication begins, we immediately launch a coroutine using lifecycleScope.launch(Dispatchers.Main) to start the process. The actual sign-in with Firebase and data-saving operations are offloaded to Dispatchers.IO, ensuring that network-bound and disk-bound operations do not interfere with the UI thread.
 
 This approach enables us to maintain clean code while handling concurrency safely and effectively, ensuring that expensive operations like Firestore writes or image uploads do not freeze or slow down the app.
+
 ![image](https://github.com/user-attachments/assets/a246c042-caca-4e61-b753-d5a53f453b4e)
 
 
@@ -157,6 +158,19 @@ This caching strategy is primarily implemented within the `VenueRepository` clas
 
 
 ## Kotlin 
+
+For the Kotlin implementation, we decided to use a local cache data structure. This can be seen in the `VenueListView`, where the view model holds a Map structure that stores data using the Sport ID as the key and the list of venues as the values.
+
+This approach simplified data management, enabling a smooth and seamless caching experience. It is a feasible solution given that there are not many elements to cache. In the following code snippet, the creation of the mentioned data structure can be appreciated. This snippet belongs to the `FindVenuesViewModel` class.
+
+![image](https://github.com/user-attachments/assets/45c3ec04-4504-4fa2-a84f-2a6ffeb9c6c2)
+
+In the following snippet, the usage of this cache can be observed, following a network-first approach. The cached data is only used if the internet connection flag is set to false; otherwise, the data is fetched from the backend service as usual. This snippet belongs to the `FindVenuesViewModel`class.
+
+![image](https://github.com/user-attachments/assets/e87985f7-06bb-49c6-a4ec-eb7fbf3b7ff4)
+
+Finally, if both the connection is unavailable and the cache is empty, the flow ends with a generic fallback. The user can return to the `FindVenuesView`, where a broadcast receiver monitors the internet connection status and notifies the user via a Snackbar when connectivity is restored.
+
 
 # 10. Ethics Video
 
