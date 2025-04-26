@@ -117,6 +117,9 @@ In the case venues were never initially fetched, the generic fallback is display
 
 ![image](https://github.com/user-attachments/assets/ee1ab827-81bc-4120-97dc-7674e2b033a3)
 
+This caching strategy is primarily implemented within the `VenueRepository` class. Queries made to Firestore are stored in the private `_venueCache` Map. To ensure data consistency and allow access to cached venues from any view utilizing the `VenueRepository`, the singleton pattern has been implemented for this class.
+
+![image](https://github.com/user-attachments/assets/187074a6-0319-47f9-aa70-c55d311d0cf4)
 
 
 ## Kotlin 
