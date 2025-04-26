@@ -136,3 +136,5 @@ This caching strategy is primarily implemented within the `VenueRepository` clas
 
 # 10. Ethics Video
 
+Find the ethics video [here](https://youtu.be/uYWesdwWzVw)!
+
