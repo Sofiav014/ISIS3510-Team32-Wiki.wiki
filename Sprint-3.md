@@ -83,6 +83,18 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 For the Flutter application, the primary strategy we implemented for local storage involves the use of the Hive library to ensure data persistence and offline functionality. For scenarios like navigating to the home screen without an internet connection, the app queries Hive to retrieve previously stored data, such as upcoming bookings and the popularity report. If data is available, it is displayed to the user; if not, the app defaults to a generic fallback accompanied with a warning that suggestions cannot be loaded due to the lack of connectivity.
 
+The Hive box is used to store and persist data related to the home view, focusing on the user's upcoming bookings. This specific information is deemed essential for continuous accessibility because it is unique to each user and reflects their interaction history with the application. For instance, if a user makes a booking with internet access and subsequently loses connectivity (such as when mobile data is unavailable), this persisted home view data allows them to still review important information.
+
+This functionality is primarily managed by the `HomeViewRepository` class. This class is responsible for fetching data from Firebase and handling the Hive boxes used in the home view. When data is retrieved from Firebase, it is also stored locally. Subsequently, upon loading the home view, the application determines whether to utilize the persisted data from Hive or fetch the latest version from the network, based on the device's current connectivity status.
+
+This implementation is evident in the `HomeViewModel`, where fetched data is cached into a Hive box for local storage.
+![image](https://github.com/user-attachments/assets/4600d772-a9e5-430f-84be-a952662ebcbe)
+
+If no connection is detected, the application utilizes the persisted data to load the view for the user.
+
+![image](https://github.com/user-attachments/assets/84f18622-f2c1-4102-9b21-6ed1ba97cbf1)
+
+
 ## Kotlin
 In the Kotlin application, the local storage strategy relies on the use of SharedPreferences to ensure data persistence and support offline functionality. For example, when navigating to the home screen, the HomeViewModel checks the network status. If the device is offline, it queries SharedPreferences ("home_cache") to retrieve previously saved data, such as recommended bookings, upcoming bookings, and the popularity report. If cached data exists, it is loaded and displayed to the user; if not, the app falls back to an empty or default state.
 When an internet connection is available, the app fetches fresh data from the repository and updates the cache accordingly using Gson for JSON serialization and deserialization. Also shared preferences are used to store the different users theme selection in the app, so when changing accounts the correct theme is loaded
