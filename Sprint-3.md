@@ -54,12 +54,12 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ### Scenario 1
 
-![jLLDR-8m4BtdLunweWSEU-LGLRjLjQgsg2fgJxqCPY0MZYUo7L3__KwS9Y4uoqUbvG3IsE_bpNl3vDu7TA4gJ1PqC0GBHHQTPlW1K_ZD1S6xfdsMeGhiuCsJoqe1QALBj27UY1SEYtNXcLTa1jK_hD0yOC0bUXgSF6f7iPZL_32zwsXdCCUTtc0W21ohMNjKN-iUD8DVEQajM0fxTbkG](https://github.com/user-attachments/assets/87a6dbac-9813-43f0-ba4c-e30c4d616d52)
+![Scenario 1](https://github.com/user-attachments/assets/4505e3e8-cbc7-4d01-9f27-3f7404aa175f)
 
 
 ### Scenario 2
 
-![dLN1Rk903BtdAopkNFR8OLKLn6rHLRgxbxqu4qCiXZ6QSK3y_Nfeaa8RqRHpYCAC_SP-poyy9CMepTuNoke9reu2HXRu0LDO2Smb17BAHzOp_Aqfm3mIAeSj83oAxEojAD2fHFYTA1O7WsF71mpw6afjr1-cqyrftlWb5VcRtIL7AZ5HKMGucFxyY3A35HvvQvkWqXw_rV8XF6FqTyrW](https://github.com/user-attachments/assets/44fe3e7a-b899-4f0e-b90b-9f032a8aa1b6)
+![Scenario 2](https://github.com/user-attachments/assets/e16bd20d-cd14-405b-809d-d7df20005f48)
 
 
 
