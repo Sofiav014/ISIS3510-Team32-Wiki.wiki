@@ -4,6 +4,29 @@ This page gathers all the work done during Sprint 3 into a written report.
 
 # Table of Contents
 
+* [9.a. Implemented Features](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#9a-implemented-features)
+* [3. & 9.b. Business Questions](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#3--9b-business-questions)
+* [2., 6. & 9.c. Eventual Connectivity Strategies](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#2-6--9c-eventual-connectivity-strategies)
+  * [Eventual Connectivity Scenarios](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#eventual-connectivity-scenarios)
+  * [Eventual Connectivity Diagrams](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#eventual-connectivity-diagrams)
+    * [Scenario 1](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#scenario-1)
+    * [Scenario 2](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#scenario-2)
+    * [Scenario 3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#scenario-3)
+    * [Scenario 4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#scenario-4)
+    * [Scenario 5](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#scenario-5)
+    * [Scenario 6](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#scenario-6)
+* [5. & 9.d. Local Storage](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#5--9d-local-storage)
+  * [Flutter](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#flutter)
+  * [Kotlin](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#kotlin)
+* [4. & 9.e. Multi-threading / Concurrency Strategy](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#4--9e-multi-threading--concurrency-strategy)
+  * [Flutter](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#flutter-1)
+  * [Kotlin](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#kotlin-1)
+* [7. & 9.f. Caching Strategy](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#7--9f-caching-strategy)
+  * [Flutter](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#flutter-2)
+  * [Kotlin](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#kotlin-2)
+* [10. Ethics Video](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#10-ethics-video)
+
+
 # 9.a. Implemented Features
 
 This section lists all the features that are delivered in this third sprint. The features are comprised of those implemented for the second sprint and those implemented for the current sprint.
