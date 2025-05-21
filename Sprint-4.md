@@ -51,6 +51,24 @@ This section lists all the features in the app, detailing which were implemented
 
 # 5. Implemented Views
 
+The following table lists all the views in the app. The features available in each view have been detailed in the [Delivered Features section](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-4#4--7a-delivered-features) above.
+
+Notice that, obviously, each view is implemented in both the Kotlin and Flutter apps.
+
+| Name | Sprint # |
+| ---- | -------- |
+| Home View | 2 | 
+| Login View | 2 |
+| Initiation View | 2 |
+| Venue List View | 2 | 
+| Venue Detail View | 3 |
+| Create Booking View | 3 |
+| Profile View | 3 |
+| Calendar View | 4 |
+| Settings View | 4 |
+| Booking Detail View | 4 |
+
+
 # 6 & 7b. Business Questions
 
 # 4.a & 7.e. Multi-threading Strategy for Sprint 4
