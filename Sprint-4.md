@@ -19,6 +19,28 @@ This page gathers all deliverables expected for Sprint 4.
 
 # 4 & 7.a. Delivered Features
 
+This section lists all the features in the app, detailing which were implemented in Sprint 2, Sprint 3, and Sprint 4.
+
+| # | Feature | Views in which it was implemented | Description  | By whom? | Sprint # |
+| - | ------- | ----------- | --------------------------------- | -------- | :-------:|
+| 1 | User Authentication | Login and Initiation View | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | Wyo Hann Chu - Leidy Lozano / Nicolas Saavedra | 2 |
+| 2 | Find Venues | Search View | This feature helps a user find a suitable venue for booking a match, using GPS to list venues based on proximity to the user’s location. | Leidy Lozano - Ana Padilla / Sergio Oliveros | 2 |
+| 3 | Matches You May Want to Join | Home View | Lists upcoming matches the user might be intrested based on the user's favorite sports. | Ana Padilla / Sofia Velasquez | 2 |
+| 4 | Popularity Report | Home View | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | Ana Padilla - Wyo Hann Chu / Sofia Velasquez | 2 |
+| 5 | Upcoming Booking | Home View| Shows the user's upcoming bookings | Ana Padilla / Sofia Velasquez | 2 |
+| 6 | Data Storing with Firebase Firestore | Background | Stores user preferences and relevant data, constantly fetched from Firestore for updates. | Whole team | 2 |
+| 7 | Check your preferences | Profile view | Displays the preferences the user set during the login process and also allows them to view their liked venues | Wyo Hann Chu / Nicolas Saavedra | 3 |
+| 8 | Dark Mode | Profile View | Change the default theme to a dark mode. | Wyo Hann Chu / Nicolas Saavedra | 3 |
+| 9 | Venue Detail | Venue List View | Select a venue from the list to view its details, check current bookings, and access the option to create a new one. | Leidy Lozano / Sergio Oliveros | 3 |
+| 10 | Create a new booking | Create Booking View | Create a booking from a previously selected venue, choosing its date, duration and number of needed players. | Ana Padilla / Sofia Velasquez | 3 |
+| 11 | See the details of a booking | Booking detail View | Allows users to tap on a booking to see full details, including time, venue, participants, and booking status (past, ongoing, future). | Sofia Velasquez / Ana Padilla | 4 |
+| 12 | Change Settings | Settings View | Lets the user update their name, gender, and date of birth through an editable form. | Nicolas Saavedra / Wyo Hann Chu | 4 |
+| 13 | See all the user bookings | Calendar View | Displays all the user’s bookings in a calendar layout for easy browsing. | Sergio Oliveros / Leidy Lozano | 4 |
+| 14 | Join a booking | Home View, Venue Detail View | Allows users to join an existing booking instead of creating a new one. | Sofia Velasquez / Ana Padilla | 4 |
+| 15 | Favorite Venue | Venue Detail View | Lets users mark a venue as a favorite by liking it; the liked venues are saved to their user profile. | Sergio Oliveros / Leidy Lozano | 4 |
+| 16 | Profile Photo Upload | Profile View | Enables users to upload a profile photo using the camera or choosing one from the gallery.|  Nicolas Saavedra / Wyo Hann Chu | 4 |
+
+
 # 2. Value Proposition
 
 # 3. Micro-optimization Strategies
