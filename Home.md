@@ -47,3 +47,8 @@ This Wiki houses all deliverables and documentation related to the Mobile Applic
 | Link to Sprint or Micro-Sprint | Due Date |
 | ------------------------------ | -------- |
 | [Sprint 3](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3) | April 26th, 5:00 h | 
+
+# Sprint 4
+| Link to Sprint or Micro-Sprint | Due Date |
+| ------------------------------ | -------- |
+| [Sprint 4](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-4) | May 24th, 5:00 h | 
