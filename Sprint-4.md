@@ -79,4 +79,11 @@ Notice that, obviously, each view is implemented in both the Kotlin and Flutter 
 
 # 4.d. & 7.c. Eventual Connectivity Strategies
 
+Every single view in the application was implemented with an eventual connectivity strategy. For all existing views, eventual connectivity strategies have been described in [previous deliverables](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#2-6--9c-eventual-connectivity-strategies). The following table summarizes the eventual connectivity strategy for each new view implemented in Sprint 4.
+
+| # | Title | Event Description | System Response | Possible Antipatterns | Caching and Retrieving Strategy | Storage Type | Stored Data Type |
+| - | ----- | ----------------- | --------------- | --------------------- | ------------------------------- | ------------ | ---------------- |
+| 7 | No connectivity on Booking Detail View | The user navigates to the Booking Detail View, but the device currently has no internet connection. | The app receives the booking model passed from the previous view and renders the full detail screen using that data. A background process attempts to fetch the most recent booking from the server. If the data is outdated and connectivity is restored, the view updates. If offline, a message warns the user that data may be outdated. Booking actions such as Join or Cancel are disabled. | Anti-pattern #3: Non-informative message | The view uses locally passed model data immediately. A background network call attempts to update the UI if a fresher version of the booking is available. No fallback redirection occurs. UI reflects offline state gracefully and clearly. | Flutter: Hive<br><br>Kotlin: #TODO | Booking object (with fields such as ID, court, venue, date, time, participant count). Action states like “Join” or “Cancel” are shown conditionally. |
+
+
 # Ethics Video
