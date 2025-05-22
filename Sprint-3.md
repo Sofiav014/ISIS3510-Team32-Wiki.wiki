@@ -33,16 +33,16 @@ This section lists all the features that are delivered in this third sprint. The
 
 | # | Feature | Views in which it was implemented | Description  | By whom? | Sprint # |
 | - | ------- | ----------- | --------------------------------- | -------- | :-------:|
-| 1 | User Authentication | Login and Initiation View | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | Wyo Hann Chu - Leidy Lozano / Nicolas Saavedra | 2 |
-| 2 | Find Venues | Search View | This feature helps a user find a suitable venue for booking a match, using GPS to list venues based on proximity to the user’s location. | Leidy Lozano - Ana Padilla / Sergio Oliveros | 2 |
-| 3 | Matches You May Want to Join | Home View | Lists upcoming matches the user might be intrested based on the user's favorite sports. | Ana Padilla / Sofia Velasquez | 2 |
-| 4 | Popularity Report | Home View | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | Ana Padilla - Wyo Hann Chu / Sofia Velasquez | 2 |
-| 5 | Upcoming Booking | Home View| Shows the user's upcoming bookings | Ana Padilla / Sofia Velasquez | 2 |
+| 1 | User Authentication | Login and Initiation View | Allows the user to register and login using OAuth2 Google provider, as well as guiding the user through an initiation process to fill the database with user preferences | Wyo Hann Chu, <br> Leidy Lozano, <br> Nicolas Saavedra | 2 |
+| 2 | Find Venues | Search View | This feature helps a user find a suitable venue for booking a match, using GPS to list venues based on proximity to the user’s location. | Leidy Lozano, <br> Ana Padilla, <br> Sergio Oliveros | 2 |
+| 3 | Matches You May Want to Join | Home View | Lists upcoming matches the user might be intrested based on the user's favorite sports. | Ana Padilla, <br> Sofia Velasquez | 2 |
+| 4 | Popularity Report | Home View | Shows the best-rated venue and the most booked venue, answering business questions related to venue popularity. | Ana Padilla, <br> Wyo Hann Chu, <br> Sofia Velasquez | 2 |
+| 5 | Upcoming Booking | Home View| Shows the user's upcoming bookings | Ana Padilla, <br> Sofia Velasquez | 2 |
 | 6 | Data Storing with Firebase Firestore | Background | Stores user preferences and relevant data, constantly fetched from Firestore for updates. | Whole team | 2 |
-| 7 | Check your preferences | Profile view | Displays the preferences the user set during the login process and also allows them to view their liked venues | Wyo Hann Chu / Nicolas Saavedra | 3 |
-| 8 | Dark Mode | Profile View | Change the default theme to a dark mode. | Wyo Hann Chu / Nicolas Saavedra | 3 |
-| 9 | Venue Detail | Venue List View | Select a venue from the list to view its details, check current bookings, and access the option to create a new one. | Leidy Lozano / Sergio Oliveros | 3 |
-| 10 | Create a new booking | Create Booking View | Create a booking from a previously selected venue, choosing its date, duration and number of needed players. | Ana Padilla / Sofia Velasquez | 3 |
+| 7 | Check your preferences | Profile view | Displays the preferences the user set during the login process and also allows them to view their liked venues | Wyo Hann Chu, <br> Nicolas Saavedra | 3 |
+| 8 | Dark Mode | Profile View | Change the default theme to a dark mode. | Wyo Hann Chu, <br> Nicolas Saavedra | 3 |
+| 9 | Venue Detail | Venue List View | Select a venue from the list to view its details, check current bookings, and access the option to create a new one. | Leidy Lozano, <br> Sergio Oliveros | 3 |
+| 10 | Create a new booking | Create Booking View | Create a booking from a previously selected venue, choosing its date, duration and number of needed players. | Ana Padilla, <br> Sofia Velasquez | 3 |
 
 # 3. & 9.b. Business Questions
 
