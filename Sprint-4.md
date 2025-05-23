@@ -1,6 +1,6 @@
 # Introduction
 
-This page gathers all deliverables expected for Sprint 4.
+This page gathers all deliverables expected for Sprint 4.     
 
 # Table of Contents
 
