@@ -1,5 +1,5 @@
 # Introduction
- pata
+
 This page gathers all deliverables expected for Sprint 4.     
 
 # Table of Contents
