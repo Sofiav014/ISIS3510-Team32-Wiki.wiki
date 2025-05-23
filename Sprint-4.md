@@ -170,7 +170,6 @@ After:
     await batch.commit();
 
 ```
-
 When updating multiple documents in Firestore, using a batch write helps reduce network overhead and improve consistency.
 
 **Batch Firestore Writes** means grouping multiple write operations (like `set`, `update`, or `delete`) into a single atomic operation using Firestore's `WriteBatch` API. This allows you to send all the changes to Firestore in one network request, which is:
@@ -198,7 +197,45 @@ for (int i = 0; i < sportVenues.length; i++) {
 }
 
 ```
+
 Using an indexed `for` loop instead of a `for-in` loop avoids creating an iterator and accesses list elements directly by index. This is slightly faster and more memory-efficient, especially in large lists or performance-critical code like saving to Hive.
+
+
+#### Flutter DevTools
+
+Now, since all of the changes made are such small changes it was not worth comparing what the profiler shows for each of the changes. Instead, we navigate through the application before the changes and compare to the same navigation process after the micro-optimizations are made. First off, here we can see some of the data the profiler shows before the micro-optimizations:
+
+- App performance and GUI rendering
+
+![imagen](https://github.com/user-attachments/assets/867493e8-9e65-4de3-ba26-debd39f97a74)
+
+- Memory allocation in the application
+
+![imagen](https://github.com/user-attachments/assets/9f0f8313-b5b8-4e6e-b3d8-6922066a74af)
+
+- CPU Profiler
+
+![imagen](https://github.com/user-attachments/assets/1570a1c0-cedc-4afb-bb60-c9b032039b10)
+
+Now when comparing to after we made the micro-optimizations we see the following results:
+
+- App performance and GUI rendering
+
+![imagen](https://github.com/user-attachments/assets/ccbec568-90cb-4ece-a848-593423bdf14b)
+
+- Memory allocation in the application
+
+![imagen](https://github.com/user-attachments/assets/12ed5216-5b67-4ada-8891-732ce9047087)
+
+- CPU Profiler
+
+![imagen](https://github.com/user-attachments/assets/41dfe7e4-7de2-448f-9bf9-95ec91e85ddf)
+
+
+After applying a series of micro-optimizations to your Flutter app, we observed clear improvements across rendering, memory, and CPU performance. On the rendering side, frame jank was significantly reduced, with raster times dropping from 26.7 ms to 17.8 ms and FPS increasing from 57 to 58. This was largely due to the elimination of excessive `Canvas.saveLayer()` calls, leading to faster paint times and a more efficient rendering pipeline. In terms of memory, although total usage increased from 13.8 MB to 19.3 MB, this growth reflected more efficient object caching and retention—especially for models like `VenueModel` and `BookingModel`. However, the sharp rise in SVG-related instances (e.g., `SvgAssetLoader`) suggests some over-instantiation that should be reviewed. Finally, the CPU profiler indicated a more balanced distribution of work post-optimization, though rendering and native paint methods (`drawPath`, `saveLayer`) still dominate CPU time. Overall, the app is now smoother and more efficient, with most performance costs more controlled, but further gains can be achieved by refining vector rendering and compositing strategies.
+
+
+
 
 
 ## Kotlin App Micro-optimizations
