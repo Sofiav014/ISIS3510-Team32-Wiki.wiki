@@ -276,6 +276,9 @@ The following table contains all the business questions that were implemented in
 
 In the Flutter app, we implemented a multithreading strategy to improve performance in the booking detail view. The approach starts by immediately displaying cached or locally stored booking data to ensure a responsive UI. In parallel, we initiate a background operation using an isolate to fetch the most recent booking information from Firestore. If the fetched data differs from the local version, the UI is seamlessly updated to reflect the latest changes. This strategy ensures a fast and responsive experience for the user while still maintaining data accuracy by offloading the network-intensive fetch operation to a separate thread.
 
+![imagen](https://github.com/user-attachments/assets/04157c9e-50b5-47c8-85ee-30264e657a00)
+
+
 ## Kotlin
 
 
@@ -285,12 +288,16 @@ In the Flutter app, we implemented a multithreading strategy to improve performa
 
 For the Flutter application, we use Hive as a local NoSQL storage solution to support offline functionality in the booking detail view. When the background isolate finishes fetching fresh data from Firestore, we update the corresponding Hive box with the latest booking information. Hive’s key-value pair structure, organized into boxes, allows us to efficiently store and retrieve bookings by their unique identifiers. This approach ensures that users always see the most up-to-date data available, even when they are offline, by leveraging persistent local storage. Additionally, Hive’s thread-safe design makes it well-suited for integrating with our multithreading strategy, enabling seamless updates without blocking the main thread.
 
+![imagen](https://github.com/user-attachments/assets/5cc082ae-2126-4405-a74b-12025116a7ca)
+
 
 ## Kotlin
 
 # 4.c. & 7.f. Caching Strategy for Sprint 4
 
 ## Flutter
+
+For the flutter application we used a library for storage and caching of images, we used especially cached_network_image, so the images from the network are stored in a local directory for easy access and rendering. This change helps the app to load and run smoothly, because it doesn't need to fetch multiple times the same image from the network every time we load the same screen, also, it helps different screens that access the same image, for example after loading the home view if the user enters the detail view of a booking the image is already loaded in the cache so it doesn't need to make another request for the image. Inside the app we only need to change all the Image.network to CachedNetworkImage, we can also personalize the placeholder while it loads and an error widget if the request failed.
 
 ## Kotlin
 
