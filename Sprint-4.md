@@ -71,6 +71,12 @@ Notice that, obviously, each view is implemented in both the Kotlin and Flutter 
 
 # 6 & 7b. Business Questions
 
+The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions differ from [those used in the Sprint 2 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#1-business-questions) and [those used in the Sprint 3 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3).
+
+| # | Business Question | Type | Rationale | View where it was implemented | By whom? |
+| - | ----------------- | ---- | --------- | ----------------------------- | -------- |
+| 1 | What is the average loading time for the profile view? | 1 | Given that the profile view contains the liked venue list and the user's information, it's important to analyze its loading time and how it impacts the user experience. | Analytics pipeline / Profile View| Leidy Lozano |
+
 # 4.a & 7.e. Multi-threading Strategy for Sprint 4
 
 # 4.b & 7.d. Local Storage Strategy for Sprint 4
