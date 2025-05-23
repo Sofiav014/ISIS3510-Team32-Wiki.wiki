@@ -47,6 +47,160 @@ This section lists all the features in the app, detailing which were implemented
 
 ## Flutter App Micro-optimizations
 
+#### 1. Avoid unnecessary List generation in getAvailableTimes:
+
+Before:
+
+```dart
+List<Map<String, String>> allTimeSlots = List.generate(
+      16,
+      (index) => {
+        'start': '${(7 + index).toString().padLeft(2, '0')}:00',
+        'end': '${(7 + index + 1).toString().padLeft(2, '0')}:00',
+      },
+    );
+```
+
+After:
+
+```dart
+static const List<Map<String, String>> allTimeSlots = [
+  {'start': '07:00', 'end': '08:00'},
+  {'start': '08:00', 'end': '09:00'},
+  // ...etc...
+];
+```
+Generating the same list every time the function is called is wasteful. Defining it as a static const saves CPU and memory.
+
+#### 2. Use final for Variables That Don’t Change
+
+Before:
+
+```dart
+List<String> availableTimeSlots = allTimeSlots
+    .where((slot) { ... })
+    .map((slot) => '${slot['start']} - ${slot['end']}')
+    .toList();
+```
+
+After:
+
+```dart
+final availableTimeSlots = allTimeSlots
+    .where((slot) { ... })
+    .map((slot) => '${slot['start']} - ${slot['end']}')
+    .toList();
+```
+Using `final` helps the Dart compiler optimize memory and prevents accidental reassignment.
+
+
+#### 3. Batch Firestore Writes
+
+Before:
+
+```dart
+      // Update the venue document with the new booking
+      await _firestore.collection('venues').doc(venueId).update({
+        'bookings': FieldValue.arrayUnion([
+          {
+            'end_time': endTime,
+            'id': bookingRef.id,
+            'max_users': maxUsers,
+            'start_time': startTime,
+            'users': [userId],
+          }
+        ]),
+      });
+
+      // Update the user document with the new booking
+      await _firestore.collection('users').doc(userId).update({
+        'bookings': FieldValue.arrayUnion([
+          {
+            'end_time': endTime,
+            'id': bookingRef.id,
+            'max_users': maxUsers,
+            'start_time': startTime,
+            'users': [userId],
+            'venue': venueInfo,
+          }
+        ]),
+      });
+
+```
+
+After:
+
+```dart
+    final batch = _firestore.batch();
+
+    ...
+
+    // Add booking to bookings collection
+    batch.set(bookingRef, bookingData);
+
+    // Update venue document with new booking
+    batch.update(_firestore.collection('venues').doc(venueId), {
+      'bookings': FieldValue.arrayUnion([
+        {
+          'end_time': endTime,
+          'id': bookingId,
+          'max_users': maxUsers,
+          'start_time': startTime,
+          'users': [userId],
+        }
+      ]),
+    });
+
+    // Update user document with new booking
+    batch.update(_firestore.collection('users').doc(userId), {
+      'bookings': FieldValue.arrayUnion([
+        {
+          'end_time': endTime,
+          'id': bookingId,
+          'max_users': maxUsers,
+          'start_time': startTime,
+          'users': [userId],
+          'venue': venueInfo,
+        }
+      ]),
+    });
+
+    ...
+
+    await batch.commit();
+
+```
+
+When updating multiple documents in Firestore, using a batch write helps reduce network overhead and improve consistency.
+
+**Batch Firestore Writes** means grouping multiple write operations (like `set`, `update`, or `delete`) into a single atomic operation using Firestore's `WriteBatch` API. This allows you to send all the changes to Firestore in one network request, which is:
+
+- **Faster** (fewer network round-trips)
+- **Atomic** (all succeed or all fail together)
+- **Consistent** (no partial updates)
+
+#### 4. Use Indexed Loops Instead of for-each Loops
+
+Before:
+
+```dart
+for (VenueModel sportVenue in sportVenues) {
+  _venueCache.put(sportVenue.id, sportVenue);
+}
+```
+
+After:
+
+```dart
+for (int i = 0; i < sportVenues.length; i++) {
+  final sportVenue = sportVenues[i];
+  _venueCache.put(sportVenue.id, sportVenue);
+}
+
+```
+Using an indexed `for` loop instead of a `for-in` loop avoids creating an iterator and accesses list elements directly by index. This is slightly faster and more memory-efficient, especially in large lists or performance-critical code like saving to Hive.
+
+
 ## Kotlin App Micro-optimizations
 
 # 5. Implemented Views
