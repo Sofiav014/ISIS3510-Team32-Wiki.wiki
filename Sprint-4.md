@@ -299,6 +299,9 @@ For the Flutter application, we use Hive as a local NoSQL storage solution to su
 
 For the flutter application we used a library for storage and caching of images, we used especially cached_network_image, so the images from the network are stored in a local directory for easy access and rendering. This change helps the app to load and run smoothly, because it doesn't need to fetch multiple times the same image from the network every time we load the same screen, also, it helps different screens that access the same image, for example after loading the home view if the user enters the detail view of a booking the image is already loaded in the cache so it doesn't need to make another request for the image. Inside the app we only need to change all the Image.network to CachedNetworkImage, we can also personalize the placeholder while it loads and an error widget if the request failed.
 
+![imagen](https://github.com/user-attachments/assets/1dc94934-d8b5-4441-b8ad-3e4838b955e1)
+
+
 ## Kotlin
 
 # 4.d. & 7.c. Eventual Connectivity Strategies
