@@ -272,9 +272,27 @@ The following table contains all the business questions that were implemented in
 
 # 4.a & 7.e. Multi-threading Strategy for Sprint 4
 
+## Flutter
+
+In the Flutter app, we implemented a multithreading strategy to improve performance in the booking detail view. The approach starts by immediately displaying cached or locally stored booking data to ensure a responsive UI. In parallel, we initiate a background operation using an isolate to fetch the most recent booking information from Firestore. If the fetched data differs from the local version, the UI is seamlessly updated to reflect the latest changes. This strategy ensures a fast and responsive experience for the user while still maintaining data accuracy by offloading the network-intensive fetch operation to a separate thread.
+
+## Kotlin
+
+
 # 4.b & 7.d. Local Storage Strategy for Sprint 4
 
+## Flutter
+
+For the Flutter application, we use Hive as a local NoSQL storage solution to support offline functionality in the booking detail view. When the background isolate finishes fetching fresh data from Firestore, we update the corresponding Hive box with the latest booking information. Hive’s key-value pair structure, organized into boxes, allows us to efficiently store and retrieve bookings by their unique identifiers. This approach ensures that users always see the most up-to-date data available, even when they are offline, by leveraging persistent local storage. Additionally, Hive’s thread-safe design makes it well-suited for integrating with our multithreading strategy, enabling seamless updates without blocking the main thread.
+
+
+## Kotlin
+
 # 4.c. & 7.f. Caching Strategy for Sprint 4
+
+## Flutter
+
+## Kotlin
 
 # 4.d. & 7.c. Eventual Connectivity Strategies
 
