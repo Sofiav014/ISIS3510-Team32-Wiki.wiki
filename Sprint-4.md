@@ -71,7 +71,7 @@ Notice that, obviously, each view is implemented in both the Kotlin and Flutter 
 
 # 6 & 7b. Business Questions
 
-The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions differ from [those used in the Sprint 2 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#1-business-questions) and [those used in the Sprint 3 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3).
+The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions differ from [those used in the Sprint 2 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-2#1-business-questions) and [those used in the Sprint 3 Deliverable](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#3--9b-business-questions).
 
 | # | Business Question | Type | Rationale | View where it was implemented | By whom? |
 | - | ----------------- | ---- | --------- | ----------------------------- | -------- |
