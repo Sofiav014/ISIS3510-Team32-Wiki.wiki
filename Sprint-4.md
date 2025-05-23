@@ -77,7 +77,7 @@ The following table contains all the business questions that were implemented in
 | - | ----------------- | ---- | --------- | ----------------------------- | -------- |
 | 1 | What is the average loading time for the profile view? | 1 | Given that the profile view contains the liked venue list and the user's information, it's important to analyze its loading time and how it impacts the user experience. | Analytics pipeline / Profile View| Leidy Lozano |
 | 2 | What is the average loading time for the profile view?  | 1 | The Venue List View fetches sport-specific venues from the Firebase backend. As these requests can result in prolonged loading times, detrimental to user experience, it's essential to quantitatively measure this view's loading duration. | Analytics pipeline / Venue List View| Sergio Oliveros |
-| 2 | Which time has the highest user interaction on the app? | 4 | Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase visibility. | Analytics pipeline | Sofia Velasquez |
+| 3 | Which time has the highest user interaction on the app? | 4 | Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase visibility. | Analytics pipeline | Sofia Velasquez |
 
 # 4.a & 7.e. Multi-threading Strategy for Sprint 4
 
