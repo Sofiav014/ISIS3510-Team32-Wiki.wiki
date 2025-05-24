@@ -263,12 +263,14 @@ After applying a series of micro-optimizations to your Flutter app, we observed 
 #### 1. Use android:baselineAligned="false" in LinearLayouts
 
 Before:
+<br>
 ![image](https://github.com/user-attachments/assets/d65d92fc-39a1-47ca-b0a8-3773b8aa89b7)
 
 After:
+<br>
 ![image](https://github.com/user-attachments/assets/62e6633d-45e2-4ece-97d1-62b1a4bc64e5)
 
-The `android:baselineAligned` attribute is used to align texts to the same invisible line in which the text sits on. When this attribute is true in linear layouts, it forces the texts to align themselvers with each other, therefore, there is extra work required to align the texts.
+- The `android:baselineAligned` attribute is used to align texts to the same invisible line in which the text sits on. When this attribute is true in linear layouts, it forces the texts to align themselvers with each other, therefore, there is extra work required to align the texts.
 
 #### 2. M-O
 
