@@ -272,7 +272,7 @@ After:
 
 - The `android:baselineAligned` attribute is used to align texts to the same invisible line in which the text sits on. When this attribute is true in linear layouts, it forces the texts to align themselvers with each other, therefore, there is extra work required to align the texts.
 
-#### 2. Optimize RecyclerViewa with `setHasFixedSize`
+#### 2. Optimize RecyclerViews with `setHasFixedSize`
 
 Before:
 
@@ -319,12 +319,105 @@ After:
 
 
 
-#### 3. M-O
+#### 3. Defer View Inflation with `<ViewStub>`
 
 Before:
+```xml
+    <TextView
+        android:id="@+id/textViewEmptyState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No bookings for this day"
+        android:textSize="16sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewBookingLabel"
+        tools:visibility="visible" />
+```
 
+***
+
+```kotlin
+            if (bookings.isEmpty()) {
+                // Only show empty state if network IS available
+                if (bookingsViewModel.isNetworkAvailable.value == true) {
+                    binding.recyclerViewBookings.visibility = View.GONE
+                    binding.textViewEmptyState.visibility = View.VISIBLE
+                }
+            } else {
+                binding.recyclerViewBookings.visibility = View.VISIBLE
+                binding.textViewEmptyState.visibility = View.GONE
+            }
+        }
+
+        bookingsViewModel.isNetworkAvailable.observe(viewLifecycleOwner) { isAvailable ->
+            // Enable/disable button based on network status
+            binding.buttonOpenCalendar.isEnabled = isAvailable
+
+            if (isAvailable) {
+                // If network is back, dismiss the snackbar if it's showing
+                noConnectionSnackbar?.dismiss()
+            } else {
+                // If no network, hide the list/empty-state and show the snackbar
+                binding.recyclerViewBookings.visibility = View.GONE
+                binding.textViewEmptyState.visibility = View.GONE
+                showNoConnectionSnackbar()
+            }
+        }
+```
 After:
 
+```xml
+    <ViewStub
+        android:id="@+id/viewStubEmptyState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout="@layout/layout_empty_state"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewBookingLabel" />
+```
+***
+
+```kotlin
+        bookingsViewModel.bookingsForSelectedDate.observe(viewLifecycleOwner) { bookings ->
+            bookingAdapter.submitList(bookings)
+
+            if (bookings.isEmpty()) {
+                if (bookingsViewModel.isNetworkAvailable.value == true) {
+                    binding.recyclerViewBookings.visibility = View.GONE
+
+                    // If the empty state view hasn't been inflated yet, inflate it.
+                    if (emptyStateView == null) {
+                        emptyStateView = binding.viewStubEmptyState.inflate()
+                    }
+                    // Now that we know it's inflated, make it visible.
+                    emptyStateView?.visibility = View.VISIBLE
+                }
+            } else {
+                binding.recyclerViewBookings.visibility = View.VISIBLE
+                // If the view has been inflated before, make sure it's hidden.
+                emptyStateView?.visibility = View.GONE
+            }
+        }
+
+        bookingsViewModel.isNetworkAvailable.observe(viewLifecycleOwner) { isAvailable ->
+            binding.buttonOpenCalendar.isEnabled = isAvailable
+
+            if (isAvailable) {
+                noConnectionSnackbar?.dismiss()
+            } else {
+                binding.recyclerViewBookings.visibility = View.GONE
+                // Also hide the stub-inflated view if there's no connection
+                emptyStateView?.visibility = View.GONE
+                showNoConnectionSnackbar()
+            }
+        }
+```
 
 - Explanation
 
