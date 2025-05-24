@@ -335,6 +335,7 @@ The following table contains all the business questions that were implemented in
 | 3 | Which time has the highest user interaction on the app? | 4 | Recognizing peak usage periods can assist in securing better ad placements and rates with external advertisers aiming to increase visibility. | Analytics pipeline | Sofia Velasquez |
 | 4 | What percentage of users cancel a booking on the same day they join it? | * | Recognizing if a high percentage of users are canceling bookings they joined the same day could help us improve how we recommend bookings to the users and might also indicate if they are joining bookings by mistake. | Analytics pipeline | Ana Sofía Padilla Daza |
 | 5 | What is the average size of the profile picture file that users upload from their phone? | 1 | Helps to figure out a decent balance between profile image quality and saving space both on the device and in network usage. | Analytics pipeline / Profile Upload | Nicolas Saavedra Gonzalez |
+| 6 | Which core feature is being used the least in the application? | 3 | Identifying underutilized features provides insight into potential usability issues or features that may not meet user needs. This information helps prioritize product improvements, reduce clutter, and ensure development resources are focused on impactful features. | Analytics pipeline | Wyo Hann Chu |
 
 # 4.a & 7.e. Multi-threading Strategy for Sprint 4
 
