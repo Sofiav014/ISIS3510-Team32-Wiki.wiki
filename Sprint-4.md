@@ -260,6 +260,48 @@ After applying a series of micro-optimizations to your Flutter app, we observed 
 
 ## Kotlin App Micro-optimizations
 
+#### 1. Use android:baselineAligned="false" in LinearLayouts
+
+Before:
+![image](https://github.com/user-attachments/assets/d65d92fc-39a1-47ca-b0a8-3773b8aa89b7)
+
+After:
+![image](https://github.com/user-attachments/assets/62e6633d-45e2-4ece-97d1-62b1a4bc64e5)
+
+The `android:baselineAligned` attribute is used to align texts to the same invisible line in which the text sits on. When this attribute is true in linear layouts, it forces the texts to align themselvers with each other, therefore, there is extra work required to align the texts.
+
+#### 2. M-O
+
+Before:
+
+After:
+
+
+- Explanation
+
+
+
+#### 3. M-O
+
+Before:
+
+After:
+
+
+- Explanation
+
+
+
+#### 4. M-O
+
+Before:
+
+After:
+
+
+- Explanation
+
+
 # 5. Implemented Views
 
 The following table lists all the views in the app. The features available in each view have been detailed in the [Delivered Features section](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-4#4--7a-delivered-features) above.
