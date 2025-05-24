@@ -495,6 +495,40 @@ class BookingDiffCallback : DiffUtil.ItemCallback<Booking>() {
 
 **Performance Rationale:** The standard behavior when an item's content changes is to perform a full re-bind of the entire ViewHolder, re-setting all of its views (e.g., all TextViews, ImageViews, etc.). This can be highly inefficient, especially if only a small piece of data has changed, such as a counter or a status indicator. Payloads allow for a more specific update. Instead of re-binding everything, the adapter can use the payload information to update only the specific view that has changed. This avoids redundant operations, prevents unnecessary image re-loading, and drastically reduces the amount of code executed on the UI thread during an item update. The result is exceptionally smooth animations and a highly performant `RecyclerView`, even with complex items and frequent data updates.
 
+#### Android Studio Profiling Tools
+
+**Before**
+
+![Imagen de WhatsApp 2025-05-24 a las 03 23 25_a34eea33](https://github.com/user-attachments/assets/cd4c04bf-baf8-4846-8807-9547ecf502ae)
+
+***
+![Imagen de WhatsApp 2025-05-24 a las 03 26 03_2280c6a5](https://github.com/user-attachments/assets/412d45b5-8aee-4c8b-8087-c7695304d3b9)
+
+
+**After**
+
+![Imagen de WhatsApp 2025-05-24 a las 04 24 07_3ea3c26d](https://github.com/user-attachments/assets/7d0ff198-4f52-4cb8-a736-1afe14630672)
+
+
+***
+![image](https://github.com/user-attachments/assets/d7844d9d-dc30-4cff-bc8e-385e75421aea)
+
+
+***
+- Explanation
+
+As demonstrated by the profiler results, the implemented micro-optimizations yielded a measurable improvement in the application's performance. The following key metrics highlight these gains:
+
+* **CPU and Threads:** The live trace shows a reduction in active threads from 107 to 98. Furthermore, the CPU usage graph displays fewer significant peaks, indicating a smoother execution with less processing strain.
+
+* **Memory Usage:** A significant reduction in memory consumption was observed. The total memory footprint decreased from **260.5 MB to 205.3 MB**. This was a result of individual component improvements, most notably:
+    * **Java Heap:** Reduced from 21 MB to 17.7 MB.
+    * **Graphics:** Decreased from 83.9 MB to 50.5 MB.
+    * **Native:** Dropped from 70.8 MB.
+
+Overall, these optimizations contributed to a lighter and more efficient application. Finally, a reduction in janky frames was observed, indicating smoother UI rendering. Regarding the thread states, a direct one-to-one comparison is not pertinent, as the screenshot did not capture the exact same set of threads in both sessions. However, the presence of yellow segments in the "After" image, which typically represent threads in a waiting or sleeping state, indicates a clear opportunity for future improvements in the application's thread lifecycle management.
+
+
 # 5. Implemented Views
 
 The following table lists all the views in the app. The features available in each view have been detailed in the [Delivered Features section](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-4#4--7a-delivered-features) above.
