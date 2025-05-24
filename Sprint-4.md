@@ -317,7 +317,9 @@ After:
 
 - Explanation
 
+**Description**: The `RecyclerView.setHasFixedSize(true) `method was invoked on `RecyclerView` instances throughout the application. This method serves as a declaration to the `RecyclerView` that the dimensions (width and height) of its child views, as managed by the adapter, will not change. This guarantee does not relate to the number of items in the list, but rather to the consistent size of each individual item view.
 
+**Performance Rationale**: By default, any update to a` RecyclerView.Adapter` (such as adding, removing, or updating an item) can trigger a request for a new layout pass. The `RecyclerView` must then re-measure all of its visible children to accommodate potential size changes. By setting this flag to true, we provide a guarantee that allows the `RecyclerView` framework to apply significant optimizations. It can confidently skip the re-measurement of item views during data updates, leading to faster layout calculations and smoother animations, particularly when scrolling or when the underlying dataset changes frequently.
 
 #### 3. Defer View Inflation with `<ViewStub>`
 
@@ -421,9 +423,12 @@ After:
 
 - Explanation
 
+**Description**: The` <ViewStub>` tag is utilized for UI components that are not required for the initial screen display. A `ViewStub `is a lightweight, zero-dimension placeholder that is not fully inflated with its parent layout. It remains in the view hierarchy as an inexpensive stub until it is programmatically inflated, at which point it replaces itself with the layout resource specified in its android:layout attribute. This technique was applied to the "empty state" message view.
+
+**Performance Rationale**: The process of inflating XML layouts into View objects is computationally non-trivial and consumes memory. For UI elements that are displayed conditionally (e.g., error panels, loading indicators, or empty-state messages), including them directly in the main layout adds to the initial inflation time and memory footprint, regardless of whether they are ever shown. The use of `<ViewStub>` defers this performance cost until the moment the view is actually required. This results in a faster initial screen load, a lower memory profile at startup, and a more responsive user experience by avoiding the upfront cost of inflating views that may never be seen by the user.
 
 
-#### 4. M-O
+#### 4. Partial Updates with `DiffUtil` Payloads
 
 Before:
 ```kotlin
@@ -486,6 +491,9 @@ class BookingDiffCallback : DiffUtil.ItemCallback<Booking>() {
 
 - Explanation
 
+**Description**: When calculating the difference between two lists, `DiffUtil` can determine not only that an item has changed, but also provide metadata about the change in a "payload" object. By overriding `getChangePayload `in the `DiffUtil`.ItemCallback and the corresponding `onBindViewHolder`(holder, position, payloads) method in the `RecyclerView.Adapter`, the system can perform targeted updates to a ViewHolder's views.
+
+**Performance Rationale:** The standard behavior when an item's content changes is to perform a full re-bind of the entire ViewHolder, re-setting all of its views (e.g., all TextViews, ImageViews, etc.). This can be highly inefficient, especially if only a small piece of data has changed, such as a counter or a status indicator. Payloads allow for a more specific update. Instead of re-binding everything, the adapter can use the payload information to update only the specific view that has changed. This avoids redundant operations, prevents unnecessary image re-loading, and drastically reduces the amount of code executed on the UI thread during an item update. The result is exceptionally smooth animations and a highly performant `RecyclerView`, even with complex items and frequent data updates.
 
 # 5. Implemented Views
 
