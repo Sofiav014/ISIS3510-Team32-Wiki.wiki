@@ -272,12 +272,48 @@ After:
 
 - The `android:baselineAligned` attribute is used to align texts to the same invisible line in which the text sits on. When this attribute is true in linear layouts, it forces the texts to align themselvers with each other, therefore, there is extra work required to align the texts.
 
-#### 2. M-O
+#### 2. Optimize RecyclerViewa with `setHasFixedSize`
 
 Before:
 
+
+```kotlin
+    private fun setupRecyclerView(view: View) {
+        val recyclerView = view.findViewById<RecyclerView>(R.id.recyclerViewVenues)
+        venueAdapter = VenueAdapter { selectedVenue ->
+            val action = VenueListFragmentDirections
+                .actionVenueListFragmentToVenueDetailFragment(selectedVenue)
+            println("Selected Venue ID: ${selectedVenue.id}")
+            findNavController().navigate(action)
+        }
+
+        recyclerView.apply {
+            layoutManager = LinearLayoutManager(requireContext())
+            adapter = venueAdapter
+        }
+    }
+
+
+```
 After:
 
+```kotlin
+    private fun setupRecyclerView(view: View) {
+        val recyclerView = view.findViewById<RecyclerView>(R.id.recyclerViewVenues)
+        venueAdapter = VenueAdapter { selectedVenue ->
+            val action = VenueListFragmentDirections
+                .actionVenueListFragmentToVenueDetailFragment(selectedVenue)
+            println("Selected Venue ID: ${selectedVenue.id}")
+            findNavController().navigate(action)
+        }
+
+        recyclerView.apply {
+            layoutManager = LinearLayoutManager(requireContext())
+            adapter = venueAdapter
+            setHasFixedSize(true)
+        }
+    }
+```
 
 - Explanation
 
