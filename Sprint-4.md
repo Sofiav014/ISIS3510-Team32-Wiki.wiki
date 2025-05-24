@@ -302,7 +302,65 @@ In the Flutter app, we implemented a multithreading strategy to improve performa
 
 
 ## Kotlin
+In the Kotlin app, we implemented a comprehensive multi-threading strategy using **Kotlin Coroutines** with structured concurrency to improve performance across multiple ViewModels and operations, particularly focusing on database operations and network requests.
 
+### Key Multi-threading Implementations:
+
+#### 1. **BookingRepository - Atomic Booking Operations**
+The most significant multi-threading improvement is in the `BookingRepository` where we use **batch transactions** with coroutines for atomic booking operations:
+
+```kotlin
+suspend fun createBooking(booking: Booking) {
+   withContext(Dispatchers.IO) {
+       try {
+           db.runBatch { batch ->
+               batch.set(bookingRef, bookingData)
+               batch.update(userRef, "bookings", FieldValue.arrayUnion(bookingData))
+               batch.update(venueRef, "bookings", FieldValue.arrayUnion(bookingVenueData))
+               
+               venue.sport?.name?.let { sportName ->
+                   batch.update(metadataRef, "sports_bookings.$sportName", FieldValue.increment(1))
+               }
+               batch.update(metadataRef, "venues_bookings.${venue.id}", FieldValue.increment(1))
+           }.await()
+       } catch (e: Exception) {
+           throw e
+       }
+   }
+}
+```
+
+#### 2. **ProfileViewModel - Theme and Image Management**
+We implemented multi-threading for profile picture updates and theme changes:
+```kotlin
+fun updateProfilePicture(userId: String, imageUrl: String) {
+    viewModelScope.launch {
+        try {
+            if (!ConnectivityHelper.isNetworkAvailable(getApplication())) {
+                withContext(Dispatchers.Main) {
+                    _errorMessage.value = "No internet connection. Cannot update profile picture."
+                }
+                return@launch
+            }
+
+            withContext(Dispatchers.IO) {
+                firestore.collection("users")
+                    .document(userId)
+                    .update("profile_picture_url", imageUrl)
+                    .await()
+            }
+
+            // Update local state immediately on main thread
+            withContext(Dispatchers.Main) {
+                _profilePictureUrl.value = imageUrl
+                Log.d("ProfileViewModel", "Profile picture updated successfully: $imageUrl")
+            }
+        } catch (e: Exception) {
+            // Handle errors appropriately
+        }
+    }
+}
+```
 
 # 4.b & 7.d. Local Storage Strategy for Sprint 4
 
@@ -314,6 +372,42 @@ For the Flutter application, we use Hive as a local NoSQL storage solution to su
 
 
 ## Kotlin
+
+In the Kotlin implementation, we developed a comprehensive local storage strategy using **Room Database** combined with **SharedPreferences** to provide robust offline functionality and data persistence across different app components.
+
+### Key Local Storage Implementations:
+
+#### 1. **Room Database for Favorite Venues**
+We implemented a complete Room database solution for storing favorite venues locally:
+
+**Database Setup:**
+```kotlin
+@Database(entities = [VenueEntity::class], version = 1, exportSchema = false)
+@TypeConverters(Converters::class)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun favoriteVenueDao(): FavoriteVenueDao
+
+    companion object {
+        @Volatile
+        private var INSTANCE: AppDatabase? = null
+
+        fun getDatabase(context: Context): AppDatabase {
+            return INSTANCE ?: synchronized(this) {
+                val instance = Room.databaseBuilder(
+                    context.applicationContext,
+                    AppDatabase::class.java,
+                    "sporthub_database"
+                )
+                    .fallbackToDestructiveMigration()
+                    .build()
+                INSTANCE = instance
+                instance
+            }
+        }
+    }
+}
+```
+
 
 # 4.c. & 7.f. Caching Strategy for Sprint 4
 
