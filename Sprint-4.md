@@ -426,9 +426,63 @@ After:
 #### 4. M-O
 
 Before:
+```kotlin
+    override fun onBindViewHolder(holder: BookingViewHolder, position: Int) {
+        holder.bind(getItem(position), onBookingClicked)
+    }
+```
+```kotlin
+class BookingDiffCallback : DiffUtil.ItemCallback<Booking>() {
+    override fun areItemsTheSame(oldItem: Booking, newItem: Booking): Boolean {
+        return oldItem.id == newItem.id
+    }
 
+    @SuppressLint("DiffUtilEquals")
+    override fun areContentsTheSame(oldItem: Booking, newItem: Booking): Boolean {
+        return oldItem == newItem
+    }
+}
+```
 After:
+```kotlin
+    override fun onBindViewHolder(
+        holder: BookingViewHolder,
+        position: Int,
+        payloads: MutableList<Any>
+    ) {
+        if (payloads.isEmpty() || payloads[0] != "PAYLOAD_SPOTS_CHANGED") {
+            // If no payload, do a full re-bind as usual
+            super.onBindViewHolder(holder, position, payloads)
+        } else {
+            // If we have our specific payload, only update the spots TextView
+            val booking = getItem(position)
+            holder.updateSpots(booking)
+        }
+    }
+```
 
+***
+
+```kotlin
+class BookingDiffCallback : DiffUtil.ItemCallback<Booking>() {
+    override fun areItemsTheSame(oldItem: Booking, newItem: Booking): Boolean {
+        return oldItem.id == newItem.id
+    }
+
+    @SuppressLint("DiffUtilEquals")
+    override fun areContentsTheSame(oldItem: Booking, newItem: Booking): Boolean {
+        return oldItem == newItem
+    }
+
+    override fun getChangePayload(oldItem: Booking, newItem: Booking): Any? {
+        // If the number of users changed, that's what we want to update.
+        if (oldItem.users.size != newItem.users.size) {
+            return "PAYLOAD_SPOTS_CHANGED"
+        }
+        return null // Return null to trigger a full re-bind
+    }
+}
+```
 
 - Explanation
 
