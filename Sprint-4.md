@@ -479,3 +479,5 @@ Every single view in the application was implemented with an eventual connectivi
 
 
 # Ethics Video
+
+Find the ethics video [here!](https://youtu.be/nhYIH4S-Wwc)
