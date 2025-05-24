@@ -690,6 +690,38 @@ For the flutter application we used a library for storage and caching of images,
 
 ## Kotlin
 
+For the Kotlin application, we decided to go with Image caching with Glide. When an internet connection is available, Glide is configured with `DiskCacheStrategy.ALL` to fetch the profile picture from its URL and automatically cache both the original and the processed (circular) versions of the image onto the device's disk. If the device is offline, the strategy intelligently adapts by issuing a modified request that includes the `onlyRetrieveFromCache(true)` command, which explicitly prevents any network activity and forces Glide to load the image exclusively from the local disk cache. This dual approach provides a seamless user experience by ensuring fast, efficient loading on subsequent views and preserving the user's profile picture by displaying the cached image even without an active internet connection.
+
+```kotlin
+
+            if (ConnectivityHelper.isNetworkAvailable(requireContext())) {
+                // Load the profile picture with circular crop and border
+                Glide.with(this)
+                    .load(imageUrl)
+                    .diskCacheStrategy(DiskCacheStrategy.ALL)
+                    .placeholder(R.drawable.ic_profile_outline)
+                    .error(R.drawable.ic_profile_outline)
+                    .circleCrop()
+                    .into(profileImage)
+
+                addProfilePictureIcon.visibility = View.VISIBLE
+                Log.d("ProfileFragment", "Profile image loaded successfully")
+            } else {
+                // No connectivity - show cached image if available, otherwise default
+                Glide.with(this)
+                    .load(imageUrl)
+                    .diskCacheStrategy(DiskCacheStrategy.ALL)
+                    .onlyRetrieveFromCache(true) // Only load from cache when offline
+                    .placeholder(R.drawable.ic_profile_outline)
+                    .error(R.drawable.ic_profile_outline)
+                    .circleCrop()
+                    .into(profileImage)
+
+                addProfilePictureIcon.visibility = View.VISIBLE
+                Log.d("ProfileFragment", "Loading profile image from cache (offline)")
+            }
+```
+
 # 4.d. & 7.c. Eventual Connectivity Strategies
 
 Every single view in the application was implemented with an eventual connectivity strategy. For all existing views, eventual connectivity strategies have been described in [previous deliverables](https://github.com/Sofiav014/ISIS3510-Team32-Wiki/wiki/Sprint-3#2-6--9c-eventual-connectivity-strategies). The following table summarizes the eventual connectivity strategy for each new view implemented in Sprint 4.
